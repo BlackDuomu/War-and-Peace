@@ -1,6 +1,6 @@
 #include "uniqueqpushbutton.h"
 
-uniqueQPushButton::uniqueQPushButton(QPixmap buttonImage,QGraphicsScene & scene,double ax,double ay,double aw,double ah) :buttonImage(buttonImage){
+uniqueQPushButton::uniqueQPushButton(QPixmap buttonImage,QGraphicsScene & scene,double ax,double ay,double aw,double ah) {
 
     //set button
 
@@ -12,8 +12,11 @@ uniqueQPushButton::uniqueQPushButton(QPixmap buttonImage,QGraphicsScene & scene,
                   "}");
     //set image
 
-    buttonImage = buttonImage.scaled(aw, ah, Qt::KeepAspectRatio);
+
     image = new QGraphicsPixmapItem( buttonImage);
+    QTransform transform;
+    transform.scale(aw/buttonImage.width(), ah/buttonImage.height());
+    image->setTransform(transform);
 
     //set scene
 
@@ -35,5 +38,10 @@ void uniqueQPushButton::setPos(double ax, double ay, double aw, double ah) {
     QRectF rect = image->boundingRect();
     transform.scale(aw/rect.width(), ah/rect.height());
     image->setTransform(transform);
+}
+
+void uniqueQPushButton::deletePicture() {
+    delete  image;
+
 }
 

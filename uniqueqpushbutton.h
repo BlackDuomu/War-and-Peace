@@ -14,8 +14,8 @@ public:
     uniqueQPushButton( QPixmap buttonImage,QGraphicsScene & scene,double ax,double ay,double aw,double ah);
     void setZValue(int z);
     void setPos(double ax,double ay,double aw,double ah);
+    void deletePicture();
 private:
-    QPixmap buttonImage;
     QGraphicsPixmapItem *image;
 };
 

@@ -116,8 +116,7 @@ if(i==0||i==1||i==2||i==columnNum-3||i==columnNum-2||i==columnNum-1||j==1) terra
 
 
 
-troops.append(new Troop(provinces[judgeNum]->x()+5,provinces[judgeNum]->y(),provinces[judgeNum]->width(),provinces[judgeNum]->height(),* scene,QPixmap("E:/C&C++/Qt/NationalWar/res/troop/tank.png")));
-    //Troop * t = new Troop(provinces[judgeNum]->x(),provinces[judgeNum]->y(),provinces[judgeNum]->width(),provinces[judgeNum]->height(),* scene,QPixmap("E:/C&C++/Qt/NationalWar/res/troop/tank.png"));
+ //Troop * t = new Troop(provinces[judgeNum]->x(),provinces[judgeNum]->y(),provinces[judgeNum]->width(),provinces[judgeNum]->height(),* scene,QPixmap("E:/C&C++/Qt/NationalWar/res/troop/tank.png"));
 //QPushButton *b=new QPushButton;
 //scene->addWidget(b);
 
@@ -361,7 +360,7 @@ void Game::setStatusBar() {
     QPixmap attackImage = QPixmap("E:/C&C++/Qt/NationalWar/res/statusIcon/attack.png");
     attackIcon = new QGraphicsPixmapItem(attackImage);
     QTransform transform1;
-    transform1.scale(attackIcon->x()/visibleSceneRect.height()*24,attackIcon->y()/visibleSceneRect.height()*24);
+    transform1.scale(visibleSceneRect.height()/24/attackImage.width(),visibleSceneRect.height()/24/attackImage.height());
     attackIcon->setTransform(transform1);
     scene->addItem(attackIcon);
     attackIcon->setPos(visibleSceneRect.x()+visibleSceneRect.width()/36*20,visibleSceneRect.y ());
@@ -377,7 +376,7 @@ void Game::setStatusBar() {
     QPixmap moneyImage = QPixmap("E:/C&C++/Qt/NationalWar/res/statusIcon/money.png");
     moneyIcon = new QGraphicsPixmapItem(moneyImage);
     QTransform transform2;
-    transform2.scale(moneyIcon->x()/visibleSceneRect.height()*24,moneyIcon->y()/visibleSceneRect.height()*24);
+    transform2.scale(visibleSceneRect.height()/24/moneyImage.width(),visibleSceneRect.height()/24/moneyImage.height());
     moneyIcon->setTransform(transform2);
     scene->addItem(moneyIcon);
     moneyIcon->setPos(visibleSceneRect.x()+visibleSceneRect.width()/4*3-visibleSceneRect.height()/10,visibleSceneRect.y ());
@@ -391,10 +390,9 @@ void Game::setStatusBar() {
     moneyText->show();
 
     QPixmap soldierImage = QPixmap("E:/C&C++/Qt/NationalWar/res/statusIcon/soldier.png");
-
     soldierIcon = new QGraphicsPixmapItem(soldierImage);
     QTransform transform3;
-    transform3.scale(soldierIcon->x()/visibleSceneRect.height()*24,soldierIcon->y()/visibleSceneRect.height()*24);
+    transform3.scale(visibleSceneRect.height()/24/soldierImage.width(),visibleSceneRect.height()/24/soldierImage.height());
     soldierIcon->setTransform(transform3);
     scene->addItem(soldierIcon);
     soldierIcon->setPos(visibleSceneRect.x()+visibleSceneRect.width()/18*17-visibleSceneRect.height()/5,visibleSceneRect.y ());
@@ -470,6 +468,7 @@ void Game::touch(Province & p) {
     if(provincePopulationText!= nullptr) delete provincePopulationText;
     if(provinceMoneyText!= nullptr) delete provinceMoneyText;
     if(provinceTaxText!= nullptr) delete provinceTaxText;
+    if(inductButton!= nullptr) delete inductButton;
     provincePopulationText = new QGraphicsTextItem("Population:"+intToString(p.population()));
     provincePopulationText->setFont(QFont("Arial", visibleSceneRect.height()/36));
     provincePopulationText->setZValue(15);
@@ -491,12 +490,13 @@ void Game::touch(Province & p) {
     scene->addItem(provinceTaxText);
     provinceTaxText->setPos(visibleSceneRect.x(),visibleSceneRect.y()+visibleSceneRect.height()/4*3+visibleSceneRect.height()/12);
     provinceTaxText->show();
-    if(inductButton!= nullptr) delete inductButton;
+
     inductButton = new uniqueQPushButton( QPixmap("E:/C&C++/Qt/NationalWar/res/buttons/button.png"),* scene,visibleSceneRect.x()+visibleSceneRect.width()/16,visibleSceneRect.y()+visibleSceneRect.height()/32*30,visibleSceneRect.width()/8,visibleSceneRect.height()/32);
     inductButton->setText("Induct");
     scene->addWidget(inductButton);
     inductButton->setZValue(17);
     inductButton->show();
+    connect(inductButton, SIGNAL(clicked()),this, SLOT(induction(p)));
 }
 
 void Game::touch(Troop &t) {
@@ -590,6 +590,12 @@ QString Game::intToString(unsigned int n) {
         return QString::number(nBig)+'.'+ QString::number(nSmall)[0]+'G';
     }
     return "out of range";
+}
+
+void Game::induction(Province &p) {
+
+    troops.append(new Troop(p.x(),p.y(),p.width(),p.height(),* scene,QPixmap("E:/C&C++/Qt/NationalWar/res/troop/tank.png")));
+
 }
 
 

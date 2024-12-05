@@ -1,6 +1,5 @@
 # ninja log v5
 1029	2556	7550979433777671	CMakeFiles/NationalWar.dir/uniqueqpushbutton.cpp.obj	b961edddeba5b6e3
-8	982	7550979417499401	E:/C&C++/Qt/War and Peace/cmake-build-debugqt/NationalWar_autogen/timestamp	da279142d6235d92
 3637	3971	7550979447907186	NationalWar.exe	a928bd16223d2235
 8	982	7550979417499401	NationalWar_autogen/timestamp	da279142d6235d92
 984	3495	7550979443186293	CMakeFiles/NationalWar.dir/NationalWar_autogen/mocs_compilation.cpp.obj	9e60d7fa9bb227e1
@@ -11,4 +10,40 @@
 1054	2920	7550979437417250	CMakeFiles/NationalWar.dir/province.cpp.obj	9f088169c2ae5810
 1041	3637	7550979444588233	CMakeFiles/NationalWar.dir/game.cpp.obj	f805e6b6096a7a6d
 1068	2533	7550979433560136	CMakeFiles/NationalWar.dir/troop.cpp.obj	8f1df993e5b6fb99
-8	982	7550979417499401	E:/C&C++/Qt/War and Peace/cmake-build-debugqt/NationalWar_autogen/mocs_compilation.cpp	da279142d6235d92
+6	929	7551057826675007	NationalWar_autogen/timestamp	391927069dbccf45
+6	929	7551057826675007	NationalWar_autogen/mocs_compilation.cpp	391927069dbccf45
+6	929	7551057826675007	E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/timestamp	391927069dbccf45
+6	929	7551057826675007	E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/mocs_compilation.cpp	391927069dbccf45
+985	2308	7551057841029360	CMakeFiles/NationalWar.dir/troop.cpp.obj	4e4f3a795cc3da6d
+952	2573	7551057843686606	CMakeFiles/NationalWar.dir/starter.cpp.obj	a6baa7a5efe1d160
+975	2635	7551057844293779	CMakeFiles/NationalWar.dir/province.cpp.obj	b721a7221c771de5
+944	3176	7551057849716313	CMakeFiles/NationalWar.dir/mainwindow.cpp.obj	9e80485f1ee93f73
+937	3209	7551057850049436	CMakeFiles/NationalWar.dir/main.cpp.obj	1160f6f10b3c8a9f
+931	3335	7551057851301064	CMakeFiles/NationalWar.dir/NationalWar_autogen/mocs_compilation.cpp.obj	8a752a58e60f7b99
+968	3439	7551057852325601	CMakeFiles/NationalWar.dir/game.cpp.obj	7ecadcea9cb46854
+10	189	7551058059842086	NationalWar_autogen/timestamp	391927069dbccf45
+10	189	7551058059842086	NationalWar_autogen/mocs_compilation.cpp	391927069dbccf45
+10	189	7551058059842086	E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/timestamp	391927069dbccf45
+10	189	7551058059842086	E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/mocs_compilation.cpp	391927069dbccf45
+227	1818	7551058075661412	CMakeFiles/NationalWar.dir/uniqueqpushbutton.cpp.obj	afcb03866ca260c8
+249	1821	7551058075724069	CMakeFiles/NationalWar.dir/troop.cpp.obj	4e4f3a795cc3da6d
+218	1992	7551058077689334	CMakeFiles/NationalWar.dir/starter.cpp.obj	a6baa7a5efe1d160
+241	2145	7551058079047343	CMakeFiles/NationalWar.dir/province.cpp.obj	b721a7221c771de5
+211	2603	7551058083814768	CMakeFiles/NationalWar.dir/mainwindow.cpp.obj	9e80485f1ee93f73
+204	2644	7551058084185260	CMakeFiles/NationalWar.dir/main.cpp.obj	1160f6f10b3c8a9f
+197	2770	7551058085661580	CMakeFiles/NationalWar.dir/NationalWar_autogen/mocs_compilation.cpp.obj	8a752a58e60f7b99
+233	2798	7551058085936402	CMakeFiles/NationalWar.dir/game.cpp.obj	7ecadcea9cb46854
+2798	3150	7551058089063553	NationalWar.exe	77adaf00b4bc6ec9
+8	908	7551063680375312	NationalWar_autogen/timestamp	391927069dbccf45
+8	908	7551063680375312	NationalWar_autogen/mocs_compilation.cpp	391927069dbccf45
+8	908	7551063680375312	E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/timestamp	391927069dbccf45
+8	908	7551063680375312	E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/mocs_compilation.cpp	391927069dbccf45
+989	2373	7551063696538282	CMakeFiles/NationalWar.dir/troop.cpp.obj	4e4f3a795cc3da6d
+954	2442	7551063697239205	CMakeFiles/NationalWar.dir/uniqueqpushbutton.cpp.obj	afcb03866ca260c8
+940	2676	7551063699572460	CMakeFiles/NationalWar.dir/starter.cpp.obj	a6baa7a5efe1d160
+979	2786	7551063700670225	CMakeFiles/NationalWar.dir/province.cpp.obj	b721a7221c771de5
+918	3369	7551063706511436	CMakeFiles/NationalWar.dir/main.cpp.obj	1160f6f10b3c8a9f
+928	3417	7551063706996548	CMakeFiles/NationalWar.dir/mainwindow.cpp.obj	9e80485f1ee93f73
+910	3498	7551063707802265	CMakeFiles/NationalWar.dir/NationalWar_autogen/mocs_compilation.cpp.obj	8a752a58e60f7b99
+969	3607	7551063708888628	CMakeFiles/NationalWar.dir/game.cpp.obj	7ecadcea9cb46854
+3607	3929	7551063712074320	NationalWar.exe	77adaf00b4bc6ec9

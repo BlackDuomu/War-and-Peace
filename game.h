@@ -30,6 +30,7 @@ void touch(Province &p);
     void stopDate();
     void fastDate();
     void slowDate();
+    void induction(Province &p);
 public:
     Game(int width,int height) ;
     void mousePressEvent(QMouseEvent *event);
