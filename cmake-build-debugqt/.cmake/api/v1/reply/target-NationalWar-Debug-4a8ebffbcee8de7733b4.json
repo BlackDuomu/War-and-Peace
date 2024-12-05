@@ -400,11 +400,11 @@
 				},
 				{
 					"backtrace" : 7,
-					"define" : "QT_TESTCASE_BUILDDIR=\"E:/C&C++/Qt/War and Peace/cmake-build-debugqt\""
+					"define" : "QT_TESTCASE_BUILDDIR=\"E:/C&C++/Qt/NationalWar/cmake-build-debugqt\""
 				},
 				{
 					"backtrace" : 7,
-					"define" : "QT_TESTCASE_SOURCEDIR=\"E:/C&C++/Qt/War and Peace\""
+					"define" : "QT_TESTCASE_SOURCEDIR=\"E:/C&C++/Qt/NationalWar\""
 				},
 				{
 					"backtrace" : 7,
@@ -443,7 +443,7 @@
 			[
 				{
 					"backtrace" : 0,
-					"path" : "E:/C&C++/Qt/War and Peace/cmake-build-debugqt/NationalWar_autogen/include"
+					"path" : "E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/include"
 				},
 				{
 					"backtrace" : 38,
@@ -512,11 +512,11 @@
 	"dependencies" : 
 	[
 		{
-			"backtrace" : 0,
-			"id" : "NationalWar_autogen::@6890427a1f51a3e7e1df"
+			"id" : "NationalWar_autogen_timestamp_deps::@6890427a1f51a3e7e1df"
 		},
 		{
-			"id" : "NationalWar_autogen_timestamp_deps::@6890427a1f51a3e7e1df"
+			"backtrace" : 0,
+			"id" : "NationalWar_autogen::@6890427a1f51a3e7e1df"
 		}
 	],
 	"id" : "NationalWar::@6890427a1f51a3e7e1df",

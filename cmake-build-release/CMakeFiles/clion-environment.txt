@@ -1,4 +1,4 @@
-ToolSet: 11.0 w64 (local)@D:\JetBrains\CLion 2023.3.4\bin\mingw
+ToolSet: 10.0 w64 (local)@D:\Qt\Tools\mingw1120_64
 Ninja: 1.11.1@D:\JetBrains\CLion 2023.3.4\bin\ninja\win\x64\ninja.exe
 Options: 
 
