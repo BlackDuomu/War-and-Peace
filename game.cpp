@@ -1,0 +1,601 @@
+#include "game.h"
+
+inline int positionToNumber(int x,int y,int rowNum){
+return y*rowNum+x;
+}
+const int rowNum=20;
+const int columnNum=44;
+const int judgeNum=positionToNumber(rowNum/2,columnNum/2,rowNum);
+Game::Game(int width,int height):width(width),height(height)  {
+    //initialize
+
+   generator= QRandomGenerator(QTime::currentTime().msec());
+    selectedProvince = nullptr;
+    provincePopulationText= nullptr;
+    provinceMoneyText= nullptr;
+     provinceTaxText= nullptr;
+    gameDate= QDate::currentDate();
+    //counter = 0;
+    setHorizontalScrollBarPolicy(Qt::ScrollBarAlwaysOff);
+    setVerticalScrollBarPolicy(Qt::ScrollBarAlwaysOff);
+    m_scaleFactor = 0.8;//0.5ppppppppp
+    m_minScaleFactor = 0.4;
+    m_maxScaleFactor = 1.0;
+    QTransform * transform = new QTransform;
+    transform->scale(m_scaleFactor, m_scaleFactor);
+    this->setTransform(* transform);
+    delete transform;
+
+    scene = new QGraphicsScene;
+    setScene(scene);
+    scene->setSceneRect(0,0,width,height);
+
+    //set province
+QPushButton * t = new QPushButton();
+    // 120:100
+    srand(time(nullptr));
+   // Province * p = new Province( 0,0,120,QPixmap("E:/C&C++/Qt/NationalWar/res/province/1.png"),* scene,3,width,height,0,0,rowNum);
+    for(int i=0;i<columnNum;i++){
+        for(int j=0;j<rowNum;j++){
+           // Seed the generator
+           int tem=rand()%6+1;
+           QString name =QString::number(tem);
+            QString terrain="E:/C&C++/Qt/NationalWar/res/province/"+name+".png";
+//            std::string terrain;
+//            if(j<10)   terrain="E:/C&C++/Qt/NationalWar/res/province/"+std::to_string(1)+".png";
+//            else     terrain="E:/C&C++/Qt/NationalWar/res/province/"+std::to_string(2)+".png";
+if(i==0||i==1||i==2||i==columnNum-3||i==columnNum-2||i==columnNum-1||j==1) terrain="E:/C&C++/Qt/NationalWar/res/province/"+QString::number(3)+".png";
+            provinces.append(new Province((j-5)*120*3/2+(i%2)*120*3/4,(i-11)*100/2,120,
+                                                      QPixmap(terrain),
+                                                      * scene,tem,width,height,i,j,rowNum)) ;
+            connect(provinces[positionToNumber(j, i, rowNum)]->button, &QPushButton::clicked, [=]() {
+                touch(* provinces[positionToNumber(j, i, rowNum)]);
+            });
+            }
+
+    }
+    setPosition();
+
+//set boundary
+  //up
+    up_boundary = new QGraphicsRectItem(provinces[0]->leftX()-provinces[0]->width()/2.0, provinces[0]->y()-provinces[0]->height(), provinces[rowNum-1]->rightX()-provinces[0]->leftX()+provinces[0]->width(), provinces[0]->height());
+    up_boundary->setBrush(QColorConstants::Svg::brown);
+    up_boundary->setZValue(12);
+    scene->addItem(up_boundary);
+    up_boundary->show();
+
+  //down
+    down_boundary = new QGraphicsRectItem(provinces[0]->leftX()-provinces[0]->width()/2.0, provinces[positionToNumber(0,columnNum-1,rowNum)]->y(), provinces[rowNum-1]->rightX()-provinces[0]->leftX()+provinces[0]->width(), provinces[0]->height());
+    down_boundary->setBrush(QColorConstants::Svg::brown); // Set the fill color
+    down_boundary->setZValue(12);
+//    rectItem->setPen(QPen(Qt::black, 2)); // Set the outline color and width
+    scene->addItem(down_boundary);
+    down_boundary->show();
+
+    //set time change
+
+    dateTimer = new QTimer();
+    dateTimer->start(1000);
+    connect(dateTimer, SIGNAL(timeout()),this, SLOT(dateChange()));
+    stopDate();
+
+// normalize terrain
+    for(int i=0;i<5;i++){
+        checkTerrain();
+
+    }
+    for(int i=0;i<20;i++){
+        checkMountainAndSea();
+    }
+
+    //set province details
+
+    setDetails();
+
+
+
+//set statusbar
+
+    attackNum=0;
+    moneyNum=0;
+    populationNum=0;
+    setStatusBar();
+    setShowDetails();
+    //test position
+
+//const int time=10;
+//    QTimer * timer = new QTimer;
+//    timer->start(time);
+//    connect(timer, SIGNAL(timeout()),this,SLOT(timeTrick()));
+
+
+
+
+
+
+
+
+
+troops.append(new Troop(provinces[judgeNum]->x()+5,provinces[judgeNum]->y(),provinces[judgeNum]->width(),provinces[judgeNum]->height(),* scene,QPixmap("E:/C&C++/Qt/NationalWar/res/troop/tank.png")));
+    //Troop * t = new Troop(provinces[judgeNum]->x(),provinces[judgeNum]->y(),provinces[judgeNum]->width(),provinces[judgeNum]->height(),* scene,QPixmap("E:/C&C++/Qt/NationalWar/res/troop/tank.png"));
+//QPushButton *b=new QPushButton;
+//scene->addWidget(b);
+
+}
+
+void Game::mousePressEvent(QMouseEvent *event) {
+    if (event->button() == Qt::LeftButton) {
+        m_initialMousePos = event->pos();
+    }
+}
+
+void Game::mouseMoveEvent(QMouseEvent *event) {
+
+        if (event->buttons() == Qt::LeftButton) {
+
+            QPointF delta =  m_initialMousePos-event->pos() ;
+            QRectF rect = sceneRect();
+            rect.translate(delta/m_scaleFactor);
+            setSceneRect(rect);
+            m_initialMousePos = event->pos();
+//            QTransform * transform = new QTransform;
+//            transform->scale(1.0, 1.0);
+            QRect viewportRect = viewport()->rect();
+            QRectF visibleSceneRect = mapToScene(viewportRect).boundingRect();
+//            qDebug()<<provinces[judgeNum]->x<<" "<<provinces[judgeNum]->y<<" "<<visibleSceneRect;
+
+            checkPosition(visibleSceneRect);
+            changeStatusBar();
+            changeDetailBar();
+        }
+
+
+}
+
+void Game::wheelEvent(QWheelEvent *event) {
+    const int n = 105;
+    double delta = event->angleDelta().y();
+
+    if (delta > 0) {
+        // Zoom in
+        m_scaleFactor = m_scaleFactor * delta/n;
+        if (m_scaleFactor > m_maxScaleFactor) {
+            m_scaleFactor = m_maxScaleFactor;
+        }
+    } else {
+        // Zoom out
+        m_scaleFactor= - m_scaleFactor / delta*n;
+        if (m_scaleFactor < m_minScaleFactor) {
+            m_scaleFactor = m_minScaleFactor;
+        }
+    }
+    //set origin
+
+//    QPointF centerPoint = mapToScene(QCursor::pos());
+//    qDebug()<<QCursor::pos();
+//    QRectF rect = sceneRect();
+//    rect.translate(centerPoint);
+//    setSceneRect(rect);
+//    QTransform * transformCenter = new QTransform;
+//    transformCenter->translate(-centerPoint.x(), -centerPoint.y());
+//    this->setTransform(* transformCenter);
+
+//    change size
+
+    QTransform * transform = new QTransform;
+    transform->scale(m_scaleFactor, m_scaleFactor);
+    this->setTransform(* transform);
+    delete transform;
+
+    //set back
+
+//    rect.translate(-centerPoint);
+//    setSceneRect(rect);
+//    transformCenter->translate(centerPoint.x(), centerPoint.y());
+//    this->setTransform(* transformCenter);
+    changeStatusBar();
+    changeDetailBar();
+    }
+
+void Game::keyPressEvent(QKeyEvent *event) {
+    switch( event->key()) {
+        case Qt::Key_Space:
+            stopDate();
+            break;
+        case Qt::Key_Up   :
+            fastDate();
+            break;
+        case Qt::Key_Down:
+            slowDate();
+            break;
+    }
+}
+
+
+void Game::setPosition() {
+    for(int y=0;y<columnNum;y++){
+        for(int x=0;x<rowNum;x++) {
+
+
+            Province * leftUp = nullptr;
+            Province * Up = nullptr;
+            Province* rightUp = nullptr;
+            Province* rightDown= nullptr;
+            Province* leftDown= nullptr ;
+            Province* Down= nullptr;
+
+            if((x - !(y % 2)<0)||(x - !(y % 2)>19)||(y - 1<0)||(y - 1>43)){
+                if(y==0){
+
+                }
+                else{
+                    leftUp = provinces[positionToNumber(19,y-1, rowNum)];
+                }
+            }
+            else{
+                leftUp = provinces[positionToNumber(x - !(y % 2), y - 1, rowNum)];
+            }
+            if(x<0||x>19||y - 2<0||y - 2>43){
+
+            }
+            else{
+                Up = provinces[positionToNumber(x, y - 2, rowNum)];
+            }
+            if(x + 1 - !(y % 2)<0||x + 1 - !(y % 2)>19||y - 1<0||y - 1>43){
+                if(y==0){
+
+                }
+                else{
+                    rightUp = provinces[positionToNumber(0, y - 1, rowNum)];
+                }
+            }
+            else{
+                rightUp = provinces[positionToNumber(x + 1 - !(y % 2), y - 1, rowNum)];
+            }
+            if(x + 1 - !(y % 2)<0||x + 1 - !(y % 2)>19||y + 1<0||y + 1>43){
+                if(y==43){}
+                else{ rightUp = provinces[positionToNumber(0, y + 1, rowNum)]; }
+            }
+            else{
+                rightDown = provinces[positionToNumber(x + 1 - !(y % 2), y + 1, rowNum)];
+            }
+
+            if(x<0||x>19||y + 2<0||y + 2>43){
+
+            }
+            else{
+                Down = provinces[positionToNumber(x, y + 2, rowNum)];
+            }
+            if(x - !(y % 2)<0||x - !(y % 2)>19||y + 1<0||y + 1>43){
+                if(y==43){}
+                else{
+                    leftDown = provinces[positionToNumber(19,y+1, rowNum)];}
+
+            }
+            else{
+                leftDown = provinces[positionToNumber(x - !(y % 2), y + 1, rowNum)];
+            }
+
+
+
+
+
+
+
+
+
+
+
+
+            provinces[positionToNumber(x,y,rowNum)]->setLocation(leftUp,Up,rightUp,rightDown,leftDown,Down);
+//            provinces[positionToNumber(x,y,rowNum)]->ifOut();
+
+        }
+    }
+}
+
+void Game::checkPosition( QRectF rect) {
+
+
+if(!rect.contains(provinces[judgeNum]->x(),provinces[judgeNum]->y())){
+
+    int position;
+//    qDebug()<<"left:"<<rect.left();
+//    qDebug()<<"right:"<<rect.right();
+    if(rect.left()>provinces[judgeNum]->x()){
+        position=0;//left
+
+//         qDebug()<<"left "<<provinces[judgeNum]->x<<" "<<rect.left();
+
+    }
+
+    if(rect.right()<provinces[judgeNum]->x()){
+//        qDebug()<<"right"<<provinces[judgeNum]->x<<" "<<rect.right();
+        position=1;//right
+    }
+    for (auto & province : provinces) {
+        province->changePosition(position);
+
+    }
+    up_boundary->setRect(provinces[0]->leftX()-provinces[0]->width()/2.0, provinces[0]->y()-provinces[0]->height(), provinces[rowNum-1]->rightX()-provinces[0]->leftX()+provinces[0]->width(), provinces[0]->height());
+    down_boundary->setRect(provinces[0]->leftX()-provinces[0]->width()/2.0, provinces[positionToNumber(0,columnNum-1,rowNum)]->y(), provinces[rowNum-1]->rightX()-provinces[0]->leftX()+provinces[0]->width(), provinces[0]->height());
+//    qDebug()<<"after left "<<provinces[judgeNum]->x<<" "<<rect.left();
+//    qDebug()<<"after right"<<provinces[judgeNum]->x<<" "<<rect.right();
+//    provinces[450]->hideAroundProvince();
+}
+}
+
+//void Game::timeTrick() {
+//
+//    if(counter/2>=provinces.size()) return;
+////    qDebug()<<counter<<"\n"<<counter%2<<"\n"<<counter/2<<"no";
+//if(!(counter%2)){
+//    provinces[counter/2]->hideAroundProvince();
+//    qDebug()<<"hide "<<counter/2;
+//}
+//else{
+//    provinces[counter/2]->showAroundProvince();
+//    qDebug()<<"show "<<counter/2;
+//}
+//counter++;
+//}
+
+void Game::setStatusBar() {
+    for(Province * province : provinces){
+        populationNum=populationNum+province->population();
+    }
+
+    QRect viewportRect = viewport()->rect();
+    QRectF visibleSceneRect = mapToScene(viewportRect).boundingRect();
+    statusBar = new QGraphicsRectItem(visibleSceneRect.x(),visibleSceneRect.y (),visibleSceneRect.width(),visibleSceneRect.height()/24);
+    statusBar->setBrush(QColorConstants::Svg::brown);
+    statusBar->setZValue(13);
+    scene->addItem(statusBar);
+
+
+    statusBar->show();
+    stopButton= new  uniqueQPushButton(QPixmap("E:/C&C++/Qt/NationalWar/res/buttons/stop.png"),* scene,visibleSceneRect.x()+visibleSceneRect.width()-visibleSceneRect.height()/24,visibleSceneRect.y(),visibleSceneRect.height()/24,visibleSceneRect.height()/24);
+    stopButton->setZValue(14);
+    connect(stopButton, SIGNAL(clicked()),this, SLOT(stopDate()));
+
+    QPixmap attackImage = QPixmap("E:/C&C++/Qt/NationalWar/res/statusIcon/attack.png");
+    attackIcon = new QGraphicsPixmapItem(attackImage);
+    QTransform transform1;
+    transform1.scale(attackIcon->x()/visibleSceneRect.height()*24,attackIcon->y()/visibleSceneRect.height()*24);
+    attackIcon->setTransform(transform1);
+    scene->addItem(attackIcon);
+    attackIcon->setPos(visibleSceneRect.x()+visibleSceneRect.width()/36*20,visibleSceneRect.y ());
+    attackIcon->setZValue(14);
+    attackText = new QGraphicsTextItem(intToString(attackNum));
+    attackText->setFont(QFont("Arial", visibleSceneRect.height()/36));
+    attackText->setZValue(15);
+    attackText->setDefaultTextColor(Qt::black);
+    scene->addItem(attackText);
+    attackText->setPos(visibleSceneRect.x()+visibleSceneRect.width()/36*20+visibleSceneRect.height()/24,visibleSceneRect.y ());
+    attackText->show();
+
+    QPixmap moneyImage = QPixmap("E:/C&C++/Qt/NationalWar/res/statusIcon/money.png");
+    moneyIcon = new QGraphicsPixmapItem(moneyImage);
+    QTransform transform2;
+    transform2.scale(moneyIcon->x()/visibleSceneRect.height()*24,moneyIcon->y()/visibleSceneRect.height()*24);
+    moneyIcon->setTransform(transform2);
+    scene->addItem(moneyIcon);
+    moneyIcon->setPos(visibleSceneRect.x()+visibleSceneRect.width()/4*3-visibleSceneRect.height()/10,visibleSceneRect.y ());
+    moneyIcon->setZValue(14);
+    moneyText = new QGraphicsTextItem(intToString(moneyNum));
+    moneyText->setFont(QFont("Arial", visibleSceneRect.height()/36));
+    moneyText->setZValue(15);
+    moneyText->setDefaultTextColor(Qt::black);
+    scene->addItem(moneyText);
+    moneyText->setPos(visibleSceneRect.x()+visibleSceneRect.width()/4*3-visibleSceneRect.height()/10+visibleSceneRect.height()/24,visibleSceneRect.y ());
+    moneyText->show();
+
+    QPixmap soldierImage = QPixmap("E:/C&C++/Qt/NationalWar/res/statusIcon/soldier.png");
+
+    soldierIcon = new QGraphicsPixmapItem(soldierImage);
+    QTransform transform3;
+    transform3.scale(soldierIcon->x()/visibleSceneRect.height()*24,soldierIcon->y()/visibleSceneRect.height()*24);
+    soldierIcon->setTransform(transform3);
+    scene->addItem(soldierIcon);
+    soldierIcon->setPos(visibleSceneRect.x()+visibleSceneRect.width()/18*17-visibleSceneRect.height()/5,visibleSceneRect.y ());
+    soldierIcon->setZValue(14);
+    soldierText = new QGraphicsTextItem(intToString(populationNum));
+    soldierText->setFont(QFont("Arial", visibleSceneRect.height()/36));
+    soldierText->setZValue(15);
+    soldierText->setDefaultTextColor(Qt::black);
+    scene->addItem(soldierText);
+    soldierText->setPos(visibleSceneRect.x()+visibleSceneRect.width()/18*17-visibleSceneRect.height()/5+visibleSceneRect.height()/24,visibleSceneRect.y ());
+    soldierText->show();
+
+   dateText = new QGraphicsTextItem(gameDate.toString("yyyy-MM-dd"));
+    dateText->setFont(QFont("Arial", visibleSceneRect.height()/36));
+    dateText->setZValue(15);
+    dateText->setDefaultTextColor(Qt::black);
+    scene->addItem(dateText);
+    dateText->setPos(visibleSceneRect.x()+visibleSceneRect.width()/8,visibleSceneRect.y ());
+    dateText->show();
+}
+
+void Game::changeStatusBar() {
+    QRect viewportRect = viewport()->rect();
+    QRectF visibleSceneRect = mapToScene(viewportRect).boundingRect();
+
+    statusBar->setRect(visibleSceneRect.x(),visibleSceneRect.y (),visibleSceneRect.width(),visibleSceneRect.height()/24);
+
+    stopButton->setPos(visibleSceneRect.x()+visibleSceneRect.width()-visibleSceneRect.height()/24,visibleSceneRect.y(),visibleSceneRect.height()/24,visibleSceneRect.height()/24);
+
+
+    attackIcon->setPos(visibleSceneRect.x()+visibleSceneRect.width()/36*20,visibleSceneRect.y ());
+    QTransform transform1;
+    QRectF rect1 = attackIcon->boundingRect();
+    transform1.scale(visibleSceneRect.height()/24/rect1.width(), visibleSceneRect.height()/24/rect1.height());
+    attackIcon->setTransform(transform1);
+
+    moneyIcon->setPos(visibleSceneRect.x()+visibleSceneRect.width()/4*3-visibleSceneRect.height()/10,visibleSceneRect.y ());
+    QTransform transform2;
+    QRectF rect2 = moneyIcon->boundingRect();
+    transform2.scale(visibleSceneRect.height()/24/rect2.width(), visibleSceneRect.height()/24/rect2.height());
+    moneyIcon->setTransform(transform2);
+
+    soldierIcon->setPos(visibleSceneRect.x()+visibleSceneRect.width()/18*17-visibleSceneRect.height()/5,visibleSceneRect.y ());
+    QTransform transform3;
+    QRectF rect3 = soldierIcon->boundingRect();
+    transform3.scale(visibleSceneRect.height()/24/rect3.width(), visibleSceneRect.height()/24/rect3.height());
+    soldierIcon->setTransform(transform3);
+
+    attackText->setPos(visibleSceneRect.x()+visibleSceneRect.width()/36*20+visibleSceneRect.height()/24,visibleSceneRect.y ());
+    attackText->setFont(QFont("Arial", visibleSceneRect.height()/36));
+
+    moneyText->setPos(visibleSceneRect.x()+visibleSceneRect.width()/4*3-visibleSceneRect.height()/10+visibleSceneRect.height()/24,visibleSceneRect.y ());
+    moneyText->setFont(QFont("Arial", visibleSceneRect.height()/36));
+
+    soldierText->setPos(visibleSceneRect.x()+visibleSceneRect.width()/18*17-visibleSceneRect.height()/5+visibleSceneRect.height()/24,visibleSceneRect.y ());
+    soldierText->setFont(QFont("Arial", visibleSceneRect.height()/36));
+
+    dateText->setPos(visibleSceneRect.x()+visibleSceneRect.width()/8,visibleSceneRect.y ());
+    dateText->setFont(QFont("Alex Brush", visibleSceneRect.height()/36));
+
+}
+
+void Game::touch(Province & p) {
+    if(selectedProvince!= nullptr) selectedProvince->getPicture()->setGraphicsEffect(nullptr);
+    selectedProvince = & p;
+    QGraphicsColorizeEffect *effect = new QGraphicsColorizeEffect;
+    effect->setColor(Qt::darkGreen); // Set the desired hue
+    p.getPicture()->setGraphicsEffect(effect);
+    QRect viewportRect = viewport()->rect();
+    QRectF visibleSceneRect = mapToScene(viewportRect).boundingRect();
+    detailsBar->setRect(visibleSceneRect.x(),visibleSceneRect.y()+visibleSceneRect.height()/4*3,visibleSceneRect.width()/4,visibleSceneRect.height()/4);
+    detailsBar->show();
+    if(provincePopulationText!= nullptr) delete provincePopulationText;
+    if(provinceMoneyText!= nullptr) delete provinceMoneyText;
+    if(provinceTaxText!= nullptr) delete provinceTaxText;
+    provincePopulationText = new QGraphicsTextItem("Population:"+intToString(p.population()));
+    provincePopulationText->setFont(QFont("Arial", visibleSceneRect.height()/36));
+    provincePopulationText->setZValue(15);
+    provincePopulationText->setDefaultTextColor(Qt::black);
+    scene->addItem(provincePopulationText);
+    provincePopulationText->setPos(visibleSceneRect.x(),visibleSceneRect.y()+visibleSceneRect.height()/4*3);
+    provincePopulationText->show();
+    provinceMoneyText = new QGraphicsTextItem("Money:"+intToString(p.money()));
+    provinceMoneyText->setFont(QFont("Arial", visibleSceneRect.height()/36));
+    provinceMoneyText->setZValue(15);
+    provinceMoneyText->setDefaultTextColor(Qt::black);
+    scene->addItem(provinceMoneyText);
+    provinceMoneyText->setPos(visibleSceneRect.x(),visibleSceneRect.y()+visibleSceneRect.height()/4*3+visibleSceneRect.height()/72*3);
+    provinceMoneyText->show();
+    provinceTaxText = new QGraphicsTextItem("Tax:"+intToString(p.tax()));
+    provinceTaxText->setFont(QFont("Arial", visibleSceneRect.height()/36));
+    provinceTaxText->setZValue(15);
+    provinceTaxText->setDefaultTextColor(Qt::black);
+    scene->addItem(provinceTaxText);
+    provinceTaxText->setPos(visibleSceneRect.x(),visibleSceneRect.y()+visibleSceneRect.height()/4*3+visibleSceneRect.height()/12);
+    provinceTaxText->show();
+    if(inductButton!= nullptr) delete inductButton;
+    inductButton = new uniqueQPushButton( QPixmap("E:/C&C++/Qt/NationalWar/res/buttons/button.png"),* scene,visibleSceneRect.x()+visibleSceneRect.width()/16,visibleSceneRect.y()+visibleSceneRect.height()/32*30,visibleSceneRect.width()/8,visibleSceneRect.height()/32);
+    inductButton->setText("Induct");
+    scene->addWidget(inductButton);
+    inductButton->setZValue(17);
+    inductButton->show();
+}
+
+void Game::touch(Troop &t) {
+
+
+}
+
+void Game::setShowDetails() {
+    QRect viewportRect = viewport()->rect();
+    QRectF visibleSceneRect = mapToScene(viewportRect).boundingRect();
+    detailsBar = new QGraphicsRectItem(visibleSceneRect.x(),visibleSceneRect.y()+visibleSceneRect.height()/4*3,visibleSceneRect.width()/4,visibleSceneRect.height()/4);
+    detailsBar->setBrush(QColorConstants::Svg::brown);
+    detailsBar->setZValue(14);
+    scene->addItem(detailsBar);
+    detailsBar->hide();
+}
+void Game::changeDetailBar(){
+    if(detailsBar->isVisible()){
+        QRect viewportRect = viewport()->rect();
+        QRectF visibleSceneRect = mapToScene(viewportRect).boundingRect();
+        detailsBar->setRect(visibleSceneRect.x(),visibleSceneRect.y()+visibleSceneRect.height()/4*3,visibleSceneRect.width()/4,visibleSceneRect.height()/4);
+        provincePopulationText->setFont(QFont("Arial", visibleSceneRect.height()/36));
+        provincePopulationText->setPos(visibleSceneRect.x(),visibleSceneRect.y()+visibleSceneRect.height()/4*3);
+        provinceMoneyText->setFont(QFont("Arial", visibleSceneRect.height()/36));
+        provinceMoneyText->setPos(visibleSceneRect.x(),visibleSceneRect.y()+visibleSceneRect.height()/4*3+visibleSceneRect.height()/72*3);
+        provinceTaxText->setFont(QFont("Arial", visibleSceneRect.height()/36));
+        provinceTaxText->setPos(visibleSceneRect.x(),visibleSceneRect.y()+visibleSceneRect.height()/4*3+visibleSceneRect.height()/12);
+        inductButton->setPos(visibleSceneRect.x()+visibleSceneRect.width()/16,visibleSceneRect.y()+visibleSceneRect.height()/32*30,visibleSceneRect.width()/8,visibleSceneRect.height()/32);
+
+
+    }
+}
+
+void Game::dateChange() {
+    gameDate=gameDate.addDays(1);
+    dateText->setPlainText(gameDate.toString("yyyy-MM-dd"));
+}
+
+void Game::stopDate() {
+    if(dateTimer->isActive()) dateTimer->stop();
+    else dateTimer->start();
+//qDebug()<<"ss";
+}
+
+void Game::fastDate() {
+    if(dateTimer->interval()>100) dateTimer->setInterval(dateTimer->interval()-100);
+
+}
+
+void Game::slowDate() {
+    dateTimer->setInterval(dateTimer->interval()+100);
+}
+
+void Game::checkTerrain() {
+
+for(Province * province : provinces){
+    province->terrainNormalization();
+}
+}
+
+void Game::checkMountainAndSea() {
+    for(Province * province : provinces){
+        province->mountainAndSeaNormalization();
+    }
+
+}
+void Game::setDetails() {
+    generator.seed(QTime::currentTime().msec());
+    for(Province * province : provinces){
+
+        province->setDetail(generator);
+    }
+
+}
+
+QString Game::intToString(unsigned int n) {
+    if(n<1000) return QString::number(n);
+    if(n<1000000){
+        unsigned int nBig=n/1000;
+        unsigned int nSmall=n%1000;
+        return QString::number(nBig)+'.'+ QString::number(nSmall)[0]+'K';
+    }
+    if(n<1000000000){
+        unsigned int nBig=n/1000000;
+        unsigned int nSmall=n%1000000;
+        return QString::number(nBig)+'.'+ QString::number(nSmall)[0]+'M';
+    }
+    if(n<1000000000000){
+        unsigned int nBig=n/1000000000;
+        unsigned int nSmall=n%1000000000;
+        return QString::number(nBig)+'.'+ QString::number(nSmall)[0]+'G';
+    }
+    return "out of range";
+}
+
+
+
+
+
+
+
+

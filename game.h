@@ -1,0 +1,86 @@
+#ifndef GAME_H
+#define GAME_H
+
+#include<QObject>
+#include<QGraphicsView>
+#include<QGraphicsScene>
+#include <QMimeData>
+#include <QDrag>
+#include <QMouseEvent>
+#include <QWheelEvent>
+#include <Qvector>
+#include <QTimer>
+#include <QGraphicsTextItem>
+#include <QDate>
+#include "province.h"
+#include "troop.h"
+#include "uniqueqpushbutton.h"
+#include <QTest>
+
+
+
+class Game:public QGraphicsView
+{
+    Q_OBJECT
+    public slots:
+//    void timeTrick();
+void touch(Province &p);
+    void touch(Troop &t);
+    void dateChange();
+    void stopDate();
+    void fastDate();
+    void slowDate();
+public:
+    Game(int width,int height) ;
+    void mousePressEvent(QMouseEvent *event);
+    void mouseMoveEvent(QMouseEvent *event) ;
+    void wheelEvent(QWheelEvent *event);
+    void keyPressEvent(QKeyEvent *event);
+    void setPosition();
+    void checkPosition(QRectF rect);
+    void checkTerrain();
+    void checkMountainAndSea();
+    void setDetails();
+    QRandomGenerator generator;
+private:
+    QString intToString(unsigned int n);
+    QTimer * dateTimer;
+    QDate gameDate;
+    QGraphicsTextItem * dateText;
+    Province * selectedProvince;
+    QGraphicsScene * scene;
+    int width;
+    int height;
+    QGraphicsRectItem * statusBar;
+    uniqueQPushButton * stopButton;
+    QPointF m_initialMousePos;
+    qreal m_scaleFactor ;
+    qreal m_minScaleFactor;
+    qreal m_maxScaleFactor;
+    QGraphicsRectItem * up_boundary;
+    QGraphicsRectItem * down_boundary;
+    QVector<Province *> provinces;
+    QVector<Troop *> troops;
+    void setStatusBar();
+    void changeStatusBar();
+void setShowDetails();
+    void changeDetailBar();
+    QGraphicsRectItem *detailsBar;
+    QGraphicsPixmapItem *attackIcon;
+    QGraphicsPixmapItem *moneyIcon;
+    QGraphicsPixmapItem *soldierIcon;
+    unsigned int attackNum;
+    unsigned int moneyNum;
+    unsigned int populationNum;
+    QGraphicsTextItem * attackText;
+    QGraphicsTextItem * moneyText;
+    QGraphicsTextItem * soldierText;
+    QGraphicsTextItem * provincePopulationText;
+    QGraphicsTextItem * provinceMoneyText;
+    QGraphicsTextItem * provinceTaxText;
+    uniqueQPushButton * inductButton;
+
+    //int counter;
+};
+
+#endif // GAME_H

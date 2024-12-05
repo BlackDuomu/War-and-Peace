@@ -1,0 +1,14 @@
+# ninja log v5
+1029	2556	7550979433777671	CMakeFiles/NationalWar.dir/uniqueqpushbutton.cpp.obj	b961edddeba5b6e3
+8	982	7550979417499401	E:/C&C++/Qt/War and Peace/cmake-build-debugqt/NationalWar_autogen/timestamp	da279142d6235d92
+3637	3971	7550979447907186	NationalWar.exe	a928bd16223d2235
+8	982	7550979417499401	NationalWar_autogen/timestamp	da279142d6235d92
+984	3495	7550979443186293	CMakeFiles/NationalWar.dir/NationalWar_autogen/mocs_compilation.cpp.obj	9e60d7fa9bb227e1
+8	982	7550979417499401	NationalWar_autogen/mocs_compilation.cpp	da279142d6235d92
+1006	3466	7550979442894441	CMakeFiles/NationalWar.dir/mainwindow.cpp.obj	da300b936091f282
+995	3408	7550979442313394	CMakeFiles/NationalWar.dir/main.cpp.obj	853bcdb85f6b1086
+1017	2805	7550979436278816	CMakeFiles/NationalWar.dir/starter.cpp.obj	35f73a2f6b1b5e12
+1054	2920	7550979437417250	CMakeFiles/NationalWar.dir/province.cpp.obj	9f088169c2ae5810
+1041	3637	7550979444588233	CMakeFiles/NationalWar.dir/game.cpp.obj	f805e6b6096a7a6d
+1068	2533	7550979433560136	CMakeFiles/NationalWar.dir/troop.cpp.obj	8f1df993e5b6fb99
+8	982	7550979417499401	E:/C&C++/Qt/War and Peace/cmake-build-debugqt/NationalWar_autogen/mocs_compilation.cpp	da279142d6235d92
