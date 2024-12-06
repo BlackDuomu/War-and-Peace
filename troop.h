@@ -12,13 +12,15 @@ class Troop:public QWidget
 Q_OBJECT
 public:
     Troop(int ax,int ay,int aw,int ah,QGraphicsScene & scene,QPixmap image);
+    QPushButton * button;
+    QGraphicsPixmapItem * getPicture();
 private:
     int x;
     int y;
     int width;
     int height;
     QGraphicsPixmapItem * picture;
-    QPushButton * button;
+
 public slots:
     void touch();
 };

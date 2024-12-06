@@ -16,7 +16,7 @@
 #include "troop.h"
 #include "uniqueqpushbutton.h"
 #include <QTest>
-
+#include <QProgressBar>
 
 
 class Game:public QGraphicsView
@@ -49,10 +49,11 @@ private:
     QDate gameDate;
     QGraphicsTextItem * dateText;
     Province * selectedProvince;
+    Troop * selectedTroop;
     QGraphicsScene * scene;
     int width;
     int height;
-    QGraphicsRectItem * statusBar;
+
     uniqueQPushButton * stopButton;
     QPointF m_initialMousePos;
     qreal m_scaleFactor ;
@@ -66,13 +67,16 @@ private:
     void changeStatusBar();
 void setShowDetails();
     void changeDetailBar();
+    QGraphicsRectItem * statusBar;
     QGraphicsRectItem *detailsBar;
     QGraphicsPixmapItem *attackIcon;
     QGraphicsPixmapItem *moneyIcon;
     QGraphicsPixmapItem *soldierIcon;
     unsigned int attackNum;
     unsigned int moneyNum;
+    unsigned int taxNum;
     unsigned int populationNum;
+    unsigned int growthNum;
     QGraphicsTextItem * attackText;
     QGraphicsTextItem * moneyText;
     QGraphicsTextItem * soldierText;
@@ -80,6 +84,8 @@ void setShowDetails();
     QGraphicsTextItem * provinceMoneyText;
     QGraphicsTextItem * provinceTaxText;
     uniqueQPushButton * inductButton;
+    QGraphicsTextItem * inductionText;
+    QProgressBar * inductionProgress;
 
     //int counter;
 };

@@ -52,7 +52,7 @@ private:
     Province * province_leftDown;
     Province * province_Down;
 
-    unsigned int growthRate;
+    unsigned int province_growthRate;
     unsigned int growthLimit;
     unsigned int province_population;
     unsigned int province_money;
@@ -76,9 +76,10 @@ public:
             void terrainNormalization();
     void mountainAndSeaNormalization();
     QGraphicsPixmapItem * getPicture();
-    int population() const;
-    int money() const;
-    int tax() const;
+    unsigned int  population() const;
+    unsigned int money() const;
+    unsigned int tax() const;
+    unsigned int growthRate();
     QPushButton * button;
             int i;
             int j;

@@ -42,3 +42,7 @@ Troop::Troop(int ax, int ay, int aw, int ah, QGraphicsScene &scene,QPixmap image
 void Troop::touch() {
 
 }
+
+QGraphicsPixmapItem * Troop::getPicture() {
+    return picture;
+}

@@ -230,20 +230,23 @@ Province *Province::Down() {
     return province_Down;
 }
 
-int Province::population() const {
+unsigned int Province::population() const {
     return province_population;
 }
 
-int Province::money() const {
+unsigned int Province::money() const {
     return province_money;
 }
 
-int Province::tax() const {
+unsigned int Province::tax() const {
     return province_tax;
 }
 
 QGraphicsPixmapItem *Province::getPicture() {
     return picture;
+}
+unsigned int Province::growthRate() {
+    return province_growthRate;
 }
 
 void Province::terrainNormalization() {
@@ -343,23 +346,25 @@ void Province::mountainAndSeaNormalization() {
 void Province::setDetail( QRandomGenerator & generator) {
     if(terrain==1||terrain==4||terrain==5){
         province_population=generator.generate()%1301+200;
-        growthRate=50;
+        province_growthRate=50;
         province_tax=province_population/50;
     }
     if(terrain==2){
         province_population=generator.generate()%301+200;
-        growthRate=20;
+        province_growthRate=20;
         province_tax=province_population/50;
     }
     if(terrain==3){
         province_population=0;
-        growthRate=0;
+        province_growthRate=0;
         province_tax=5;
     }
     growthLimit=province_population*4;
     province_money=0;
 
 }
+
+
 
 //void Province::creatBoard(const QBrush& color) {
 //    qreal radius = width() / 2;
