@@ -364,6 +364,19 @@ void Province::setDetail( QRandomGenerator & generator) {
 
 }
 
+void Province::countDetails() {
+
+        if(province_population + province_growthRate>growthLimit){
+            province_population=growthLimit;
+        }
+        else {
+            province_population = province_population + province_growthRate;
+        }
+    province_tax=province_population/50;
+    province_money=province_money+province_tax;
+
+}
+
 
 
 //void Province::creatBoard(const QBrush& color) {

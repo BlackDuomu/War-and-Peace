@@ -111,6 +111,7 @@ public:
     void setLocation(Province * leftUpp,Province * Upp,Province * rightUpp,Province * rightDownn,Province * leftDownn,Province * Downn);
     int ifOut(QRectF rect);
     void changePosition(int position);
+    void countDetails();
 public slots:
 
     void showAroundProvince();

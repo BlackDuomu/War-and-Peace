@@ -378,8 +378,13 @@ void Game::setStatusBar() {
     for(Province * province : provinces){
         populationNum=populationNum+province->population();
         growthNum=growthNum+province->growthRate();
+        moneyNum=moneyNum+province->money();
+        taxNum=taxNum+province->tax();
     }
+    for(Troop * troop : troops){
+       //attackNum=attackNum;
 
+    }
     QRect viewportRect = viewport()->rect();
     QRectF visibleSceneRect = mapToScene(viewportRect).boundingRect();
     statusBar = new QGraphicsRectItem(visibleSceneRect.x(),visibleSceneRect.y (),visibleSceneRect.width(),visibleSceneRect.height()/24);
@@ -597,6 +602,13 @@ void Game::changeDetailBar(){
 }
 
 void Game::dateChange() {
+    for(Province * province : provinces){
+        province->countDetails();
+        populationNum=populationNum+province->population();
+        growthNum=growthNum+province->growthRate();
+        moneyNum=moneyNum+province->money();
+        taxNum=taxNum+province->tax();
+    }
     gameDate=gameDate.addDays(1);
     attackText->setPlainText(intToString(attackNum));
     moneyText->setPlainText(intToString(moneyNum)+"+"+intToString(taxNum));
