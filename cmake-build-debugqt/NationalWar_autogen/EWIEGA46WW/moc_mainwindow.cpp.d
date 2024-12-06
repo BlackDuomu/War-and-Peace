@@ -302,6 +302,7 @@ E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/EWIEGA46WW/moc_m
   D:/Qt/6.7.2/mingw_64/include/QtWidgets/QHBoxLayout \
   D:/Qt/6.7.2/mingw_64/include/QtWidgets/QLabel \
   D:/Qt/6.7.2/mingw_64/include/QtWidgets/QMainWindow \
+  D:/Qt/6.7.2/mingw_64/include/QtWidgets/QProgressBar \
   D:/Qt/6.7.2/mingw_64/include/QtWidgets/QPushButton \
   D:/Qt/6.7.2/mingw_64/include/QtWidgets/QSizePolicy \
   D:/Qt/6.7.2/mingw_64/include/QtWidgets/QWidget \
@@ -324,6 +325,7 @@ E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/EWIEGA46WW/moc_m
   D:/Qt/6.7.2/mingw_64/include/QtWidgets/qlayout.h \
   D:/Qt/6.7.2/mingw_64/include/QtWidgets/qlayoutitem.h \
   D:/Qt/6.7.2/mingw_64/include/QtWidgets/qmainwindow.h \
+  D:/Qt/6.7.2/mingw_64/include/QtWidgets/qprogressbar.h \
   D:/Qt/6.7.2/mingw_64/include/QtWidgets/qpushbutton.h \
   D:/Qt/6.7.2/mingw_64/include/QtWidgets/qrubberband.h \
   D:/Qt/6.7.2/mingw_64/include/QtWidgets/qscrollarea.h \

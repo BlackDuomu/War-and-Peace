@@ -282,6 +282,7 @@ E:/C&C++/Qt/NationalWar/game.h
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/QGraphicsScene
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/QGraphicsTextItem
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/QGraphicsView
+ mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/QProgressBar
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/QPushButton
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/QSizePolicy
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/QWidget
@@ -293,6 +294,7 @@ E:/C&C++/Qt/NationalWar/game.h
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/qgraphicsitem.h
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/qgraphicsscene.h
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/qgraphicsview.h
+ mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/qprogressbar.h
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/qpushbutton.h
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/qscrollarea.h
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/qsizepolicy.h
@@ -1278,6 +1280,7 @@ E:/C&C++/Qt/NationalWar/mainwindow.h
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/QHBoxLayout
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/QLabel
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/QMainWindow
+ mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/QProgressBar
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/QPushButton
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/QSizePolicy
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/QWidget
@@ -1300,6 +1303,7 @@ E:/C&C++/Qt/NationalWar/mainwindow.h
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/qlayout.h
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/qlayoutitem.h
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/qmainwindow.h
+ mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/qprogressbar.h
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/qpushbutton.h
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/qrubberband.h
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/qscrollarea.h

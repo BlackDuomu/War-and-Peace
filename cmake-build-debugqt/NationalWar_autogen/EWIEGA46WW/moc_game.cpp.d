@@ -281,6 +281,7 @@ E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/EWIEGA46WW/moc_g
   D:/Qt/6.7.2/mingw_64/include/QtWidgets/QGraphicsScene \
   D:/Qt/6.7.2/mingw_64/include/QtWidgets/QGraphicsTextItem \
   D:/Qt/6.7.2/mingw_64/include/QtWidgets/QGraphicsView \
+  D:/Qt/6.7.2/mingw_64/include/QtWidgets/QProgressBar \
   D:/Qt/6.7.2/mingw_64/include/QtWidgets/QPushButton \
   D:/Qt/6.7.2/mingw_64/include/QtWidgets/QSizePolicy \
   D:/Qt/6.7.2/mingw_64/include/QtWidgets/QWidget \
@@ -292,6 +293,7 @@ E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/EWIEGA46WW/moc_g
   D:/Qt/6.7.2/mingw_64/include/QtWidgets/qgraphicsitem.h \
   D:/Qt/6.7.2/mingw_64/include/QtWidgets/qgraphicsscene.h \
   D:/Qt/6.7.2/mingw_64/include/QtWidgets/qgraphicsview.h \
+  D:/Qt/6.7.2/mingw_64/include/QtWidgets/qprogressbar.h \
   D:/Qt/6.7.2/mingw_64/include/QtWidgets/qpushbutton.h \
   D:/Qt/6.7.2/mingw_64/include/QtWidgets/qscrollarea.h \
   D:/Qt/6.7.2/mingw_64/include/QtWidgets/qsizepolicy.h \
