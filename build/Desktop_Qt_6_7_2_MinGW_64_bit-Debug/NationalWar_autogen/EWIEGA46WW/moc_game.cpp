@@ -39,9 +39,9 @@ constexpr auto qt_meta_stringdata_CLASSGameENDCLASS = QtMocHelpers::stringData(
     "Game",
     "touch",
     "",
-    "Province&",
+    "Province*",
     "p",
-    "Troop&",
+    "Troop*",
     "t",
     "dateChange",
     "stopDate",
@@ -99,10 +99,10 @@ Q_CONSTINIT const QMetaObject Game::staticMetaObject = { {
         QtPrivate::TypeAndForceComplete<Game, std::true_type>,
         // method 'touch'
         QtPrivate::TypeAndForceComplete<void, std::false_type>,
-        QtPrivate::TypeAndForceComplete<Province &, std::false_type>,
+        QtPrivate::TypeAndForceComplete<Province *, std::false_type>,
         // method 'touch'
         QtPrivate::TypeAndForceComplete<void, std::false_type>,
-        QtPrivate::TypeAndForceComplete<Troop &, std::false_type>,
+        QtPrivate::TypeAndForceComplete<Troop *, std::false_type>,
         // method 'dateChange'
         QtPrivate::TypeAndForceComplete<void, std::false_type>,
         // method 'stopDate'
@@ -113,7 +113,7 @@ Q_CONSTINIT const QMetaObject Game::staticMetaObject = { {
         QtPrivate::TypeAndForceComplete<void, std::false_type>,
         // method 'induction'
         QtPrivate::TypeAndForceComplete<void, std::false_type>,
-        QtPrivate::TypeAndForceComplete<Province &, std::false_type>
+        QtPrivate::TypeAndForceComplete<Province *, std::false_type>
     >,
     nullptr
 } };
@@ -124,14 +124,39 @@ void Game::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, void *
         auto *_t = static_cast<Game *>(_o);
         (void)_t;
         switch (_id) {
-        case 0: _t->touch((*reinterpret_cast< std::add_pointer_t<Province&>>(_a[1]))); break;
-        case 1: _t->touch((*reinterpret_cast< std::add_pointer_t<Troop&>>(_a[1]))); break;
+        case 0: _t->touch((*reinterpret_cast< std::add_pointer_t<Province*>>(_a[1]))); break;
+        case 1: _t->touch((*reinterpret_cast< std::add_pointer_t<Troop*>>(_a[1]))); break;
         case 2: _t->dateChange(); break;
         case 3: _t->stopDate(); break;
         case 4: _t->fastDate(); break;
         case 5: _t->slowDate(); break;
-        case 6: _t->induction((*reinterpret_cast< std::add_pointer_t<Province&>>(_a[1]))); break;
+        case 6: _t->induction((*reinterpret_cast< std::add_pointer_t<Province*>>(_a[1]))); break;
         default: ;
+        }
+    } else if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
+        switch (_id) {
+        default: *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType(); break;
+        case 0:
+            switch (*reinterpret_cast<int*>(_a[1])) {
+            default: *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType(); break;
+            case 0:
+                *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType::fromType< Province* >(); break;
+            }
+            break;
+        case 1:
+            switch (*reinterpret_cast<int*>(_a[1])) {
+            default: *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType(); break;
+            case 0:
+                *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType::fromType< Troop* >(); break;
+            }
+            break;
+        case 6:
+            switch (*reinterpret_cast<int*>(_a[1])) {
+            default: *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType(); break;
+            case 0:
+                *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType::fromType< Province* >(); break;
+            }
+            break;
         }
     }
 }
@@ -160,7 +185,7 @@ int Game::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
         _id -= 7;
     } else if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
         if (_id < 7)
-            *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType();
+            qt_static_metacall(this, _c, _id, _a);
         _id -= 7;
     }
     return _id;

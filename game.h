@@ -24,13 +24,13 @@ class Game:public QGraphicsView
     Q_OBJECT
     public slots:
 //    void timeTrick();
-void touch(Province &p);
-    void touch(Troop &t);
+void touch(Province *p);
+    void touch(Troop *t);
     void dateChange();
     void stopDate();
     void fastDate();
     void slowDate();
-    void induction(Province &p);
+    void induction(Province *p);
 public:
     Game(int width,int height) ;
     void mousePressEvent(QMouseEvent *event);

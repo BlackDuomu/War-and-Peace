@@ -14,6 +14,7 @@ Game::Game(int width,int height):width(width),height(height)  {
     provincePopulationText= nullptr;
     provinceMoneyText= nullptr;
      provinceTaxText= nullptr;
+    inductButton= nullptr;
     gameDate= QDate::currentDate();
     //counter = 0;
     setHorizontalScrollBarPolicy(Qt::ScrollBarAlwaysOff);
@@ -31,7 +32,7 @@ Game::Game(int width,int height):width(width),height(height)  {
     scene->setSceneRect(0,0,width,height);
 
     //set province
-QPushButton * t = new QPushButton();
+
     // 120:100
     srand(time(nullptr));
    // Province * p = new Province( 0,0,120,QPixmap("E:/C&C++/Qt/NationalWar/res/province/1.png"),* scene,3,width,height,0,0,rowNum);
@@ -49,7 +50,7 @@ if(i==0||i==1||i==2||i==columnNum-3||i==columnNum-2||i==columnNum-1||j==1) terra
                                                       QPixmap(terrain),
                                                       * scene,tem,width,height,i,j,rowNum)) ;
             connect(provinces[positionToNumber(j, i, rowNum)]->button, &QPushButton::clicked, [=]() {
-                touch(* provinces[positionToNumber(j, i, rowNum)]);
+                touch( provinces[positionToNumber(j, i, rowNum)]);
             });
             }
 
@@ -119,7 +120,12 @@ if(i==0||i==1||i==2||i==columnNum-3||i==columnNum-2||i==columnNum-1||j==1) terra
  //Troop * t = new Troop(provinces[judgeNum]->x(),provinces[judgeNum]->y(),provinces[judgeNum]->width(),provinces[judgeNum]->height(),* scene,QPixmap("E:/C&C++/Qt/NationalWar/res/troop/tank.png"));
 //QPushButton *b=new QPushButton;
 //scene->addWidget(b);
-
+//    QPushButton * t = new QPushButton();
+//    scene->addWidget(t);
+//    t->setGeometry(1000,1000,100,100);
+//       t-> setStyleSheet("background-color: red;");
+//    t->setText("FUCK YOU");
+//    t->show();
 }
 
 void Game::mousePressEvent(QMouseEvent *event) {
@@ -350,11 +356,12 @@ void Game::setStatusBar() {
     statusBar->setBrush(QColorConstants::Svg::brown);
     statusBar->setZValue(13);
     scene->addItem(statusBar);
-
-
     statusBar->show();
+
     stopButton= new  uniqueQPushButton(QPixmap("E:/C&C++/Qt/NationalWar/res/buttons/stop.png"),* scene,visibleSceneRect.x()+visibleSceneRect.width()-visibleSceneRect.height()/24,visibleSceneRect.y(),visibleSceneRect.height()/24,visibleSceneRect.height()/24);
     stopButton->setZValue(14);
+    scene->addWidget(stopButton);
+    stopButton->show();
     connect(stopButton, SIGNAL(clicked()),this, SLOT(stopDate()));
 
     QPixmap attackImage = QPixmap("E:/C&C++/Qt/NationalWar/res/statusIcon/attack.png");
@@ -418,7 +425,7 @@ void Game::changeStatusBar() {
     QRect viewportRect = viewport()->rect();
     QRectF visibleSceneRect = mapToScene(viewportRect).boundingRect();
 
-    statusBar->setRect(visibleSceneRect.x(),visibleSceneRect.y (),visibleSceneRect.width(),visibleSceneRect.height()/24);
+   statusBar->setRect(visibleSceneRect.x(),visibleSceneRect.y (),visibleSceneRect.width(),visibleSceneRect.height()/24);
 
     stopButton->setPos(visibleSceneRect.x()+visibleSceneRect.width()-visibleSceneRect.height()/24,visibleSceneRect.y(),visibleSceneRect.height()/24,visibleSceneRect.height()/24);
 
@@ -455,12 +462,12 @@ void Game::changeStatusBar() {
 
 }
 
-void Game::touch(Province & p) {
+void Game::touch(Province * p) {
     if(selectedProvince!= nullptr) selectedProvince->getPicture()->setGraphicsEffect(nullptr);
-    selectedProvince = & p;
+    selectedProvince =  p;
     QGraphicsColorizeEffect *effect = new QGraphicsColorizeEffect;
     effect->setColor(Qt::darkGreen); // Set the desired hue
-    p.getPicture()->setGraphicsEffect(effect);
+    p->getPicture()->setGraphicsEffect(effect);
     QRect viewportRect = viewport()->rect();
     QRectF visibleSceneRect = mapToScene(viewportRect).boundingRect();
     detailsBar->setRect(visibleSceneRect.x(),visibleSceneRect.y()+visibleSceneRect.height()/4*3,visibleSceneRect.width()/4,visibleSceneRect.height()/4);
@@ -468,22 +475,25 @@ void Game::touch(Province & p) {
     if(provincePopulationText!= nullptr) delete provincePopulationText;
     if(provinceMoneyText!= nullptr) delete provinceMoneyText;
     if(provinceTaxText!= nullptr) delete provinceTaxText;
-    if(inductButton!= nullptr) delete inductButton;
-    provincePopulationText = new QGraphicsTextItem("Population:"+intToString(p.population()));
+    if(inductButton!= nullptr) {
+        inductButton->deletePicture();
+        delete inductButton;
+    }
+    provincePopulationText = new QGraphicsTextItem("Population:"+intToString(p->population()));
     provincePopulationText->setFont(QFont("Arial", visibleSceneRect.height()/36));
     provincePopulationText->setZValue(15);
     provincePopulationText->setDefaultTextColor(Qt::black);
     scene->addItem(provincePopulationText);
     provincePopulationText->setPos(visibleSceneRect.x(),visibleSceneRect.y()+visibleSceneRect.height()/4*3);
     provincePopulationText->show();
-    provinceMoneyText = new QGraphicsTextItem("Money:"+intToString(p.money()));
+    provinceMoneyText = new QGraphicsTextItem("Money:"+intToString(p->money()));
     provinceMoneyText->setFont(QFont("Arial", visibleSceneRect.height()/36));
     provinceMoneyText->setZValue(15);
     provinceMoneyText->setDefaultTextColor(Qt::black);
     scene->addItem(provinceMoneyText);
     provinceMoneyText->setPos(visibleSceneRect.x(),visibleSceneRect.y()+visibleSceneRect.height()/4*3+visibleSceneRect.height()/72*3);
     provinceMoneyText->show();
-    provinceTaxText = new QGraphicsTextItem("Tax:"+intToString(p.tax()));
+    provinceTaxText = new QGraphicsTextItem("Tax:"+intToString(p->tax()));
     provinceTaxText->setFont(QFont("Arial", visibleSceneRect.height()/36));
     provinceTaxText->setZValue(15);
     provinceTaxText->setDefaultTextColor(Qt::black);
@@ -496,10 +506,14 @@ void Game::touch(Province & p) {
     scene->addWidget(inductButton);
     inductButton->setZValue(17);
     inductButton->show();
-    connect(inductButton, SIGNAL(clicked()),this, SLOT(induction(p)));
+
+    connect(inductButton, &QPushButton::clicked, [=]() {
+        induction(p); // p is captured by value
+    });
+
 }
 
-void Game::touch(Troop &t) {
+void Game::touch(Troop *t) {
 
 
 }
@@ -592,9 +606,9 @@ QString Game::intToString(unsigned int n) {
     return "out of range";
 }
 
-void Game::induction(Province &p) {
+void Game::induction(Province *p) {
 
-    troops.append(new Troop(p.x(),p.y(),p.width(),p.height(),* scene,QPixmap("E:/C&C++/Qt/NationalWar/res/troop/tank.png")));
+    troops.append(new Troop(p->x(),p->y(),p->width(),p->height(),* scene,QPixmap("E:/C&C++/Qt/NationalWar/res/troop/tank.png")));
 
 }
 

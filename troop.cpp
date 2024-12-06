@@ -31,8 +31,7 @@ Troop::Troop(int ax, int ay, int aw, int ah, QGraphicsScene &scene,QPixmap image
 
     scene.addItem(picture);
     picture->setPos(ax-(aw/2.0), ay-((aw/6.0*5)/2));
-    picture->setZValue(10);
-picture->setZValue(11);
+    picture->setZValue(11);
     //set scene
 
     scene.addItem(picture);
