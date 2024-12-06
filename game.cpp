@@ -405,14 +405,14 @@ void Game::setStatusBar() {
     transform1.scale(visibleSceneRect.height()/24/attackImage.width(),visibleSceneRect.height()/24/attackImage.height());
     attackIcon->setTransform(transform1);
     scene->addItem(attackIcon);
-    attackIcon->setPos(visibleSceneRect.x()+visibleSceneRect.width()/36*20,visibleSceneRect.y ());
+    attackIcon->setPos(visibleSceneRect.x()+visibleSceneRect.width()/4,visibleSceneRect.y ());
     attackIcon->setZValue(14);
     attackText = new QGraphicsTextItem(intToString(attackNum));
     attackText->setFont(QFont("Arial", visibleSceneRect.height()/36));
     attackText->setZValue(15);
     attackText->setDefaultTextColor(Qt::black);
     scene->addItem(attackText);
-    attackText->setPos(visibleSceneRect.x()+visibleSceneRect.width()/36*20+visibleSceneRect.height()/24,visibleSceneRect.y ());
+    attackText->setPos(visibleSceneRect.x()+visibleSceneRect.width()/4+visibleSceneRect.height()/24,visibleSceneRect.y ());
     attackText->show();
 
     QPixmap moneyImage = QPixmap("E:/C&C++/Qt/NationalWar/res/statusIcon/money.png");
@@ -421,14 +421,14 @@ void Game::setStatusBar() {
     transform2.scale(visibleSceneRect.height()/24/moneyImage.width(),visibleSceneRect.height()/24/moneyImage.height());
     moneyIcon->setTransform(transform2);
     scene->addItem(moneyIcon);
-    moneyIcon->setPos(visibleSceneRect.x()+visibleSceneRect.width()/4*3-visibleSceneRect.height()/10,visibleSceneRect.y ());
+    moneyIcon->setPos(visibleSceneRect.x()+visibleSceneRect.width()/2-visibleSceneRect.height()/72,visibleSceneRect.y ());
     moneyIcon->setZValue(14);
     moneyText = new QGraphicsTextItem(intToString(moneyNum)+"+"+intToString(taxNum));
     moneyText->setFont(QFont("Arial", visibleSceneRect.height()/36));
     moneyText->setZValue(15);
     moneyText->setDefaultTextColor(Qt::black);
     scene->addItem(moneyText);
-    moneyText->setPos(visibleSceneRect.x()+visibleSceneRect.width()/4*3-visibleSceneRect.height()/10+visibleSceneRect.height()/24,visibleSceneRect.y ());
+    moneyText->setPos(visibleSceneRect.x()+visibleSceneRect.width()/2-visibleSceneRect.height()/72+visibleSceneRect.height()/24,visibleSceneRect.y ());
     moneyText->show();
 
     QPixmap soldierImage = QPixmap("E:/C&C++/Qt/NationalWar/res/statusIcon/soldier.png");
@@ -437,14 +437,14 @@ void Game::setStatusBar() {
     transform3.scale(visibleSceneRect.height()/24/soldierImage.width(),visibleSceneRect.height()/24/soldierImage.height());
     soldierIcon->setTransform(transform3);
     scene->addItem(soldierIcon);
-    soldierIcon->setPos(visibleSceneRect.x()+visibleSceneRect.width()/18*17-visibleSceneRect.height()/5,visibleSceneRect.y ());
+    soldierIcon->setPos(visibleSceneRect.x()+visibleSceneRect.width()/4*3-visibleSceneRect.height()/36,visibleSceneRect.y ());
     soldierIcon->setZValue(14);
     soldierText = new QGraphicsTextItem(intToString(populationNum)+"+"+intToString(growthNum));
     soldierText->setFont(QFont("Arial", visibleSceneRect.height()/36));
     soldierText->setZValue(15);
     soldierText->setDefaultTextColor(Qt::black);
     scene->addItem(soldierText);
-    soldierText->setPos(visibleSceneRect.x()+visibleSceneRect.width()/18*17-visibleSceneRect.height()/5+visibleSceneRect.height()/24,visibleSceneRect.y ());
+    soldierText->setPos(visibleSceneRect.x()+visibleSceneRect.width()/4*3-visibleSceneRect.height()/36+visibleSceneRect.height()/24,visibleSceneRect.y ());
     soldierText->show();
 
    dateText = new QGraphicsTextItem(gameDate.toString("yyyy-MM-dd"));
@@ -465,31 +465,31 @@ void Game::changeStatusBar() {
     stopButton->setPos(visibleSceneRect.x()+visibleSceneRect.width()-visibleSceneRect.height()/24,visibleSceneRect.y(),visibleSceneRect.height()/24,visibleSceneRect.height()/24);
 
 
-    attackIcon->setPos(visibleSceneRect.x()+visibleSceneRect.width()/36*20,visibleSceneRect.y ());
+    attackIcon->setPos(visibleSceneRect.x()+visibleSceneRect.width()/4,visibleSceneRect.y ());
     QTransform transform1;
     QRectF rect1 = attackIcon->boundingRect();
     transform1.scale(visibleSceneRect.height()/24/rect1.width(), visibleSceneRect.height()/24/rect1.height());
     attackIcon->setTransform(transform1);
 
-    moneyIcon->setPos(visibleSceneRect.x()+visibleSceneRect.width()/4*3-visibleSceneRect.height()/10,visibleSceneRect.y ());
+    moneyIcon->setPos(visibleSceneRect.x()+visibleSceneRect.width()/2-visibleSceneRect.height()/72,visibleSceneRect.y ());
     QTransform transform2;
     QRectF rect2 = moneyIcon->boundingRect();
     transform2.scale(visibleSceneRect.height()/24/rect2.width(), visibleSceneRect.height()/24/rect2.height());
     moneyIcon->setTransform(transform2);
 
-    soldierIcon->setPos(visibleSceneRect.x()+visibleSceneRect.width()/18*17-visibleSceneRect.height()/5,visibleSceneRect.y ());
+    soldierIcon->setPos(visibleSceneRect.x()+visibleSceneRect.width()/4*3-visibleSceneRect.height()/36,visibleSceneRect.y ());
     QTransform transform3;
     QRectF rect3 = soldierIcon->boundingRect();
     transform3.scale(visibleSceneRect.height()/24/rect3.width(), visibleSceneRect.height()/24/rect3.height());
     soldierIcon->setTransform(transform3);
 
-    attackText->setPos(visibleSceneRect.x()+visibleSceneRect.width()/36*20+visibleSceneRect.height()/24,visibleSceneRect.y ());
+    attackText->setPos(visibleSceneRect.x()+visibleSceneRect.width()/4+visibleSceneRect.height()/24,visibleSceneRect.y ());
     attackText->setFont(QFont("Arial", visibleSceneRect.height()/36));
 
-    moneyText->setPos(visibleSceneRect.x()+visibleSceneRect.width()/4*3-visibleSceneRect.height()/10+visibleSceneRect.height()/24,visibleSceneRect.y ());
+    moneyText->setPos(visibleSceneRect.x()+visibleSceneRect.width()/2-visibleSceneRect.height()/72+visibleSceneRect.height()/24,visibleSceneRect.y ());
     moneyText->setFont(QFont("Arial", visibleSceneRect.height()/36));
 
-    soldierText->setPos(visibleSceneRect.x()+visibleSceneRect.width()/18*17-visibleSceneRect.height()/5+visibleSceneRect.height()/24,visibleSceneRect.y ());
+    soldierText->setPos(visibleSceneRect.x()+visibleSceneRect.width()/4*3-visibleSceneRect.height()/36+visibleSceneRect.height()/24,visibleSceneRect.y ());
     soldierText->setFont(QFont("Arial", visibleSceneRect.height()/36));
 
     dateText->setPos(visibleSceneRect.x()+visibleSceneRect.width()/8,visibleSceneRect.y ());
@@ -602,6 +602,10 @@ void Game::changeDetailBar(){
 }
 
 void Game::dateChange() {
+    populationNum=0;
+    growthNum=0;
+    moneyNum=0;
+    taxNum=0;
     for(Province * province : provinces){
         province->countDetails();
         populationNum=populationNum+province->population();
