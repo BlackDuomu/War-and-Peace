@@ -367,6 +367,12 @@
 			null
 		],
 		[
+			"E:/C&C++/Qt/NationalWar/generalitempushbutton.h",
+			"MU",
+			"EWIEGA46WW/moc_generalitempushbutton.cpp",
+			null
+		],
+		[
 			"E:/C&C++/Qt/NationalWar/mainwindow.h",
 			"MU",
 			"EWIEGA46WW/moc_mainwindow.cpp",
@@ -483,6 +489,7 @@
 	"SOURCES" : 
 	[
 		[ "E:/C&C++/Qt/NationalWar/game.cpp", "MU", null ],
+		[ "E:/C&C++/Qt/NationalWar/generalitempushbutton.cpp", "MU", null ],
 		[ "E:/C&C++/Qt/NationalWar/main.cpp", "MU", null ],
 		[ "E:/C&C++/Qt/NationalWar/mainwindow.cpp", "MU", null ],
 		[ "E:/C&C++/Qt/NationalWar/musicplayer.cpp", "MU", null ],

@@ -18,6 +18,10 @@
 #include <QPainter>
 #include <QPen>
 #include <QBrush>
+#include "generalitempushbutton.h"
+
+
+
 
 class Province:public QWidget
         {
@@ -79,9 +83,9 @@ private:
     unsigned int money() const;
     unsigned int tax() const;
     unsigned int growthRate();
-    QPushButton * button;
-            int i;
-            int j;
+    generalItemPushButton * button;
+    int i;
+    int j;
 
     int x() const;
     int y() const;

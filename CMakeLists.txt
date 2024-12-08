@@ -31,6 +31,7 @@ if(${QT_VERSION_MAJOR} GREATER_EQUAL 6)
         province.h province.cpp
         troop.h troop.cpp
         musicplayer.h musicplayer.cpp
+        generalitempushbutton.h generalitempushbutton.cpp
     )
 # Define target properties for Android with Qt 6 as:
 #    set_property(TARGET NationalWar APPEND PROPERTY QT_ANDROID_PACKAGE_SOURCE_DIR

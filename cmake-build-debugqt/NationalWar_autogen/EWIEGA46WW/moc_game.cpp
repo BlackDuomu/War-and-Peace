@@ -47,7 +47,8 @@ constexpr auto qt_meta_stringdata_CLASSGameENDCLASS = QtMocHelpers::stringData(
     "stopDate",
     "fastDate",
     "slowDate",
-    "induction"
+    "induction",
+    "test"
 );
 #else  // !QT_MOC_HAS_STRINGDATA
 #error "qtmochelpers.h not found or too old."
@@ -60,7 +61,7 @@ Q_CONSTINIT static const uint qt_meta_data_CLASSGameENDCLASS[] = {
       12,       // revision
        0,       // classname
        0,    0, // classinfo
-       7,   14, // methods
+       8,   14, // methods
        0,    0, // properties
        0,    0, // enums/sets
        0,    0, // constructors
@@ -68,13 +69,14 @@ Q_CONSTINIT static const uint qt_meta_data_CLASSGameENDCLASS[] = {
        0,       // signalCount
 
  // slots: name, argc, parameters, tag, flags, initial metatype offsets
-       1,    1,   56,    2, 0x0a,    1 /* Public */,
-       1,    1,   59,    2, 0x0a,    3 /* Public */,
-       7,    0,   62,    2, 0x0a,    5 /* Public */,
-       8,    0,   63,    2, 0x0a,    6 /* Public */,
-       9,    0,   64,    2, 0x0a,    7 /* Public */,
-      10,    0,   65,    2, 0x0a,    8 /* Public */,
-      11,    1,   66,    2, 0x0a,    9 /* Public */,
+       1,    1,   62,    2, 0x0a,    1 /* Public */,
+       1,    1,   65,    2, 0x0a,    3 /* Public */,
+       7,    0,   68,    2, 0x0a,    5 /* Public */,
+       8,    0,   69,    2, 0x0a,    6 /* Public */,
+       9,    0,   70,    2, 0x0a,    7 /* Public */,
+      10,    0,   71,    2, 0x0a,    8 /* Public */,
+      11,    1,   72,    2, 0x0a,    9 /* Public */,
+      12,    0,   75,    2, 0x0a,   11 /* Public */,
 
  // slots: parameters
     QMetaType::Void, 0x80000000 | 3,    4,
@@ -84,6 +86,7 @@ Q_CONSTINIT static const uint qt_meta_data_CLASSGameENDCLASS[] = {
     QMetaType::Void,
     QMetaType::Void,
     QMetaType::Void, 0x80000000 | 3,    4,
+    QMetaType::Void,
 
        0        // eod
 };
@@ -113,7 +116,9 @@ Q_CONSTINIT const QMetaObject Game::staticMetaObject = { {
         QtPrivate::TypeAndForceComplete<void, std::false_type>,
         // method 'induction'
         QtPrivate::TypeAndForceComplete<void, std::false_type>,
-        QtPrivate::TypeAndForceComplete<Province *, std::false_type>
+        QtPrivate::TypeAndForceComplete<Province *, std::false_type>,
+        // method 'test'
+        QtPrivate::TypeAndForceComplete<void, std::false_type>
     >,
     nullptr
 } };
@@ -131,6 +136,7 @@ void Game::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, void *
         case 4: _t->fastDate(); break;
         case 5: _t->slowDate(); break;
         case 6: _t->induction((*reinterpret_cast< std::add_pointer_t<Province*>>(_a[1]))); break;
+        case 7: _t->test(); break;
         default: ;
         }
     } else if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
@@ -180,13 +186,13 @@ int Game::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
     if (_id < 0)
         return _id;
     if (_c == QMetaObject::InvokeMetaMethod) {
-        if (_id < 7)
+        if (_id < 8)
             qt_static_metacall(this, _c, _id, _a);
-        _id -= 7;
+        _id -= 8;
     } else if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
-        if (_id < 7)
+        if (_id < 8)
             qt_static_metacall(this, _c, _id, _a);
-        _id -= 7;
+        _id -= 8;
     }
     return _id;
 }

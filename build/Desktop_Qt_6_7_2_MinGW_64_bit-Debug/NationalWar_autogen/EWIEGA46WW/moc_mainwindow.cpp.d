@@ -589,6 +589,7 @@ E:/C&C++/Qt/NationalWar/build/Desktop_Qt_6_7_2_MinGW_64_bit-Debug/NationalWar_au
   D:/Qt/Tools/mingw1120_64/x86_64-w64-mingw32/include/wchar.h \
   D:/Qt/Tools/mingw1120_64/x86_64-w64-mingw32/include/wctype.h \
   E:/C&C++/Qt/NationalWar/game.h \
+  E:/C&C++/Qt/NationalWar/generalitempushbutton.h \
   E:/C&C++/Qt/NationalWar/musicplayer.h \
   E:/C&C++/Qt/NationalWar/province.h \
   E:/C&C++/Qt/NationalWar/starter.h \

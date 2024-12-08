@@ -6,13 +6,13 @@
 #include <QGraphicsPixmapItem>
 #include <QPushButton>
 #include <QGraphicsScene>
-
+#include "generalitempushbutton.h"
 class Troop:public QWidget
 {
 Q_OBJECT
 public:
     Troop(int ax,int ay,int aw,int ah,QGraphicsScene & scene,QPixmap image,int horizontalQuantity);
-    QPushButton * button;
+    generalItemPushButton * button;
     QGraphicsPixmapItem * getPicture();
     unsigned int numericalStrength() const;
     unsigned int attack() const;

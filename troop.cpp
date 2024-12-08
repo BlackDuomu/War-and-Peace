@@ -15,7 +15,7 @@ Troop::Troop(int ax, int ay, int aw, int ah, QGraphicsScene &scene,QPixmap image
 
     //set button
 
-    button = new QPushButton();
+    button = new generalItemPushButton();
     button->setGeometry(ax-aw/2,ay-ah/2,aw/2, ah);
     button->setStyleSheet("QPushButton { "
                           "border: none; background-color: transparent; "

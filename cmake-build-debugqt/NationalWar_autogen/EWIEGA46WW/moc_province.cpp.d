@@ -1,7 +1,11 @@
 E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/EWIEGA46WW/moc_province.cpp: E:/C&C++/Qt/NationalWar/province.h \
   E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/moc_predefs.h \
+  D:/Qt/6.7.2/mingw_64/include/QtCore/QList \
   D:/Qt/6.7.2/mingw_64/include/QtCore/QObject \
   D:/Qt/6.7.2/mingw_64/include/QtCore/QRandomGenerator \
+  D:/Qt/6.7.2/mingw_64/include/QtCore/QRect \
+  D:/Qt/6.7.2/mingw_64/include/QtCore/QSize \
+  D:/Qt/6.7.2/mingw_64/include/QtCore/QSizeF \
   D:/Qt/6.7.2/mingw_64/include/QtCore/QThread \
   D:/Qt/6.7.2/mingw_64/include/QtCore/QTime \
   D:/Qt/6.7.2/mingw_64/include/QtCore/q20functional.h \
@@ -34,6 +38,9 @@ E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/EWIEGA46WW/moc_p
   D:/Qt/6.7.2/mingw_64/include/QtCore/qcontainerinfo.h \
   D:/Qt/6.7.2/mingw_64/include/QtCore/qcontainertools_impl.h \
   D:/Qt/6.7.2/mingw_64/include/QtCore/qcontiguouscache.h \
+  D:/Qt/6.7.2/mingw_64/include/QtCore/qcoreapplication.h \
+  D:/Qt/6.7.2/mingw_64/include/QtCore/qcoreapplication_platform.h \
+  D:/Qt/6.7.2/mingw_64/include/QtCore/qcoreevent.h \
   D:/Qt/6.7.2/mingw_64/include/QtCore/qdarwinhelpers.h \
   D:/Qt/6.7.2/mingw_64/include/QtCore/qdatastream.h \
   D:/Qt/6.7.2/mingw_64/include/QtCore/qdatetime.h \
@@ -41,6 +48,7 @@ E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/EWIEGA46WW/moc_p
   D:/Qt/6.7.2/mingw_64/include/QtCore/qdebug.h \
   D:/Qt/6.7.2/mingw_64/include/QtCore/qelapsedtimer.h \
   D:/Qt/6.7.2/mingw_64/include/QtCore/qendian.h \
+  D:/Qt/6.7.2/mingw_64/include/QtCore/qeventloop.h \
   D:/Qt/6.7.2/mingw_64/include/QtCore/qexceptionhandling.h \
   D:/Qt/6.7.2/mingw_64/include/QtCore/qflags.h \
   D:/Qt/6.7.2/mingw_64/include/QtCore/qfloat16.h \
@@ -52,6 +60,7 @@ E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/EWIEGA46WW/moc_p
   D:/Qt/6.7.2/mingw_64/include/QtCore/qglobalstatic.h \
   D:/Qt/6.7.2/mingw_64/include/QtCore/qhash.h \
   D:/Qt/6.7.2/mingw_64/include/QtCore/qhashfunctions.h \
+  D:/Qt/6.7.2/mingw_64/include/QtCore/qiodevice.h \
   D:/Qt/6.7.2/mingw_64/include/QtCore/qiodevicebase.h \
   D:/Qt/6.7.2/mingw_64/include/QtCore/qiterable.h \
   D:/Qt/6.7.2/mingw_64/include/QtCore/qiterator.h \
@@ -68,6 +77,7 @@ E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/EWIEGA46WW/moc_p
   D:/Qt/6.7.2/mingw_64/include/QtCore/qmetatype.h \
   D:/Qt/6.7.2/mingw_64/include/QtCore/qminmax.h \
   D:/Qt/6.7.2/mingw_64/include/QtCore/qnamespace.h \
+  D:/Qt/6.7.2/mingw_64/include/QtCore/qnativeinterface.h \
   D:/Qt/6.7.2/mingw_64/include/QtCore/qnumeric.h \
   D:/Qt/6.7.2/mingw_64/include/QtCore/qobject.h \
   D:/Qt/6.7.2/mingw_64/include/QtCore/qobject_impl.h \
@@ -122,6 +132,7 @@ E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/EWIEGA46WW/moc_p
   D:/Qt/6.7.2/mingw_64/include/QtCore/qtversionchecks.h \
   D:/Qt/6.7.2/mingw_64/include/QtCore/qtypeinfo.h \
   D:/Qt/6.7.2/mingw_64/include/QtCore/qtypes.h \
+  D:/Qt/6.7.2/mingw_64/include/QtCore/qurl.h \
   D:/Qt/6.7.2/mingw_64/include/QtCore/qutf8stringview.h \
   D:/Qt/6.7.2/mingw_64/include/QtCore/qvariant.h \
   D:/Qt/6.7.2/mingw_64/include/QtCore/qvarlengtharray.h \
@@ -129,19 +140,27 @@ E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/EWIEGA46WW/moc_p
   D:/Qt/6.7.2/mingw_64/include/QtCore/qxptype_traits.h \
   D:/Qt/6.7.2/mingw_64/include/QtCore/qyieldcpu.h \
   D:/Qt/6.7.2/mingw_64/include/QtGui/QBrush \
+  D:/Qt/6.7.2/mingw_64/include/QtGui/QMouseEvent \
   D:/Qt/6.7.2/mingw_64/include/QtGui/QPainter \
   D:/Qt/6.7.2/mingw_64/include/QtGui/QPen \
   D:/Qt/6.7.2/mingw_64/include/QtGui/QPolygonF \
+  D:/Qt/6.7.2/mingw_64/include/QtGui/QTransform \
   D:/Qt/6.7.2/mingw_64/include/QtGui/qaction.h \
   D:/Qt/6.7.2/mingw_64/include/QtGui/qbitmap.h \
   D:/Qt/6.7.2/mingw_64/include/QtGui/qbrush.h \
   D:/Qt/6.7.2/mingw_64/include/QtGui/qcolor.h \
   D:/Qt/6.7.2/mingw_64/include/QtGui/qcursor.h \
+  D:/Qt/6.7.2/mingw_64/include/QtGui/qevent.h \
+  D:/Qt/6.7.2/mingw_64/include/QtGui/qeventpoint.h \
   D:/Qt/6.7.2/mingw_64/include/QtGui/qfont.h \
   D:/Qt/6.7.2/mingw_64/include/QtGui/qfontinfo.h \
   D:/Qt/6.7.2/mingw_64/include/QtGui/qfontmetrics.h \
+  D:/Qt/6.7.2/mingw_64/include/QtGui/qguiapplication.h \
+  D:/Qt/6.7.2/mingw_64/include/QtGui/qguiapplication_platform.h \
   D:/Qt/6.7.2/mingw_64/include/QtGui/qicon.h \
   D:/Qt/6.7.2/mingw_64/include/QtGui/qimage.h \
+  D:/Qt/6.7.2/mingw_64/include/QtGui/qinputdevice.h \
+  D:/Qt/6.7.2/mingw_64/include/QtGui/qinputmethod.h \
   D:/Qt/6.7.2/mingw_64/include/QtGui/qkeysequence.h \
   D:/Qt/6.7.2/mingw_64/include/QtGui/qpaintdevice.h \
   D:/Qt/6.7.2/mingw_64/include/QtGui/qpainter.h \
@@ -150,15 +169,20 @@ E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/EWIEGA46WW/moc_p
   D:/Qt/6.7.2/mingw_64/include/QtGui/qpen.h \
   D:/Qt/6.7.2/mingw_64/include/QtGui/qpixelformat.h \
   D:/Qt/6.7.2/mingw_64/include/QtGui/qpixmap.h \
+  D:/Qt/6.7.2/mingw_64/include/QtGui/qpointingdevice.h \
   D:/Qt/6.7.2/mingw_64/include/QtGui/qpolygon.h \
   D:/Qt/6.7.2/mingw_64/include/QtGui/qregion.h \
   D:/Qt/6.7.2/mingw_64/include/QtGui/qrgb.h \
   D:/Qt/6.7.2/mingw_64/include/QtGui/qrgba64.h \
+  D:/Qt/6.7.2/mingw_64/include/QtGui/qscreen.h \
+  D:/Qt/6.7.2/mingw_64/include/QtGui/qscreen_platform.h \
   D:/Qt/6.7.2/mingw_64/include/QtGui/qtextoption.h \
   D:/Qt/6.7.2/mingw_64/include/QtGui/qtgui-config.h \
   D:/Qt/6.7.2/mingw_64/include/QtGui/qtguiexports.h \
   D:/Qt/6.7.2/mingw_64/include/QtGui/qtguiglobal.h \
   D:/Qt/6.7.2/mingw_64/include/QtGui/qtransform.h \
+  D:/Qt/6.7.2/mingw_64/include/QtGui/qvector2d.h \
+  D:/Qt/6.7.2/mingw_64/include/QtGui/qvectornd.h \
   D:/Qt/6.7.2/mingw_64/include/QtGui/qwindowdefs.h \
   D:/Qt/6.7.2/mingw_64/include/QtGui/qwindowdefs_win.h \
   D:/Qt/6.7.2/mingw_64/include/QtWidgets/QGraphicsColorizeEffect \

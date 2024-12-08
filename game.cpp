@@ -17,6 +17,8 @@ Game::Game(int width,int height,musicPlayer * player):width(width),height(height
      provinceTaxText= nullptr;
     inductButton= nullptr;
     inductionText= nullptr;
+    troopNumericalStrengthText=nullptr;
+    troopAttackText=nullptr;
     gameDate= QDate::currentDate();
     //counter = 0;
     setHorizontalScrollBarPolicy(Qt::ScrollBarAlwaysOff);
@@ -54,6 +56,7 @@ if(i==0||i==1||i==2||i==columnNum-3||i==columnNum-2||i==columnNum-1||j==1) terra
             connect(provinces[positionToNumber(j, i, rowNum)]->button, &QPushButton::clicked, [=]() {
                 touch( provinces[positionToNumber(j, i, rowNum)]);
             });
+            connect(provinces[positionToNumber(j, i, rowNum)]->button, SIGNAL(rightClicked()), this, SLOT(test()));
             }
 
     }
@@ -136,6 +139,7 @@ void Game::mousePressEvent(QMouseEvent *event) {
     if (event->button() == Qt::LeftButton) {
         m_initialMousePos = event->pos();
     }
+
 }
 
 void Game::mouseMoveEvent(QMouseEvent *event) {
@@ -157,6 +161,7 @@ void Game::mouseMoveEvent(QMouseEvent *event) {
             changeStatusBar();
             changeDetailBar();
         }
+
 
 
 }
@@ -502,6 +507,7 @@ void Game::changeStatusBar() {
 }
 
 void Game::touch(Province * p) {
+    selectedItem= true;
     if(selectedProvince!= nullptr) selectedProvince->getPicture()->setGraphicsEffect(nullptr);
     selectedProvince =  p;
     if(selectedTroop!= nullptr) selectedTroop->getPicture()->setGraphicsEffect(nullptr);
@@ -517,10 +523,21 @@ void Game::touch(Province * p) {
     delete provinceMoneyText;
     delete provinceTaxText;
     delete inductionText;
+    delete troopNumericalStrengthText;
+    delete troopAttackText;
     if(inductButton!= nullptr) {
         inductButton->deletePicture();
         delete inductButton;
     }
+    provincePopulationText=nullptr;
+    provincePopulationText=nullptr;
+    provinceMoneyText=nullptr;
+    provinceTaxText=nullptr;
+    inductionText=nullptr;
+    inductButton= nullptr;
+    troopNumericalStrengthText=nullptr;
+    troopAttackText=nullptr;
+
     provincePopulationText = new QGraphicsTextItem("Population:"+intToString(p->population()));
     provincePopulationText->setFont(QFont("Arial", visibleSceneRect.height()/36));
     provincePopulationText->setZValue(15);
@@ -562,11 +579,12 @@ void Game::touch(Province * p) {
     inductionProgress->setRange(0, 100);
     inductionProgress->setValue(0);
     inductionProgress->setGeometry(visibleSceneRect.x(),visibleSceneRect.y()+visibleSceneRect.height()/4*3,visibleSceneRect.width()/4,visibleSceneRect.height()/4);
-   scene->addWidget(inductionProgress);
+    scene->addWidget(inductionProgress);
     inductionProgress->show();
 }
 
 void Game::touch(Troop *t) {
+    selectedItem= false;
     if(selectedProvince!= nullptr) selectedProvince->getPicture()->setGraphicsEffect(nullptr);
     selectedProvince = nullptr;
     if(selectedTroop!= nullptr) selectedTroop->getPicture()->setGraphicsEffect(nullptr);
@@ -574,6 +592,44 @@ void Game::touch(Troop *t) {
     QGraphicsColorizeEffect *effect = new QGraphicsColorizeEffect;
     effect->setColor(Qt::darkGreen); // Set the desired hue
     t->getPicture()->setGraphicsEffect(effect);
+    QRect viewportRect = viewport()->rect();
+    QRectF visibleSceneRect = mapToScene(viewportRect).boundingRect();
+    detailsBar->setRect(visibleSceneRect.x(),visibleSceneRect.y()+visibleSceneRect.height()/4*3,visibleSceneRect.width()/4,visibleSceneRect.height()/4);
+    detailsBar->show();
+    delete provincePopulationText;
+    delete provinceMoneyText;
+    delete provinceTaxText;
+    delete inductionText;
+    delete troopNumericalStrengthText;
+    delete troopAttackText;
+    if(inductButton!= nullptr) {
+        inductButton->deletePicture();
+        delete inductButton;
+    };
+    provincePopulationText=nullptr;
+    provincePopulationText=nullptr;
+    provinceMoneyText=nullptr;
+    provinceTaxText=nullptr;
+    inductionText=nullptr;
+    inductButton= nullptr;
+    troopNumericalStrengthText=nullptr;
+    troopAttackText=nullptr;
+
+
+    troopNumericalStrengthText = new QGraphicsTextItem("Military Strength:"+intToString(t->numericalStrength()));
+    troopNumericalStrengthText->setFont(QFont("Arial", visibleSceneRect.height()/36));
+    troopNumericalStrengthText->setZValue(15);
+    troopNumericalStrengthText->setDefaultTextColor(Qt::black);
+    scene->addItem(troopNumericalStrengthText);
+    troopNumericalStrengthText->setPos(visibleSceneRect.x(),visibleSceneRect.y()+visibleSceneRect.height()/4*3);
+    troopNumericalStrengthText->show();
+    troopAttackText = new QGraphicsTextItem("Attack:"+intToString(t->attack()));
+    troopAttackText->setFont(QFont("Arial", visibleSceneRect.height()/36));
+    troopAttackText->setZValue(15);
+    troopAttackText->setDefaultTextColor(Qt::black);
+    scene->addItem(troopAttackText);
+    troopAttackText->setPos(visibleSceneRect.x(),visibleSceneRect.y()+visibleSceneRect.height()/4*3+visibleSceneRect.height()/72*3);
+    troopAttackText->show();
 
 }
 
@@ -591,16 +647,34 @@ void Game::changeDetailBar(){
         QRect viewportRect = viewport()->rect();
         QRectF visibleSceneRect = mapToScene(viewportRect).boundingRect();
         detailsBar->setRect(visibleSceneRect.x(),visibleSceneRect.y()+visibleSceneRect.height()/4*3,visibleSceneRect.width()/4,visibleSceneRect.height()/4);
-        provincePopulationText->setFont(QFont("Arial", visibleSceneRect.height()/36));
-        provincePopulationText->setPos(visibleSceneRect.x(),visibleSceneRect.y()+visibleSceneRect.height()/4*3);
-        provinceMoneyText->setFont(QFont("Arial", visibleSceneRect.height()/36));
-        provinceMoneyText->setPos(visibleSceneRect.x(),visibleSceneRect.y()+visibleSceneRect.height()/4*3+visibleSceneRect.height()/72*3);
-        provinceTaxText->setFont(QFont("Arial", visibleSceneRect.height()/36));
-        provinceTaxText->setPos(visibleSceneRect.x(),visibleSceneRect.y()+visibleSceneRect.height()/4*3+visibleSceneRect.height()/12);
-        inductButton->setPos(visibleSceneRect.x()+visibleSceneRect.width()/16,visibleSceneRect.y()+visibleSceneRect.height()/32*30,visibleSceneRect.width()/8,visibleSceneRect.height()/32);
-        inductionText->setFont(QFont("Arial", visibleSceneRect.height()/72));
-        inductionText->setPos(visibleSceneRect.x()+visibleSceneRect.width()/64*7,visibleSceneRect.y()+visibleSceneRect.height()/640*601);
-        inductionProgress->setGeometry(visibleSceneRect.x(),visibleSceneRect.y()+visibleSceneRect.height()/4*3,visibleSceneRect.width()/4,visibleSceneRect.height()/4);
+       if(selectedItem) {
+            provincePopulationText->setFont(QFont("Arial", visibleSceneRect.height() / 36));
+            provincePopulationText->setPos(visibleSceneRect.x(),
+                                           visibleSceneRect.y() + visibleSceneRect.height() / 4 * 3);
+            provinceMoneyText->setFont(QFont("Arial", visibleSceneRect.height() / 36));
+            provinceMoneyText->setPos(visibleSceneRect.x(), visibleSceneRect.y() + visibleSceneRect.height() / 4 * 3 +
+                                                            visibleSceneRect.height() / 72 * 3);
+            provinceTaxText->setFont(QFont("Arial", visibleSceneRect.height() / 36));
+            provinceTaxText->setPos(visibleSceneRect.x(), visibleSceneRect.y() + visibleSceneRect.height() / 4 * 3 +
+                                                          visibleSceneRect.height() / 12);
+            inductButton->setPos(visibleSceneRect.x() + visibleSceneRect.width() / 16,
+                                 visibleSceneRect.y() + visibleSceneRect.height() / 32 * 30,
+                                 visibleSceneRect.width() / 8, visibleSceneRect.height() / 32);
+            inductionText->setFont(QFont("Arial", visibleSceneRect.height() / 72));
+            inductionText->setPos(visibleSceneRect.x() + visibleSceneRect.width() / 64 * 7,
+                                  visibleSceneRect.y() + visibleSceneRect.height() / 640 * 601);
+            inductionProgress->setGeometry(visibleSceneRect.x(),
+                                           visibleSceneRect.y() + visibleSceneRect.height() / 4 * 3,
+                                           visibleSceneRect.width() / 4, visibleSceneRect.height() / 4);
+        }
+       else{
+           troopNumericalStrengthText->setFont(QFont("Arial", visibleSceneRect.height() / 36));
+           troopNumericalStrengthText->setPos(visibleSceneRect.x(),
+                                          visibleSceneRect.y() + visibleSceneRect.height() / 4 * 3);
+           troopAttackText->setFont(QFont("Arial", visibleSceneRect.height() / 36));
+           troopAttackText->setPos(visibleSceneRect.x(), visibleSceneRect.y() + visibleSceneRect.height() / 4 * 3 +
+                                                           visibleSceneRect.height() / 72 * 3);
+       }
 
     }
 }
@@ -691,7 +765,7 @@ void Game::induction(Province *p) {
 
     troops.append(new Troop(p->x(),p->y(),p->width(),p->height(),* scene,QPixmap("E:/C&C++/Qt/NationalWar/res/troop/tank.png"),rowNum));
     Troop * tem = troops.last();
-    connect(tem->button, &QPushButton::clicked, [=]() {touch( tem);});
+    connect(tem->button, &generalItemPushButton::clicked, [=]() {touch( tem);});
     connect(tem->button, SIGNAL(clicked()),player, SLOT(militaryResponse()));
 }
 

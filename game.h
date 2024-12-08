@@ -32,6 +32,9 @@ void touch(Province *p);
     void fastDate();
     void slowDate();
     void induction(Province *p);
+    void test(){
+        qDebug()<<"win win win";
+    }
 public:
     Game(int width,int height,  musicPlayer * player) ;
     void mousePressEvent(QMouseEvent *event);
@@ -67,7 +70,7 @@ private:
     QVector<Troop *> troops;
     void setStatusBar();
     void changeStatusBar();
-void setShowDetails();
+    void setShowDetails();
     void changeDetailBar();
     QGraphicsRectItem * statusBar;
     QGraphicsRectItem *detailsBar;
@@ -85,10 +88,12 @@ void setShowDetails();
     QGraphicsTextItem * provincePopulationText;
     QGraphicsTextItem * provinceMoneyText;
     QGraphicsTextItem * provinceTaxText;
+    QGraphicsTextItem * troopNumericalStrengthText;
+    QGraphicsTextItem * troopAttackText;
     uniqueQPushButton * inductButton;
     QGraphicsTextItem * inductionText;
     QProgressBar * inductionProgress;
-
+bool selectedItem;// 0 is troop 1 is province
     //int counter;
 };
 

@@ -17,7 +17,7 @@ Province:: Province(int ax,int ay,int aw, QPixmap image,QGraphicsScene & scene,i
 
     //set button
 
-    button = new QPushButton();
+    button = new generalItemPushButton();
     button->setGeometry(ax-(aw/4),ay-((aw/6*5)/2),aw/2, (aw/6*5));
     button->setStyleSheet("QPushButton { "
                   "border: none; background-color: transparent; "
