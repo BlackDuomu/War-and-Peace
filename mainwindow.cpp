@@ -17,13 +17,15 @@ MainWindow::MainWindow(QWidget *parent)
 
     connect(starter->startButton, SIGNAL(clicked()),this, SLOT(toGame()));
 
-
+    //create music player
+    player = new musicPlayer() ;
+    player->start();
 }
 
 MainWindow::~MainWindow() {}
 
 void MainWindow::toGame() {
-    game = new Game(width(),height());
+    game = new Game(width(),height(),player);
     setCentralWidget(game);
     game->show();
 }

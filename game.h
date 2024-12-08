@@ -15,6 +15,7 @@
 #include "province.h"
 #include "troop.h"
 #include "uniqueqpushbutton.h"
+#include "musicplayer.h"
 #include <QTest>
 #include <QProgressBar>
 
@@ -32,7 +33,7 @@ void touch(Province *p);
     void slowDate();
     void induction(Province *p);
 public:
-    Game(int width,int height) ;
+    Game(int width,int height,  musicPlayer * player) ;
     void mousePressEvent(QMouseEvent *event);
     void mouseMoveEvent(QMouseEvent *event) ;
     void wheelEvent(QWheelEvent *event);
@@ -44,6 +45,7 @@ public:
     void setDetails();
     QRandomGenerator generator;
 private:
+    musicPlayer * player;
     QString intToString(unsigned int n);
     QTimer * dateTimer;
     QDate gameDate;

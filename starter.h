@@ -8,6 +8,7 @@
 #include <QGraphicsScene>
 #include <QImage>
 #include <QTimer>
+#include <QTime>
 #include <QObject>
 #include <QMediaPlayer>
 #include <QMediaDevices>
@@ -17,6 +18,7 @@
 #include <QGroupBox>
 #include <QLabel>
 #include <QHBoxLayout>
+#include <QRandomGenerator>
 #include "uniqueqpushbutton.h"
 
 class Starter:public QGraphicsView {
@@ -25,14 +27,14 @@ public:
     Starter(int width,int height);
 public slots:
     void bgChange();//change background
-    void bgmChange();//change backgroundmusic
+//    void bgmChange();//change backgroundmusic
 public:
 
 private:
     int width;
     int height;
-    std::string bgName;
-    std::string bgmName;
+    QString bgName;
+    QString bgmName;
     QGraphicsScene * startScene;
     QGraphicsScene * selectScene;
     QImage * bg;
@@ -41,6 +43,7 @@ private:
     QTimer *bgmChangeTimer;
     QAudioOutput * audioOutput;
     uniqueQPushButton * startButton;
+    QRandomGenerator generator;
 friend class MainWindow;
 };
 

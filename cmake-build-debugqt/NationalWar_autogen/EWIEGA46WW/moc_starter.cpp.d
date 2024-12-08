@@ -1,6 +1,8 @@
 E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/EWIEGA46WW/moc_starter.cpp: E:/C&C++/Qt/NationalWar/starter.h \
   E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/moc_predefs.h \
   D:/Qt/6.7.2/mingw_64/include/QtCore/QObject \
+  D:/Qt/6.7.2/mingw_64/include/QtCore/QRandomGenerator \
+  D:/Qt/6.7.2/mingw_64/include/QtCore/QTime \
   D:/Qt/6.7.2/mingw_64/include/QtCore/QTimer \
   D:/Qt/6.7.2/mingw_64/include/QtCore/q20functional.h \
   D:/Qt/6.7.2/mingw_64/include/QtCore/q20memory.h \
@@ -22,6 +24,7 @@ E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/EWIEGA46WW/moc_s
   D:/Qt/6.7.2/mingw_64/include/QtCore/qbytearrayalgorithms.h \
   D:/Qt/6.7.2/mingw_64/include/QtCore/qbytearraylist.h \
   D:/Qt/6.7.2/mingw_64/include/QtCore/qbytearrayview.h \
+  D:/Qt/6.7.2/mingw_64/include/QtCore/qcalendar.h \
   D:/Qt/6.7.2/mingw_64/include/QtCore/qchar.h \
   D:/Qt/6.7.2/mingw_64/include/QtCore/qcompare.h \
   D:/Qt/6.7.2/mingw_64/include/QtCore/qcompare_impl.h \
@@ -35,6 +38,7 @@ E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/EWIEGA46WW/moc_s
   D:/Qt/6.7.2/mingw_64/include/QtCore/qcontiguouscache.h \
   D:/Qt/6.7.2/mingw_64/include/QtCore/qdarwinhelpers.h \
   D:/Qt/6.7.2/mingw_64/include/QtCore/qdatastream.h \
+  D:/Qt/6.7.2/mingw_64/include/QtCore/qdatetime.h \
   D:/Qt/6.7.2/mingw_64/include/QtCore/qdebug.h \
   D:/Qt/6.7.2/mingw_64/include/QtCore/qendian.h \
   D:/Qt/6.7.2/mingw_64/include/QtCore/qexceptionhandling.h \
@@ -75,6 +79,7 @@ E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/EWIEGA46WW/moc_s
   D:/Qt/6.7.2/mingw_64/include/QtCore/qpair.h \
   D:/Qt/6.7.2/mingw_64/include/QtCore/qpoint.h \
   D:/Qt/6.7.2/mingw_64/include/QtCore/qprocessordetection.h \
+  D:/Qt/6.7.2/mingw_64/include/QtCore/qrandom.h \
   D:/Qt/6.7.2/mingw_64/include/QtCore/qrect.h \
   D:/Qt/6.7.2/mingw_64/include/QtCore/qrefcount.h \
   D:/Qt/6.7.2/mingw_64/include/QtCore/qregularexpression.h \

@@ -2,9 +2,13 @@
 
 
 
-Troop::Troop(int ax, int ay, int aw, int ah, QGraphicsScene &scene,QPixmap image) {
+Troop::Troop(int ax, int ay, int aw, int ah, QGraphicsScene &scene,QPixmap image,int horizontalQuantity):troop_x(ax),troop_y(ay),troop_width(aw),troop_height(ah),horizontalQuantity(horizontalQuantity) {
     //set basic data
+    troop_rightX = troop_x+(horizontalQuantity*3/2*troop_width);
+    troop_leftX = troop_x-(horizontalQuantity*3/2*troop_width);
 
+    troop_numericalStrength=1000;
+    troop_attack=5000;
     //set this
 
     scene.addWidget(this);
@@ -25,24 +29,100 @@ Troop::Troop(int ax, int ay, int aw, int ah, QGraphicsScene &scene,QPixmap image
 
     image = image.scaled(aw, (aw/6*5), Qt::KeepAspectRatio);
     picture = new QGraphicsPixmapItem( image);
+    leftPicture = new QGraphicsPixmapItem( image);
+    rightPicture = new QGraphicsPixmapItem( image);
 
 
     //set scene
 
     scene.addItem(picture);
     picture->setPos(ax-(aw/2.0), ay-((aw/6.0*5)/2));
-    picture->setZValue(11);
-    //set scene
-
-    scene.addItem(picture);
-   picture->setPos(ax-aw/2, ay-ah/2);
-    picture->show();
+    picture->setZValue(10);
+//    picture->show();
+    //left picture
+    scene.addItem(leftPicture);
+    leftPicture->setPos(troop_leftX-(aw/2.0), ay-((aw/6.0*5)/2));
+    leftPicture->setZValue(10);
+    leftPicture->show();
+    //right picture
+    scene.addItem(rightPicture);
+    rightPicture->setPos(troop_rightX-(aw/2.0), ay-((aw/6.0*5)/2));
+    rightPicture->setZValue(10);
+    rightPicture->show();
 }
 
 void Troop::touch() {
 
 }
+void Troop::changePosition(int position) {
+
+    if(!position){
+        //left
+        troop_x=troop_x+horizontalQuantity*3/2*troop_width;
+        troop_leftX=troop_leftX+horizontalQuantity*3/2*troop_width;
+        troop_rightX=troop_rightX+horizontalQuantity*3/2*troop_width;
+        picture->setPos(troop_x-(troop_width/2.0), troop_y-((troop_width/6.0*5)/2));
+        leftPicture->setPos(troop_leftX-(troop_width/2.0), troop_y-((troop_width/6.0*5)/2));
+        rightPicture->setPos(troop_rightX-(troop_width/2.0), troop_y-((troop_width/6.0*5)/2));
+
+
+    }
+    else{
+        //right
+        troop_x=troop_x-horizontalQuantity*3/2*troop_width;
+        troop_leftX=troop_leftX-horizontalQuantity*3/2*troop_width;
+        troop_rightX=troop_rightX-horizontalQuantity*3/2*troop_width;
+        picture->setPos(troop_x-(troop_width/2.0), troop_y-((troop_width/6.0*5)/2));
+        leftPicture->setPos(troop_leftX-(troop_width/2.0), troop_y-((troop_width/6.0*5)/2));
+        rightPicture->setPos(troop_rightX-(troop_width/2.0), troop_y-((troop_width/6.0*5)/2));
+
+
+    }
+    showTroop();
+    button->setGeometry(troop_x-(troop_width/4),troop_y-((troop_width/6*5)/2),troop_width/2, (troop_width/6*5));
+}
+
+void Troop::showTroop() {
+    picture->show();
+    leftPicture->show();
+    rightPicture->show();
+}
 
 QGraphicsPixmapItem * Troop::getPicture() {
     return picture;
 }
+
+unsigned int Troop::numericalStrength() const {
+    return troop_numericalStrength;
+
+}
+
+unsigned int Troop::attack() const {
+    return troop_attack;
+}
+
+int Troop::x() const {
+    return troop_x;
+}
+
+int Troop::y() const {
+    return troop_y;
+}
+
+int Troop::leftX() const {
+    return troop_leftX;
+}
+
+int Troop::rightX() const {
+    return troop_rightX;
+}
+
+int Troop::width() {
+    return   troop_width;
+}
+
+int Troop::height() {
+    return troop_height;
+}
+
+

@@ -113,6 +113,14 @@ build CMakeFiles/NationalWar.dir/troop.cpp.obj: CXX_COMPILER__NationalWar_unscan
   OBJECT_DIR = CMakeFiles\NationalWar.dir
   OBJECT_FILE_DIR = CMakeFiles\NationalWar.dir
 
+build CMakeFiles/NationalWar.dir/musicplayer.cpp.obj: CXX_COMPILER__NationalWar_unscanned_Debug E$:/C&C++/Qt/NationalWar/musicplayer.cpp || cmake_object_order_depends_target_NationalWar
+  DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NEEDS_QMAIN -DQT_NETWORK_LIB -DQT_TESTCASE_BUILDDIR="\"E:/C&C++/Qt/NationalWar/build/Desktop_Qt_6_7_2_MinGW_64_bit-Debug\"" -DQT_TESTCASE_SOURCEDIR="\"E:/C&C++/Qt/NationalWar\"" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  DEP_FILE = CMakeFiles\NationalWar.dir\musicplayer.cpp.obj.d
+  FLAGS = -DQT_QML_DEBUG -g -std=gnu++17 -fdiagnostics-color=always
+  INCLUDES = -I"E:/C&C++/Qt/NationalWar/build/Desktop_Qt_6_7_2_MinGW_64_bit-Debug/NationalWar_autogen/include" -isystem D:/Qt/6.7.2/mingw_64/include/QtCore -isystem D:/Qt/6.7.2/mingw_64/include -isystem D:/Qt/6.7.2/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.7.2/mingw_64/include/QtWidgets -isystem D:/Qt/6.7.2/mingw_64/include/QtGui -isystem D:/Qt/6.7.2/mingw_64/include/QtTest -isystem D:/Qt/6.7.2/mingw_64/include/QtMultimedia -isystem D:/Qt/6.7.2/mingw_64/include/QtNetwork
+  OBJECT_DIR = CMakeFiles\NationalWar.dir
+  OBJECT_FILE_DIR = CMakeFiles\NationalWar.dir
+
 
 # =============================================================================
 # Link build statements for EXECUTABLE target NationalWar
@@ -121,7 +129,7 @@ build CMakeFiles/NationalWar.dir/troop.cpp.obj: CXX_COMPILER__NationalWar_unscan
 #############################################
 # Link the executable NationalWar.exe
 
-build NationalWar.exe: CXX_EXECUTABLE_LINKER__NationalWar_Debug CMakeFiles/NationalWar.dir/NationalWar_autogen/mocs_compilation.cpp.obj CMakeFiles/NationalWar.dir/main.cpp.obj CMakeFiles/NationalWar.dir/mainwindow.cpp.obj CMakeFiles/NationalWar.dir/starter.cpp.obj CMakeFiles/NationalWar.dir/uniqueqpushbutton.cpp.obj CMakeFiles/NationalWar.dir/game.cpp.obj CMakeFiles/NationalWar.dir/province.cpp.obj CMakeFiles/NationalWar.dir/troop.cpp.obj | D$:/Qt/6.7.2/mingw_64/lib/libQt6Widgets.a D$:/Qt/6.7.2/mingw_64/lib/libQt6Test.a D$:/Qt/6.7.2/mingw_64/lib/libQt6Multimedia.a D$:/Qt/6.7.2/mingw_64/lib/libQt6Gui.a D$:/Qt/6.7.2/mingw_64/lib/libQt6Network.a D$:/Qt/6.7.2/mingw_64/lib/libQt6Core.a D$:/Qt/6.7.2/mingw_64/lib/libQt6EntryPoint.a || NationalWar_autogen NationalWar_autogen_timestamp_deps
+build NationalWar.exe: CXX_EXECUTABLE_LINKER__NationalWar_Debug CMakeFiles/NationalWar.dir/NationalWar_autogen/mocs_compilation.cpp.obj CMakeFiles/NationalWar.dir/main.cpp.obj CMakeFiles/NationalWar.dir/mainwindow.cpp.obj CMakeFiles/NationalWar.dir/starter.cpp.obj CMakeFiles/NationalWar.dir/uniqueqpushbutton.cpp.obj CMakeFiles/NationalWar.dir/game.cpp.obj CMakeFiles/NationalWar.dir/province.cpp.obj CMakeFiles/NationalWar.dir/troop.cpp.obj CMakeFiles/NationalWar.dir/musicplayer.cpp.obj | D$:/Qt/6.7.2/mingw_64/lib/libQt6Widgets.a D$:/Qt/6.7.2/mingw_64/lib/libQt6Test.a D$:/Qt/6.7.2/mingw_64/lib/libQt6Multimedia.a D$:/Qt/6.7.2/mingw_64/lib/libQt6Gui.a D$:/Qt/6.7.2/mingw_64/lib/libQt6Network.a D$:/Qt/6.7.2/mingw_64/lib/libQt6Core.a D$:/Qt/6.7.2/mingw_64/lib/libQt6EntryPoint.a || NationalWar_autogen NationalWar_autogen_timestamp_deps
   FLAGS = -DQT_QML_DEBUG -g
   LINK_FLAGS = -mwindows
   LINK_LIBRARIES = D:/Qt/6.7.2/mingw_64/lib/libQt6Widgets.a  D:/Qt/6.7.2/mingw_64/lib/libQt6Test.a  D:/Qt/6.7.2/mingw_64/lib/libQt6Multimedia.a  D:/Qt/6.7.2/mingw_64/lib/libQt6Gui.a  -ld3d11  -ldxgi  -ldxguid  -ld3d12  D:/Qt/6.7.2/mingw_64/lib/libQt6Network.a  D:/Qt/6.7.2/mingw_64/lib/libQt6Core.a  -lmpr  -luserenv  -lmingw32  D:/Qt/6.7.2/mingw_64/lib/libQt6EntryPoint.a  -lshell32  -lws2_32  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32

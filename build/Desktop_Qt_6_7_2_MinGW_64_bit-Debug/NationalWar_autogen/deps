@@ -1,6 +1,7 @@
 NationalWar_autogen/timestamp: \
 	D:/Qt/6.7.2/mingw_64/include/QtCore/QDate \
 	D:/Qt/6.7.2/mingw_64/include/QtCore/QDebug \
+	D:/Qt/6.7.2/mingw_64/include/QtCore/QDir \
 	D:/Qt/6.7.2/mingw_64/include/QtCore/QEvent \
 	D:/Qt/6.7.2/mingw_64/include/QtCore/QFlags \
 	D:/Qt/6.7.2/mingw_64/include/QtCore/QIODevice \
@@ -239,11 +240,13 @@ NationalWar_autogen/timestamp: \
 	D:/Qt/6.7.2/mingw_64/include/QtMultimedia/QAudioOutput \
 	D:/Qt/6.7.2/mingw_64/include/QtMultimedia/QMediaDevices \
 	D:/Qt/6.7.2/mingw_64/include/QtMultimedia/QMediaPlayer \
+	D:/Qt/6.7.2/mingw_64/include/QtMultimedia/QSoundEffect \
 	D:/Qt/6.7.2/mingw_64/include/QtMultimedia/qaudio.h \
 	D:/Qt/6.7.2/mingw_64/include/QtMultimedia/qaudiooutput.h \
 	D:/Qt/6.7.2/mingw_64/include/QtMultimedia/qmediadevices.h \
 	D:/Qt/6.7.2/mingw_64/include/QtMultimedia/qmediaenumdebug.h \
 	D:/Qt/6.7.2/mingw_64/include/QtMultimedia/qmediaplayer.h \
+	D:/Qt/6.7.2/mingw_64/include/QtMultimedia/qsoundeffect.h \
 	D:/Qt/6.7.2/mingw_64/include/QtMultimedia/qtaudio.h \
 	D:/Qt/6.7.2/mingw_64/include/QtMultimedia/qtmultimedia-config.h \
 	D:/Qt/6.7.2/mingw_64/include/QtMultimedia/qtmultimediaexports.h \
@@ -812,6 +815,8 @@ NationalWar_autogen/timestamp: \
 	E:/C&C++/Qt/NationalWar/main.cpp \
 	E:/C&C++/Qt/NationalWar/mainwindow.cpp \
 	E:/C&C++/Qt/NationalWar/mainwindow.h \
+	E:/C&C++/Qt/NationalWar/musicplayer.cpp \
+	E:/C&C++/Qt/NationalWar/musicplayer.h \
 	E:/C&C++/Qt/NationalWar/province.cpp \
 	E:/C&C++/Qt/NationalWar/province.h \
 	E:/C&C++/Qt/NationalWar/starter.cpp \

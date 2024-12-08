@@ -14,6 +14,7 @@ find_package(Qt${QT_VERSION_MAJOR} REQUIRED COMPONENTS Widgets)
 find_package(Qt6 REQUIRED COMPONENTS  Test)
 find_package(Qt6 REQUIRED COMPONENTS Multimedia)
 
+
 set(PROJECT_SOURCES
         main.cpp
         mainwindow.cpp
@@ -29,6 +30,7 @@ if(${QT_VERSION_MAJOR} GREATER_EQUAL 6)
         game.h game.cpp
         province.h province.cpp
         troop.h troop.cpp
+        musicplayer.h musicplayer.cpp
     )
 # Define target properties for Android with Qt 6 as:
 #    set_property(TARGET NationalWar APPEND PROPERTY QT_ANDROID_PACKAGE_SOURCE_DIR

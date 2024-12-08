@@ -6,13 +6,13 @@ Starter::Starter(int width,int height=0):width(width),height(height) {
 
     setHorizontalScrollBarPolicy(Qt::ScrollBarAlwaysOff);
     setVerticalScrollBarPolicy(Qt::ScrollBarAlwaysOff);
-   
+    generator=QRandomGenerator();
 
 
     //set background
-    srand(time(nullptr)); // Seed the generator
-    bgName="E:/C&C++/Qt/NationalWar/res/bg/"+std::to_string(rand()%34+1)+".jpg";
-    bg = new QImage(bgName.data());
+    generator.seed(QTime::currentTime().msec()); // Seed the generator
+    bgName="E:/C&C++/Qt/NationalWar/res/bg/"+QString::number(generator.generate()%34+1)+".jpg";
+    bg = new QImage(bgName);
     * bg = bg->scaled(width,height);
     setBackgroundBrush(QBrush(QImage(*bg)));
 
@@ -67,19 +67,19 @@ Starter::Starter(int width,int height=0):width(width),height(height) {
 
 }
 
-void Starter::bgmChange() {
-    srand(time(nullptr)); // Seed the generator
-    bgmName="E:/C&C++/Qt/NationalWar/res/music/"+std::to_string(rand()%37+1)+".mp3";
-    bgMusic->setSource(QUrl::fromLocalFile(bgmName.data()));
-    audioOutput->setVolume(100);
-    bgMusic->play();
-    bgmChangeTimer->start(int(bgMusic->duration()));
-}
+//void Starter::bgmChange() {
+//    generator.seed(QTime::currentTime().msec()); // Seed the generator
+//    bgmName="E:/C&C++/Qt/NationalWar/res/music/"+QString::number(generator.generate()%37+1)+".mp3";
+//    bgMusic->setSource(QUrl::fromLocalFile(bgmName));
+//    audioOutput->setVolume(100);
+//    bgMusic->play();
+//    bgmChangeTimer->start(int(bgMusic->duration()));
+//}
 
 void Starter::bgChange() {
-    srand(time(nullptr)); // Seed the generator
-    bgName="E:/C&C++/Qt/NationalWar/res/bg/"+std::to_string(rand()%34+1)+".jpg";
-    bg = new QImage(bgName.data());
+    generator.seed(QTime::currentTime().msec()); // Seed the generator
+    bgName="E:/C&C++/Qt/NationalWar/res/bg/"+QString::number(generator.generate()%34+1)+".jpg";
+    bg = new QImage(bgName);
     * bg = bg->scaled(width,height);
     setBackgroundBrush(QBrush(QImage(*bg)));
 }

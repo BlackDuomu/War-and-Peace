@@ -6,6 +6,7 @@
 #include <QGraphicsScene>
 #include "starter.h"
 #include "game.h"
+#include "musicplayer.h"
 
 
 class MainWindow : public QMainWindow
@@ -18,6 +19,7 @@ public:
 private:
     Starter * starter;
     Game * game;
+    musicPlayer * player;
 public slots:
     void toGame();//to main game view
 

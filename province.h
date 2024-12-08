@@ -68,13 +68,12 @@ private:
 
 //    QPushButton * leftButton;
 //    QPushButton * rightButton;
-public:
-
-           // void creatBoard(const QBrush& color);
+    public:
+            //void creatBoard(const QBrush& color);
             void setDetail( QRandomGenerator & generator);
-    bool findMajorityValue(const QVector<int>& values, int& majorityValue,int majorityCount);
+            bool findMajorityValue(const QVector<int>& values, int& majorityValue,int majorityCount);
             void terrainNormalization();
-    void mountainAndSeaNormalization();
+            void mountainAndSeaNormalization();
     QGraphicsPixmapItem * getPicture();
     unsigned int  population() const;
     unsigned int money() const;

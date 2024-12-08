@@ -6,7 +6,7 @@ return y*rowNum+x;
 const int rowNum=20;
 const int columnNum=44;
 const int judgeNum=positionToNumber(rowNum/2,columnNum/2,rowNum);
-Game::Game(int width,int height):width(width),height(height)  {
+Game::Game(int width,int height,musicPlayer * player):width(width),height(height),player(player) {
     //initialize
 
    generator= QRandomGenerator(QTime::currentTime().msec());
@@ -351,6 +351,10 @@ if(!rect.contains(provinces[judgeNum]->x(),provinces[judgeNum]->y())){
         province->changePosition(position);
 
     }
+    for (auto & troop : troops) {
+       troop->changePosition(position) ;
+    }
+
     up_boundary->setRect(provinces[0]->leftX()-provinces[0]->width()/2.0, provinces[0]->y()-provinces[0]->height(), provinces[rowNum-1]->rightX()-provinces[0]->leftX()+provinces[0]->width(), provinces[0]->height());
     down_boundary->setRect(provinces[0]->leftX()-provinces[0]->width()/2.0, provinces[positionToNumber(0,columnNum-1,rowNum)]->y(), provinces[rowNum-1]->rightX()-provinces[0]->leftX()+provinces[0]->width(), provinces[0]->height());
 //    qDebug()<<"after left "<<provinces[judgeNum]->x<<" "<<rect.left();
@@ -382,7 +386,7 @@ void Game::setStatusBar() {
         taxNum=taxNum+province->tax();
     }
     for(Troop * troop : troops){
-       //attackNum=attackNum;
+       attackNum=attackNum+troop->attack();
 
     }
     QRect viewportRect = viewport()->rect();
@@ -606,12 +610,17 @@ void Game::dateChange() {
     growthNum=0;
     moneyNum=0;
     taxNum=0;
+    attackNum=0;
     for(Province * province : provinces){
         province->countDetails();
         populationNum=populationNum+province->population();
         growthNum=growthNum+province->growthRate();
         moneyNum=moneyNum+province->money();
         taxNum=taxNum+province->tax();
+    }
+    for(Troop * troop : troops){
+        attackNum=attackNum+troop->attack();
+
     }
     gameDate=gameDate.addDays(1);
     attackText->setPlainText(intToString(attackNum));
@@ -680,9 +689,10 @@ QString Game::intToString(unsigned int n) {
 
 void Game::induction(Province *p) {
 
-    troops.append(new Troop(p->x(),p->y(),p->width(),p->height(),* scene,QPixmap("E:/C&C++/Qt/NationalWar/res/troop/tank.png")));
+    troops.append(new Troop(p->x(),p->y(),p->width(),p->height(),* scene,QPixmap("E:/C&C++/Qt/NationalWar/res/troop/tank.png"),rowNum));
     Troop * tem = troops.last();
     connect(tem->button, &QPushButton::clicked, [=]() {touch( tem);});
+    connect(tem->button, SIGNAL(clicked()),player, SLOT(militaryResponse()));
 }
 
 

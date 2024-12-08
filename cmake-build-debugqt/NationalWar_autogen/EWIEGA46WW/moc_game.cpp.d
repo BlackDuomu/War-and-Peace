@@ -2,6 +2,7 @@ E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/EWIEGA46WW/moc_g
   E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/moc_predefs.h \
   D:/Qt/6.7.2/mingw_64/include/QtCore/QDate \
   D:/Qt/6.7.2/mingw_64/include/QtCore/QDebug \
+  D:/Qt/6.7.2/mingw_64/include/QtCore/QDir \
   D:/Qt/6.7.2/mingw_64/include/QtCore/QEvent \
   D:/Qt/6.7.2/mingw_64/include/QtCore/QFlags \
   D:/Qt/6.7.2/mingw_64/include/QtCore/QIODevice \
@@ -233,6 +234,20 @@ E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/EWIEGA46WW/moc_g
   D:/Qt/6.7.2/mingw_64/include/QtGui/qwindow.h \
   D:/Qt/6.7.2/mingw_64/include/QtGui/qwindowdefs.h \
   D:/Qt/6.7.2/mingw_64/include/QtGui/qwindowdefs_win.h \
+  D:/Qt/6.7.2/mingw_64/include/QtMultimedia/QAudioOutput \
+  D:/Qt/6.7.2/mingw_64/include/QtMultimedia/QMediaDevices \
+  D:/Qt/6.7.2/mingw_64/include/QtMultimedia/QMediaPlayer \
+  D:/Qt/6.7.2/mingw_64/include/QtMultimedia/QSoundEffect \
+  D:/Qt/6.7.2/mingw_64/include/QtMultimedia/qaudio.h \
+  D:/Qt/6.7.2/mingw_64/include/QtMultimedia/qaudiooutput.h \
+  D:/Qt/6.7.2/mingw_64/include/QtMultimedia/qmediadevices.h \
+  D:/Qt/6.7.2/mingw_64/include/QtMultimedia/qmediaenumdebug.h \
+  D:/Qt/6.7.2/mingw_64/include/QtMultimedia/qmediaplayer.h \
+  D:/Qt/6.7.2/mingw_64/include/QtMultimedia/qsoundeffect.h \
+  D:/Qt/6.7.2/mingw_64/include/QtMultimedia/qtaudio.h \
+  D:/Qt/6.7.2/mingw_64/include/QtMultimedia/qtmultimedia-config.h \
+  D:/Qt/6.7.2/mingw_64/include/QtMultimedia/qtmultimediaexports.h \
+  D:/Qt/6.7.2/mingw_64/include/QtMultimedia/qtmultimediaglobal.h \
   D:/Qt/6.7.2/mingw_64/include/QtNetwork/QHostAddress \
   D:/Qt/6.7.2/mingw_64/include/QtNetwork/QNetworkAccessManager \
   D:/Qt/6.7.2/mingw_64/include/QtNetwork/QNetworkCookie \
@@ -547,6 +562,7 @@ E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/EWIEGA46WW/moc_g
   D:/Qt/Tools/mingw1120_64/x86_64-w64-mingw32/include/vadefs.h \
   D:/Qt/Tools/mingw1120_64/x86_64-w64-mingw32/include/wchar.h \
   D:/Qt/Tools/mingw1120_64/x86_64-w64-mingw32/include/wctype.h \
+  E:/C&C++/Qt/NationalWar/musicplayer.h \
   E:/C&C++/Qt/NationalWar/province.h \
   E:/C&C++/Qt/NationalWar/troop.h \
   E:/C&C++/Qt/NationalWar/uniqueqpushbutton.h

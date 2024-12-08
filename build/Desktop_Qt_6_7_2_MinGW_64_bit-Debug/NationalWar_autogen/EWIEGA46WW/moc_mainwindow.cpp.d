@@ -2,6 +2,7 @@ E:/C&C++/Qt/NationalWar/build/Desktop_Qt_6_7_2_MinGW_64_bit-Debug/NationalWar_au
   E:/C&C++/Qt/NationalWar/build/Desktop_Qt_6_7_2_MinGW_64_bit-Debug/NationalWar_autogen/moc_predefs.h \
   D:/Qt/6.7.2/mingw_64/include/QtCore/QDate \
   D:/Qt/6.7.2/mingw_64/include/QtCore/QDebug \
+  D:/Qt/6.7.2/mingw_64/include/QtCore/QDir \
   D:/Qt/6.7.2/mingw_64/include/QtCore/QEvent \
   D:/Qt/6.7.2/mingw_64/include/QtCore/QFlags \
   D:/Qt/6.7.2/mingw_64/include/QtCore/QIODevice \
@@ -240,11 +241,13 @@ E:/C&C++/Qt/NationalWar/build/Desktop_Qt_6_7_2_MinGW_64_bit-Debug/NationalWar_au
   D:/Qt/6.7.2/mingw_64/include/QtMultimedia/QAudioOutput \
   D:/Qt/6.7.2/mingw_64/include/QtMultimedia/QMediaDevices \
   D:/Qt/6.7.2/mingw_64/include/QtMultimedia/QMediaPlayer \
+  D:/Qt/6.7.2/mingw_64/include/QtMultimedia/QSoundEffect \
   D:/Qt/6.7.2/mingw_64/include/QtMultimedia/qaudio.h \
   D:/Qt/6.7.2/mingw_64/include/QtMultimedia/qaudiooutput.h \
   D:/Qt/6.7.2/mingw_64/include/QtMultimedia/qmediadevices.h \
   D:/Qt/6.7.2/mingw_64/include/QtMultimedia/qmediaenumdebug.h \
   D:/Qt/6.7.2/mingw_64/include/QtMultimedia/qmediaplayer.h \
+  D:/Qt/6.7.2/mingw_64/include/QtMultimedia/qsoundeffect.h \
   D:/Qt/6.7.2/mingw_64/include/QtMultimedia/qtaudio.h \
   D:/Qt/6.7.2/mingw_64/include/QtMultimedia/qtmultimedia-config.h \
   D:/Qt/6.7.2/mingw_64/include/QtMultimedia/qtmultimediaexports.h \
@@ -586,6 +589,7 @@ E:/C&C++/Qt/NationalWar/build/Desktop_Qt_6_7_2_MinGW_64_bit-Debug/NationalWar_au
   D:/Qt/Tools/mingw1120_64/x86_64-w64-mingw32/include/wchar.h \
   D:/Qt/Tools/mingw1120_64/x86_64-w64-mingw32/include/wctype.h \
   E:/C&C++/Qt/NationalWar/game.h \
+  E:/C&C++/Qt/NationalWar/musicplayer.h \
   E:/C&C++/Qt/NationalWar/province.h \
   E:/C&C++/Qt/NationalWar/starter.h \
   E:/C&C++/Qt/NationalWar/troop.h \

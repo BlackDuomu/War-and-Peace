@@ -7,7 +7,7 @@
 				{
 					"build" : ".",
 					"hasInstallRule" : true,
-					"jsonFile" : "directory-.-Debug-b22d5a62fb39a695f7b3.json",
+					"jsonFile" : "directory-.-Debug-510095ede584535b908d.json",
 					"minimumCMakeVersion" : 
 					{
 						"string" : "3.16"
@@ -44,7 +44,7 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "NationalWar::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-NationalWar-Debug-29d6ca2e99e7bfbd3122.json",
+					"jsonFile" : "target-NationalWar-Debug-374ea8645c7ca246865b.json",
 					"name" : "NationalWar",
 					"projectIndex" : 0
 				},
