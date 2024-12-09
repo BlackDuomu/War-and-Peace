@@ -10,6 +10,7 @@ Game::Game(int width,int height,musicPlayer * player):width(width),height(height
     //initialize
 
    generator= QRandomGenerator(QTime::currentTime().msec());
+   selectedItem=-1;
     selectedProvince = nullptr;
     selectedTroop = nullptr;
     provincePopulationText= nullptr;
@@ -41,24 +42,27 @@ Game::Game(int width,int height,musicPlayer * player):width(width),height(height
     srand(time(nullptr));
    // Province * p = new Province( 0,0,120,QPixmap("E:/C&C++/Qt/NationalWar/res/province/1.png"),* scene,3,width,height,0,0,rowNum);
     for(int i=0;i<columnNum;i++){
-        for(int j=0;j<rowNum;j++){
-           // Seed the generator
-           int tem=rand()%6+1;
-           QString name =QString::number(tem);
-            QString terrain="E:/C&C++/Qt/NationalWar/res/province/"+name+".png";
+        for(int j=0;j<rowNum;j++) {
+            // Seed the generator
+            int tem = rand() % 6 + 1;
+            QString name = QString::number(tem);
+            QString terrain = "E:/C&C++/Qt/NationalWar/res/province/" + name + ".png";
 //            std::string terrain;
 //            if(j<10)   terrain="E:/C&C++/Qt/NationalWar/res/province/"+std::to_string(1)+".png";
 //            else     terrain="E:/C&C++/Qt/NationalWar/res/province/"+std::to_string(2)+".png";
-if(i==0||i==1||i==2||i==columnNum-3||i==columnNum-2||i==columnNum-1||j==1) terrain="E:/C&C++/Qt/NationalWar/res/province/"+QString::number(3)+".png";
-            provinces.append(new Province((j-5)*120*3/2+(i%2)*120*3/4,(i-11)*100/2,120,
-                                                      QPixmap(terrain),
-                                                      * scene,tem,width,height,i,j,rowNum)) ;
-            connect(provinces[positionToNumber(j, i, rowNum)]->button, &QPushButton::clicked, [=]() {
-                touch( provinces[positionToNumber(j, i, rowNum)]);
+            if (i == 0 || i == 1 || i == 2 || i == columnNum - 3 || i == columnNum - 2 || i == columnNum - 1 ||
+                j == 1)
+                terrain = "E:/C&C++/Qt/NationalWar/res/province/" + QString::number(3) + ".png";
+            provinces.append(new Province((j - 5) * 120 * 3 / 2 + (i % 2) * 120 * 3 / 4, (i - 11) * 100 / 2, 120,
+                                          QPixmap(terrain),
+                                          *scene, tem, width, height, i, j, rowNum));
+            connect(provinces[positionToNumber(j, i, rowNum)]->button, &generalItemPushButton::clicked, [=]() {
+                touch(provinces[positionToNumber(j, i, rowNum)]);
             });
-            connect(provinces[positionToNumber(j, i, rowNum)]->button, SIGNAL(rightClicked()), this, SLOT(test()));
-            }
-
+            connect(provinces[positionToNumber(j, i, rowNum)]->button, &generalItemPushButton::rightClicked, [=]() {
+                troopMove(provinces[positionToNumber(j, i, rowNum)]);
+            });
+        }
     }
     setPosition();
 
@@ -223,6 +227,7 @@ void Game::keyPressEvent(QKeyEvent *event) {
             slowDate();
             break;
         case Qt::Key_C:
+            selectedItem=-1;
             if(selectedProvince!=nullptr){
                 selectedProvince->getPicture()->setGraphicsEffect(nullptr);
                 selectedProvince = nullptr;
@@ -232,18 +237,23 @@ void Game::keyPressEvent(QKeyEvent *event) {
                 selectedTroop = nullptr;
             }
             delete provincePopulationText;
-            provincePopulationText= nullptr;
             delete provinceMoneyText;
-            provinceMoneyText= nullptr;
             delete provinceTaxText;
-            provinceTaxText= nullptr;
-            if(inductButton!= nullptr){
+            delete inductionText;
+            delete troopNumericalStrengthText;
+            delete troopAttackText;
+            if(inductButton!= nullptr) {
                 inductButton->deletePicture();
                 delete inductButton;
-                inductButton= nullptr;
             }
-            delete inductionText;
-            inductionText= nullptr;
+            provincePopulationText=nullptr;
+            provincePopulationText=nullptr;
+            provinceMoneyText=nullptr;
+            provinceTaxText=nullptr;
+            inductionText=nullptr;
+            inductButton= nullptr;
+            troopNumericalStrengthText=nullptr;
+            troopAttackText=nullptr;
             if(detailsBar!= nullptr&&detailsBar->isVisible()) detailsBar->setVisible(false);
             break;
 
@@ -767,6 +777,52 @@ void Game::induction(Province *p) {
     Troop * tem = troops.last();
     connect(tem->button, &generalItemPushButton::clicked, [=]() {touch( tem);});
     connect(tem->button, SIGNAL(clicked()),player, SLOT(militaryResponse()));
+    location.insert(tem,p);
+}
+
+void Game::troopMove(Province * p) {
+    if(selectedItem==0){
+        path[selectedTroop]=findWay(location[selectedTroop],p);
+        qDebug()<<path[selectedTroop];
+    }
+
+}
+
+QVector<Province*> Game::findWay(Province * begin,Province * end) {
+    QVector<Province*> Path;
+    Province *p=begin;
+     while(p!=end){
+      Province * tem=p;
+      int min=1000000;
+      if(p->leftUp()!= nullptr&&min > abs(end->x() - p->leftUp()->x()) + abs(end->y() - p->leftUp()->y())) {
+          tem = p->leftUp();
+          min = abs(end->x() - p->leftUp()->x()) + abs(end->y() - p->leftUp()->y());
+
+      }
+      if(p->Up()!= nullptr&&min>abs(end->x()-p->Up()->x())+abs(end->y()-p->Up()->y())){
+          tem=p->Up();
+          min=abs(end->x()-p->Up()->x())+abs(end->y()-p->Up()->y());
+      }
+      if(p->rightUp()!= nullptr&&min>abs(end->x()-p->rightUp()->x())+abs(end->y()-p->rightUp()->y())){
+             tem=p->rightUp();
+             min=abs(end->x()-p->rightUp()->x())+abs(end->y()-p->rightUp()->y());
+         }
+      if(p->rightDown()!= nullptr&&min>abs(end->x()-p->rightDown()->x())+abs(end->y()-p->rightDown()->y())){
+             tem=p->rightDown();
+             min=abs(end->x()-p->rightDown()->x())+abs(end->y()-p->rightDown()->y());
+         }
+      if(p->leftDown()!= nullptr&&min>abs(end->x()-p->leftDown()->x())+abs(end->y()-p->leftDown()->y())){
+             tem=p->leftDown();
+             min=abs(end->x()-p->leftDown()->x())+abs(end->y()-p->leftDown()->y());
+         }
+      if(p->Down()!= nullptr&&min>abs(end->x()-p->Down()->x())+abs(end->y()-p->Down()->y())){
+             tem=p->Down();
+             min=abs(end->x()-p->Down()->x())+abs(end->y()-p->Down()->y());
+         }
+         Path.append(tem);
+         p=tem;
+     }
+    return Path;
 }
 
 

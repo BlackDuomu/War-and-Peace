@@ -32,9 +32,7 @@ void touch(Province *p);
     void fastDate();
     void slowDate();
     void induction(Province *p);
-    void test(){
-        qDebug()<<"win win win";
-    }
+    void troopMove(Province * p);
 public:
     Game(int width,int height,  musicPlayer * player) ;
     void mousePressEvent(QMouseEvent *event);
@@ -47,6 +45,8 @@ public:
     void checkMountainAndSea();
     void setDetails();
     QRandomGenerator generator;
+    QMap<Troop *, Province *> location;
+    QMap<Troop *, QVector<Province *>> path;
 private:
     musicPlayer * player;
     QString intToString(unsigned int n);
@@ -72,6 +72,7 @@ private:
     void changeStatusBar();
     void setShowDetails();
     void changeDetailBar();
+    QVector<Province *> findWay(Province * begin,Province * end);
     QGraphicsRectItem * statusBar;
     QGraphicsRectItem *detailsBar;
     QGraphicsPixmapItem *attackIcon;
@@ -93,7 +94,7 @@ private:
     uniqueQPushButton * inductButton;
     QGraphicsTextItem * inductionText;
     QProgressBar * inductionProgress;
-bool selectedItem;// 0 is troop 1 is province
+    short selectedItem;// 0 is troop 1 is province
     //int counter;
 };
 
