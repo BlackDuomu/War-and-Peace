@@ -812,6 +812,8 @@ NationalWar_autogen/timestamp: \
   NationalWar_autogen/moc_predefs.h \
   E:/C&C++/Qt/NationalWar/game.cpp \
   E:/C&C++/Qt/NationalWar/game.h \
+  E:/C&C++/Qt/NationalWar/generalitempushbutton.cpp \
+  E:/C&C++/Qt/NationalWar/generalitempushbutton.h \
   E:/C&C++/Qt/NationalWar/main.cpp \
   E:/C&C++/Qt/NationalWar/mainwindow.cpp \
   E:/C&C++/Qt/NationalWar/mainwindow.h \

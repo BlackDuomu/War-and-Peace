@@ -48,7 +48,7 @@ constexpr auto qt_meta_stringdata_CLASSGameENDCLASS = QtMocHelpers::stringData(
     "fastDate",
     "slowDate",
     "induction",
-    "test"
+    "troopMove"
 );
 #else  // !QT_MOC_HAS_STRINGDATA
 #error "qtmochelpers.h not found or too old."
@@ -76,7 +76,7 @@ Q_CONSTINIT static const uint qt_meta_data_CLASSGameENDCLASS[] = {
        9,    0,   70,    2, 0x0a,    7 /* Public */,
       10,    0,   71,    2, 0x0a,    8 /* Public */,
       11,    1,   72,    2, 0x0a,    9 /* Public */,
-      12,    0,   75,    2, 0x0a,   11 /* Public */,
+      12,    1,   75,    2, 0x0a,   11 /* Public */,
 
  // slots: parameters
     QMetaType::Void, 0x80000000 | 3,    4,
@@ -86,7 +86,7 @@ Q_CONSTINIT static const uint qt_meta_data_CLASSGameENDCLASS[] = {
     QMetaType::Void,
     QMetaType::Void,
     QMetaType::Void, 0x80000000 | 3,    4,
-    QMetaType::Void,
+    QMetaType::Void, 0x80000000 | 3,    4,
 
        0        // eod
 };
@@ -117,8 +117,9 @@ Q_CONSTINIT const QMetaObject Game::staticMetaObject = { {
         // method 'induction'
         QtPrivate::TypeAndForceComplete<void, std::false_type>,
         QtPrivate::TypeAndForceComplete<Province *, std::false_type>,
-        // method 'test'
-        QtPrivate::TypeAndForceComplete<void, std::false_type>
+        // method 'troopMove'
+        QtPrivate::TypeAndForceComplete<void, std::false_type>,
+        QtPrivate::TypeAndForceComplete<Province *, std::false_type>
     >,
     nullptr
 } };
@@ -136,7 +137,7 @@ void Game::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, void *
         case 4: _t->fastDate(); break;
         case 5: _t->slowDate(); break;
         case 6: _t->induction((*reinterpret_cast< std::add_pointer_t<Province*>>(_a[1]))); break;
-        case 7: _t->test(); break;
+        case 7: _t->troopMove((*reinterpret_cast< std::add_pointer_t<Province*>>(_a[1]))); break;
         default: ;
         }
     } else if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
@@ -157,6 +158,13 @@ void Game::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, void *
             }
             break;
         case 6:
+            switch (*reinterpret_cast<int*>(_a[1])) {
+            default: *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType(); break;
+            case 0:
+                *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType::fromType< Province* >(); break;
+            }
+            break;
+        case 7:
             switch (*reinterpret_cast<int*>(_a[1])) {
             default: *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType(); break;
             case 0:

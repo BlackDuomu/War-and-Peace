@@ -62,6 +62,8 @@ Game::Game(int width,int height,musicPlayer * player):width(width),height(height
             connect(provinces[positionToNumber(j, i, rowNum)]->button, &generalItemPushButton::rightClicked, [=]() {
                 troopMove(provinces[positionToNumber(j, i, rowNum)]);
             });
+            recruitTime[provinces.last()].append(120);
+            recruitTime[provinces.last()].append(120);
         }
     }
     setPosition();
@@ -255,7 +257,10 @@ void Game::keyPressEvent(QKeyEvent *event) {
             troopNumericalStrengthText=nullptr;
             troopAttackText=nullptr;
             if(detailsBar!= nullptr&&detailsBar->isVisible()) detailsBar->setVisible(false);
+            if(greenRect!= nullptr&&greenRect->isVisible()) greenRect->setVisible(false);
+            if(redRect!= nullptr&&redRect->isVisible()) redRect->setVisible(false);
             break;
+
 
     }
 }
@@ -528,7 +533,12 @@ void Game::touch(Province * p) {
     QRect viewportRect = viewport()->rect();
     QRectF visibleSceneRect = mapToScene(viewportRect).boundingRect();
     detailsBar->setRect(visibleSceneRect.x(),visibleSceneRect.y()+visibleSceneRect.height()/4*3,visibleSceneRect.width()/4,visibleSceneRect.height()/4);
+    greenRect->setRect(visibleSceneRect.x()+visibleSceneRect.width()/32,visibleSceneRect.y()+visibleSceneRect.height()/32*29,visibleSceneRect.width()/16*3/recruitTime[p][1]*recruitTime[p][0],visibleSceneRect.height()/64);
+    redRect->setRect(visibleSceneRect.x()+visibleSceneRect.width()/32,visibleSceneRect.y()+visibleSceneRect.height()/32*29,visibleSceneRect.width()/16*3,visibleSceneRect.height()/64);
+
     detailsBar->show();
+    greenRect->show();
+    redRect->show();
     delete provincePopulationText;
     delete provinceMoneyText;
     delete provinceTaxText;
@@ -585,12 +595,8 @@ void Game::touch(Province * p) {
         induction(p); // p is captured by value
     });
 
-    inductionProgress = new QProgressBar();
-    inductionProgress->setRange(0, 100);
-    inductionProgress->setValue(0);
-    inductionProgress->setGeometry(visibleSceneRect.x(),visibleSceneRect.y()+visibleSceneRect.height()/4*3,visibleSceneRect.width()/4,visibleSceneRect.height()/4);
-    scene->addWidget(inductionProgress);
-    inductionProgress->show();
+    detailsBar->setRect(visibleSceneRect.x(),visibleSceneRect.y()+visibleSceneRect.height()/4*3,visibleSceneRect.width()/4,visibleSceneRect.height()/4);
+    detailsBar->show();
 }
 
 void Game::touch(Troop *t) {
@@ -605,7 +611,11 @@ void Game::touch(Troop *t) {
     QRect viewportRect = viewport()->rect();
     QRectF visibleSceneRect = mapToScene(viewportRect).boundingRect();
     detailsBar->setRect(visibleSceneRect.x(),visibleSceneRect.y()+visibleSceneRect.height()/4*3,visibleSceneRect.width()/4,visibleSceneRect.height()/4);
+    greenRect->setRect(visibleSceneRect.x()+visibleSceneRect.width()/32,visibleSceneRect.y()+visibleSceneRect.height()/32*29,visibleSceneRect.width()/16*3,visibleSceneRect.height()/64);
+    redRect->setRect(visibleSceneRect.x()+visibleSceneRect.width()/32,visibleSceneRect.y()+visibleSceneRect.height()/32*29,visibleSceneRect.width()/16*3,visibleSceneRect.height()/64);
     detailsBar->show();
+    greenRect->show();
+    redRect->show();
     delete provincePopulationText;
     delete provinceMoneyText;
     delete provinceTaxText;
@@ -649,15 +659,29 @@ void Game::setShowDetails() {
     detailsBar = new QGraphicsRectItem(visibleSceneRect.x(),visibleSceneRect.y()+visibleSceneRect.height()/4*3,visibleSceneRect.width()/4,visibleSceneRect.height()/4);
     detailsBar->setBrush(QColorConstants::Svg::brown);
     detailsBar->setZValue(14);
+
     scene->addItem(detailsBar);
     detailsBar->hide();
+    greenRect=new QGraphicsRectItem(visibleSceneRect.x()+visibleSceneRect.width()/32,visibleSceneRect.y()+visibleSceneRect.height()/32*29,visibleSceneRect.width()/16*3,visibleSceneRect.height()/64);
+    redRect=new QGraphicsRectItem(visibleSceneRect.x()+visibleSceneRect.width()/32,visibleSceneRect.y()+visibleSceneRect.height()/32*29,visibleSceneRect.width()/16*3,visibleSceneRect.height()/64);
+    greenRect->setBrush(QColorConstants::Svg::green);
+    redRect->setBrush(QColorConstants::Svg::red);
+    greenRect->setZValue(18);
+    redRect->setZValue(17);
+    scene->addItem(greenRect);
+    scene->addItem(redRect);
+    greenRect->hide();
+    redRect->hide();
 }
 void Game::changeDetailBar(){
     if(detailsBar->isVisible()){
         QRect viewportRect = viewport()->rect();
         QRectF visibleSceneRect = mapToScene(viewportRect).boundingRect();
         detailsBar->setRect(visibleSceneRect.x(),visibleSceneRect.y()+visibleSceneRect.height()/4*3,visibleSceneRect.width()/4,visibleSceneRect.height()/4);
-       if(selectedItem) {
+         redRect->setRect(visibleSceneRect.x()+visibleSceneRect.width()/32,visibleSceneRect.y()+visibleSceneRect.height()/32*29,visibleSceneRect.width()/16*3,visibleSceneRect.height()/64);
+
+        if(selectedItem) {
+            greenRect->setRect(visibleSceneRect.x()+visibleSceneRect.width()/32,visibleSceneRect.y()+visibleSceneRect.height()/32*29,visibleSceneRect.width()/16*3/recruitTime[selectedProvince][1]*recruitTime[selectedProvince][0],visibleSceneRect.height()/64);
             provincePopulationText->setFont(QFont("Arial", visibleSceneRect.height() / 36));
             provincePopulationText->setPos(visibleSceneRect.x(),
                                            visibleSceneRect.y() + visibleSceneRect.height() / 4 * 3);
@@ -673,12 +697,12 @@ void Game::changeDetailBar(){
             inductionText->setFont(QFont("Arial", visibleSceneRect.height() / 72));
             inductionText->setPos(visibleSceneRect.x() + visibleSceneRect.width() / 64 * 7,
                                   visibleSceneRect.y() + visibleSceneRect.height() / 640 * 601);
-            inductionProgress->setGeometry(visibleSceneRect.x(),
-                                           visibleSceneRect.y() + visibleSceneRect.height() / 4 * 3,
-                                           visibleSceneRect.width() / 4, visibleSceneRect.height() / 4);
+
         }
        else{
-           troopNumericalStrengthText->setFont(QFont("Arial", visibleSceneRect.height() / 36));
+            greenRect->setRect(visibleSceneRect.x()+visibleSceneRect.width()/32,visibleSceneRect.y()+visibleSceneRect.height()/32*29,visibleSceneRect.width()/16*3,visibleSceneRect.height()/64);
+
+            troopNumericalStrengthText->setFont(QFont("Arial", visibleSceneRect.height() / 36));
            troopNumericalStrengthText->setPos(visibleSceneRect.x(),
                                           visibleSceneRect.y() + visibleSceneRect.height() / 4 * 3);
            troopAttackText->setFont(QFont("Arial", visibleSceneRect.height() / 36));
@@ -711,8 +735,51 @@ void Game::dateChange() {
     moneyText->setPlainText(intToString(moneyNum)+"+"+intToString(taxNum));
     soldierText->setPlainText(intToString(populationNum)+"+"+intToString(growthNum));
     dateText->setPlainText(gameDate.toString("yyyy-MM-dd"));
+    for(Province * province : provinces){
+     if(recruitTime[province][0]!=120){
+         if(recruitTime[province][0]+4==120){
 
-}
+             troops.append(new Troop(province->x(),province->y(),province->width(),province->height(),* scene,QPixmap("E:/C&C++/Qt/NationalWar/res/troop/tank.png"),rowNum));
+             Troop * tem = troops.last();
+             connect(tem->button, &generalItemPushButton::clicked, [=]() {touch( tem);});
+             connect(tem->button, SIGNAL(clicked()),player, SLOT(militaryResponse()));
+             location.insert(tem,province);
+             QVector<short> temShort;
+             temShort.append(1);
+             temShort.append(1);
+             moveTime[ troops.last()]= temShort;
+
+         }
+         recruitTime[province][0]=recruitTime[province][0]+4;
+         
+     }
+    }
+    for(Troop * troop : troops){
+        if( moveTime[ troop][0]!= moveTime[troop][1]){
+            moveTime[ selectedTroop][0]++;
+        }
+
+        move(troop);
+
+    }
+    QRect viewportRect = viewport()->rect();
+    QRectF visibleSceneRect = mapToScene(viewportRect).boundingRect();
+    if(selectedItem) {
+
+
+        greenRect->setRect(visibleSceneRect.x() + visibleSceneRect.width() / 32,
+                           visibleSceneRect.y() + visibleSceneRect.height() / 32 * 29,
+                           visibleSceneRect.width() / 16 * 3 / recruitTime[selectedProvince][1] *
+                           recruitTime[selectedProvince][0], visibleSceneRect.height() / 64);
+    }
+    if(!selectedItem){
+        greenRect->setRect(visibleSceneRect.x() + visibleSceneRect.width() / 32,
+                           visibleSceneRect.y() + visibleSceneRect.height() / 32 * 29,
+                           visibleSceneRect.width() / 16 * 3 / moveTime[selectedTroop][1] *
+                                   moveTime[selectedTroop][0], visibleSceneRect.height() / 64);
+
+    }
+    }
 
 void Game::stopDate() {
     if(dateTimer->isActive()) dateTimer->stop();
@@ -772,18 +839,14 @@ QString Game::intToString(unsigned int n) {
 }
 
 void Game::induction(Province *p) {
-
-    troops.append(new Troop(p->x(),p->y(),p->width(),p->height(),* scene,QPixmap("E:/C&C++/Qt/NationalWar/res/troop/tank.png"),rowNum));
-    Troop * tem = troops.last();
-    connect(tem->button, &generalItemPushButton::clicked, [=]() {touch( tem);});
-    connect(tem->button, SIGNAL(clicked()),player, SLOT(militaryResponse()));
-    location.insert(tem,p);
+    recruitTime[p][0]=0;
 }
 
 void Game::troopMove(Province * p) {
     if(selectedItem==0){
         path[selectedTroop]=findWay(location[selectedTroop],p);
-        qDebug()<<path[selectedTroop];
+        moveTime[ selectedTroop][0]=0;
+        moveTime[troops.last()][1]=path[selectedTroop].size();
     }
 
 }
@@ -792,7 +855,7 @@ QVector<Province*> Game::findWay(Province * begin,Province * end) {
     QVector<Province*> Path;
     Province *p=begin;
      while(p!=end){
-      Province * tem=p;
+      Province * tem;
       int min=1000000;
       if(p->leftUp()!= nullptr&&min > abs(end->x() - p->leftUp()->x()) + abs(end->y() - p->leftUp()->y())) {
           tem = p->leftUp();
@@ -823,6 +886,21 @@ QVector<Province*> Game::findWay(Province * begin,Province * end) {
          p=tem;
      }
     return Path;
+}
+
+void Game::move(Troop *t) {
+if(path.contains(t)){
+    t->setPosition(path[t][0]->x(),path[t][0]->y());
+    location[t]=path[t][0];
+
+    path[t].remove(0);
+
+    if( path[t].isEmpty()){
+        path.remove(t);
+    }
+    t->show();
+}
+
 }
 
 

@@ -17,6 +17,7 @@ public:
     unsigned int numericalStrength() const;
     unsigned int attack() const;
     void changePosition(int position);
+    void setPosition(int x,int y);
     int x() const;
     int y() const;
     int leftX() const;

@@ -562,6 +562,7 @@ E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/EWIEGA46WW/moc_g
   D:/Qt/Tools/mingw1120_64/x86_64-w64-mingw32/include/vadefs.h \
   D:/Qt/Tools/mingw1120_64/x86_64-w64-mingw32/include/wchar.h \
   D:/Qt/Tools/mingw1120_64/x86_64-w64-mingw32/include/wctype.h \
+  E:/C&C++/Qt/NationalWar/generalitempushbutton.h \
   E:/C&C++/Qt/NationalWar/musicplayer.h \
   E:/C&C++/Qt/NationalWar/province.h \
   E:/C&C++/Qt/NationalWar/troop.h \

@@ -47,6 +47,8 @@ public:
     QRandomGenerator generator;
     QMap<Troop *, Province *> location;
     QMap<Troop *, QVector<Province *>> path;
+    QMap<Province *, QVector<short>> recruitTime;
+    QMap<Troop *, QVector<short>> moveTime;
 private:
     musicPlayer * player;
     QString intToString(unsigned int n);
@@ -72,6 +74,7 @@ private:
     void changeStatusBar();
     void setShowDetails();
     void changeDetailBar();
+    void move(Troop *);
     QVector<Province *> findWay(Province * begin,Province * end);
     QGraphicsRectItem * statusBar;
     QGraphicsRectItem *detailsBar;
@@ -93,8 +96,10 @@ private:
     QGraphicsTextItem * troopAttackText;
     uniqueQPushButton * inductButton;
     QGraphicsTextItem * inductionText;
-    QProgressBar * inductionProgress;
+//    QProgressBar * inductionProgress;
     short selectedItem;// 0 is troop 1 is province
+    QGraphicsRectItem * greenRect;
+    QGraphicsRectItem * redRect;
     //int counter;
 };
 

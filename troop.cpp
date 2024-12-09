@@ -125,4 +125,18 @@ int Troop::height() {
     return troop_height;
 }
 
+void Troop::setPosition(int x, int y) {
+    troop_x=x;
+    troop_y=y;
+    troop_rightX = troop_x+(horizontalQuantity*3/2*troop_width);
+    troop_leftX = troop_x-(horizontalQuantity*3/2*troop_width);
+    button->setGeometry(troop_x-troop_width/2,troop_y-troop_height/2,troop_width/2, troop_height);
+    picture->setPos(troop_x-(troop_width/2.0), troop_y-((troop_width/6.0*5)/2));
+    picture->show();
+    leftPicture->setPos(troop_leftX-(troop_width/2.0), troop_y-((troop_width/6.0*5)/2));
+    leftPicture->show();
+    rightPicture->setPos(troop_rightX-(troop_width/2.0), troop_y-((troop_width/6.0*5)/2));
+    rightPicture->show();
+}
+
 
