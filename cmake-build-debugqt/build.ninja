@@ -73,6 +73,286 @@ build CMakeFiles/NationalWar.dir/mainwindow.cpp.obj: CXX_COMPILER__NationalWar_u
   OBJECT_DIR = CMakeFiles\NationalWar.dir
   OBJECT_FILE_DIR = CMakeFiles\NationalWar.dir
 
+build CMakeFiles/NationalWar.dir/src/latlon.cpp.obj: CXX_COMPILER__NationalWar_unscanned_Debug E$:/C&C++/Qt/NationalWar/src/latlon.cpp || cmake_object_order_depends_target_NationalWar
+  DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NEEDS_QMAIN -DQT_NETWORK_LIB -DQT_TESTCASE_BUILDDIR="\"E:/C&C++/Qt/NationalWar/cmake-build-debugqt\"" -DQT_TESTCASE_SOURCEDIR="\"E:/C&C++/Qt/NationalWar\"" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  DEP_FILE = CMakeFiles\NationalWar.dir\src\latlon.cpp.obj.d
+  FLAGS = -g -std=gnu++17 -fdiagnostics-color=always
+  INCLUDES = -I"E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/include" -isystem D:/Qt/6.7.2/mingw_64/include/QtCore -isystem D:/Qt/6.7.2/mingw_64/include -isystem D:/Qt/6.7.2/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.7.2/mingw_64/include/QtWidgets -isystem D:/Qt/6.7.2/mingw_64/include/QtGui -isystem D:/Qt/6.7.2/mingw_64/include/QtTest -isystem D:/Qt/6.7.2/mingw_64/include/QtMultimedia -isystem D:/Qt/6.7.2/mingw_64/include/QtNetwork
+  OBJECT_DIR = CMakeFiles\NationalWar.dir
+  OBJECT_FILE_DIR = CMakeFiles\NationalWar.dir\src
+
+build CMakeFiles/NationalWar.dir/src/noisegen.cpp.obj: CXX_COMPILER__NationalWar_unscanned_Debug E$:/C&C++/Qt/NationalWar/src/noisegen.cpp || cmake_object_order_depends_target_NationalWar
+  DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NEEDS_QMAIN -DQT_NETWORK_LIB -DQT_TESTCASE_BUILDDIR="\"E:/C&C++/Qt/NationalWar/cmake-build-debugqt\"" -DQT_TESTCASE_SOURCEDIR="\"E:/C&C++/Qt/NationalWar\"" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  DEP_FILE = CMakeFiles\NationalWar.dir\src\noisegen.cpp.obj.d
+  FLAGS = -g -std=gnu++17 -fdiagnostics-color=always
+  INCLUDES = -I"E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/include" -isystem D:/Qt/6.7.2/mingw_64/include/QtCore -isystem D:/Qt/6.7.2/mingw_64/include -isystem D:/Qt/6.7.2/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.7.2/mingw_64/include/QtWidgets -isystem D:/Qt/6.7.2/mingw_64/include/QtGui -isystem D:/Qt/6.7.2/mingw_64/include/QtTest -isystem D:/Qt/6.7.2/mingw_64/include/QtMultimedia -isystem D:/Qt/6.7.2/mingw_64/include/QtNetwork
+  OBJECT_DIR = CMakeFiles\NationalWar.dir
+  OBJECT_FILE_DIR = CMakeFiles\NationalWar.dir\src
+
+build CMakeFiles/NationalWar.dir/src/model/cylinder.cpp.obj: CXX_COMPILER__NationalWar_unscanned_Debug E$:/C&C++/Qt/NationalWar/src/model/cylinder.cpp || cmake_object_order_depends_target_NationalWar
+  DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NEEDS_QMAIN -DQT_NETWORK_LIB -DQT_TESTCASE_BUILDDIR="\"E:/C&C++/Qt/NationalWar/cmake-build-debugqt\"" -DQT_TESTCASE_SOURCEDIR="\"E:/C&C++/Qt/NationalWar\"" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  DEP_FILE = CMakeFiles\NationalWar.dir\src\model\cylinder.cpp.obj.d
+  FLAGS = -g -std=gnu++17 -fdiagnostics-color=always
+  INCLUDES = -I"E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/include" -isystem D:/Qt/6.7.2/mingw_64/include/QtCore -isystem D:/Qt/6.7.2/mingw_64/include -isystem D:/Qt/6.7.2/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.7.2/mingw_64/include/QtWidgets -isystem D:/Qt/6.7.2/mingw_64/include/QtGui -isystem D:/Qt/6.7.2/mingw_64/include/QtTest -isystem D:/Qt/6.7.2/mingw_64/include/QtMultimedia -isystem D:/Qt/6.7.2/mingw_64/include/QtNetwork
+  OBJECT_DIR = CMakeFiles\NationalWar.dir
+  OBJECT_FILE_DIR = CMakeFiles\NationalWar.dir\src\model
+
+build CMakeFiles/NationalWar.dir/src/model/line.cpp.obj: CXX_COMPILER__NationalWar_unscanned_Debug E$:/C&C++/Qt/NationalWar/src/model/line.cpp || cmake_object_order_depends_target_NationalWar
+  DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NEEDS_QMAIN -DQT_NETWORK_LIB -DQT_TESTCASE_BUILDDIR="\"E:/C&C++/Qt/NationalWar/cmake-build-debugqt\"" -DQT_TESTCASE_SOURCEDIR="\"E:/C&C++/Qt/NationalWar\"" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  DEP_FILE = CMakeFiles\NationalWar.dir\src\model\line.cpp.obj.d
+  FLAGS = -g -std=gnu++17 -fdiagnostics-color=always
+  INCLUDES = -I"E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/include" -isystem D:/Qt/6.7.2/mingw_64/include/QtCore -isystem D:/Qt/6.7.2/mingw_64/include -isystem D:/Qt/6.7.2/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.7.2/mingw_64/include/QtWidgets -isystem D:/Qt/6.7.2/mingw_64/include/QtGui -isystem D:/Qt/6.7.2/mingw_64/include/QtTest -isystem D:/Qt/6.7.2/mingw_64/include/QtMultimedia -isystem D:/Qt/6.7.2/mingw_64/include/QtNetwork
+  OBJECT_DIR = CMakeFiles\NationalWar.dir
+  OBJECT_FILE_DIR = CMakeFiles\NationalWar.dir\src\model
+
+build CMakeFiles/NationalWar.dir/src/model/plane.cpp.obj: CXX_COMPILER__NationalWar_unscanned_Debug E$:/C&C++/Qt/NationalWar/src/model/plane.cpp || cmake_object_order_depends_target_NationalWar
+  DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NEEDS_QMAIN -DQT_NETWORK_LIB -DQT_TESTCASE_BUILDDIR="\"E:/C&C++/Qt/NationalWar/cmake-build-debugqt\"" -DQT_TESTCASE_SOURCEDIR="\"E:/C&C++/Qt/NationalWar\"" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  DEP_FILE = CMakeFiles\NationalWar.dir\src\model\plane.cpp.obj.d
+  FLAGS = -g -std=gnu++17 -fdiagnostics-color=always
+  INCLUDES = -I"E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/include" -isystem D:/Qt/6.7.2/mingw_64/include/QtCore -isystem D:/Qt/6.7.2/mingw_64/include -isystem D:/Qt/6.7.2/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.7.2/mingw_64/include/QtWidgets -isystem D:/Qt/6.7.2/mingw_64/include/QtGui -isystem D:/Qt/6.7.2/mingw_64/include/QtTest -isystem D:/Qt/6.7.2/mingw_64/include/QtMultimedia -isystem D:/Qt/6.7.2/mingw_64/include/QtNetwork
+  OBJECT_DIR = CMakeFiles\NationalWar.dir
+  OBJECT_FILE_DIR = CMakeFiles\NationalWar.dir\src\model
+
+build CMakeFiles/NationalWar.dir/src/model/sphere.cpp.obj: CXX_COMPILER__NationalWar_unscanned_Debug E$:/C&C++/Qt/NationalWar/src/model/sphere.cpp || cmake_object_order_depends_target_NationalWar
+  DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NEEDS_QMAIN -DQT_NETWORK_LIB -DQT_TESTCASE_BUILDDIR="\"E:/C&C++/Qt/NationalWar/cmake-build-debugqt\"" -DQT_TESTCASE_SOURCEDIR="\"E:/C&C++/Qt/NationalWar\"" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  DEP_FILE = CMakeFiles\NationalWar.dir\src\model\sphere.cpp.obj.d
+  FLAGS = -g -std=gnu++17 -fdiagnostics-color=always
+  INCLUDES = -I"E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/include" -isystem D:/Qt/6.7.2/mingw_64/include/QtCore -isystem D:/Qt/6.7.2/mingw_64/include -isystem D:/Qt/6.7.2/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.7.2/mingw_64/include/QtWidgets -isystem D:/Qt/6.7.2/mingw_64/include/QtGui -isystem D:/Qt/6.7.2/mingw_64/include/QtTest -isystem D:/Qt/6.7.2/mingw_64/include/QtMultimedia -isystem D:/Qt/6.7.2/mingw_64/include/QtNetwork
+  OBJECT_DIR = CMakeFiles\NationalWar.dir
+  OBJECT_FILE_DIR = CMakeFiles\NationalWar.dir\src\model
+
+build CMakeFiles/NationalWar.dir/src/module/abs.cpp.obj: CXX_COMPILER__NationalWar_unscanned_Debug E$:/C&C++/Qt/NationalWar/src/module/abs.cpp || cmake_object_order_depends_target_NationalWar
+  DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NEEDS_QMAIN -DQT_NETWORK_LIB -DQT_TESTCASE_BUILDDIR="\"E:/C&C++/Qt/NationalWar/cmake-build-debugqt\"" -DQT_TESTCASE_SOURCEDIR="\"E:/C&C++/Qt/NationalWar\"" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  DEP_FILE = CMakeFiles\NationalWar.dir\src\module\abs.cpp.obj.d
+  FLAGS = -g -std=gnu++17 -fdiagnostics-color=always
+  INCLUDES = -I"E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/include" -isystem D:/Qt/6.7.2/mingw_64/include/QtCore -isystem D:/Qt/6.7.2/mingw_64/include -isystem D:/Qt/6.7.2/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.7.2/mingw_64/include/QtWidgets -isystem D:/Qt/6.7.2/mingw_64/include/QtGui -isystem D:/Qt/6.7.2/mingw_64/include/QtTest -isystem D:/Qt/6.7.2/mingw_64/include/QtMultimedia -isystem D:/Qt/6.7.2/mingw_64/include/QtNetwork
+  OBJECT_DIR = CMakeFiles\NationalWar.dir
+  OBJECT_FILE_DIR = CMakeFiles\NationalWar.dir\src\module
+
+build CMakeFiles/NationalWar.dir/src/module/add.cpp.obj: CXX_COMPILER__NationalWar_unscanned_Debug E$:/C&C++/Qt/NationalWar/src/module/add.cpp || cmake_object_order_depends_target_NationalWar
+  DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NEEDS_QMAIN -DQT_NETWORK_LIB -DQT_TESTCASE_BUILDDIR="\"E:/C&C++/Qt/NationalWar/cmake-build-debugqt\"" -DQT_TESTCASE_SOURCEDIR="\"E:/C&C++/Qt/NationalWar\"" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  DEP_FILE = CMakeFiles\NationalWar.dir\src\module\add.cpp.obj.d
+  FLAGS = -g -std=gnu++17 -fdiagnostics-color=always
+  INCLUDES = -I"E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/include" -isystem D:/Qt/6.7.2/mingw_64/include/QtCore -isystem D:/Qt/6.7.2/mingw_64/include -isystem D:/Qt/6.7.2/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.7.2/mingw_64/include/QtWidgets -isystem D:/Qt/6.7.2/mingw_64/include/QtGui -isystem D:/Qt/6.7.2/mingw_64/include/QtTest -isystem D:/Qt/6.7.2/mingw_64/include/QtMultimedia -isystem D:/Qt/6.7.2/mingw_64/include/QtNetwork
+  OBJECT_DIR = CMakeFiles\NationalWar.dir
+  OBJECT_FILE_DIR = CMakeFiles\NationalWar.dir\src\module
+
+build CMakeFiles/NationalWar.dir/src/module/billow.cpp.obj: CXX_COMPILER__NationalWar_unscanned_Debug E$:/C&C++/Qt/NationalWar/src/module/billow.cpp || cmake_object_order_depends_target_NationalWar
+  DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NEEDS_QMAIN -DQT_NETWORK_LIB -DQT_TESTCASE_BUILDDIR="\"E:/C&C++/Qt/NationalWar/cmake-build-debugqt\"" -DQT_TESTCASE_SOURCEDIR="\"E:/C&C++/Qt/NationalWar\"" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  DEP_FILE = CMakeFiles\NationalWar.dir\src\module\billow.cpp.obj.d
+  FLAGS = -g -std=gnu++17 -fdiagnostics-color=always
+  INCLUDES = -I"E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/include" -isystem D:/Qt/6.7.2/mingw_64/include/QtCore -isystem D:/Qt/6.7.2/mingw_64/include -isystem D:/Qt/6.7.2/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.7.2/mingw_64/include/QtWidgets -isystem D:/Qt/6.7.2/mingw_64/include/QtGui -isystem D:/Qt/6.7.2/mingw_64/include/QtTest -isystem D:/Qt/6.7.2/mingw_64/include/QtMultimedia -isystem D:/Qt/6.7.2/mingw_64/include/QtNetwork
+  OBJECT_DIR = CMakeFiles\NationalWar.dir
+  OBJECT_FILE_DIR = CMakeFiles\NationalWar.dir\src\module
+
+build CMakeFiles/NationalWar.dir/src/module/blend.cpp.obj: CXX_COMPILER__NationalWar_unscanned_Debug E$:/C&C++/Qt/NationalWar/src/module/blend.cpp || cmake_object_order_depends_target_NationalWar
+  DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NEEDS_QMAIN -DQT_NETWORK_LIB -DQT_TESTCASE_BUILDDIR="\"E:/C&C++/Qt/NationalWar/cmake-build-debugqt\"" -DQT_TESTCASE_SOURCEDIR="\"E:/C&C++/Qt/NationalWar\"" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  DEP_FILE = CMakeFiles\NationalWar.dir\src\module\blend.cpp.obj.d
+  FLAGS = -g -std=gnu++17 -fdiagnostics-color=always
+  INCLUDES = -I"E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/include" -isystem D:/Qt/6.7.2/mingw_64/include/QtCore -isystem D:/Qt/6.7.2/mingw_64/include -isystem D:/Qt/6.7.2/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.7.2/mingw_64/include/QtWidgets -isystem D:/Qt/6.7.2/mingw_64/include/QtGui -isystem D:/Qt/6.7.2/mingw_64/include/QtTest -isystem D:/Qt/6.7.2/mingw_64/include/QtMultimedia -isystem D:/Qt/6.7.2/mingw_64/include/QtNetwork
+  OBJECT_DIR = CMakeFiles\NationalWar.dir
+  OBJECT_FILE_DIR = CMakeFiles\NationalWar.dir\src\module
+
+build CMakeFiles/NationalWar.dir/src/module/cache.cpp.obj: CXX_COMPILER__NationalWar_unscanned_Debug E$:/C&C++/Qt/NationalWar/src/module/cache.cpp || cmake_object_order_depends_target_NationalWar
+  DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NEEDS_QMAIN -DQT_NETWORK_LIB -DQT_TESTCASE_BUILDDIR="\"E:/C&C++/Qt/NationalWar/cmake-build-debugqt\"" -DQT_TESTCASE_SOURCEDIR="\"E:/C&C++/Qt/NationalWar\"" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  DEP_FILE = CMakeFiles\NationalWar.dir\src\module\cache.cpp.obj.d
+  FLAGS = -g -std=gnu++17 -fdiagnostics-color=always
+  INCLUDES = -I"E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/include" -isystem D:/Qt/6.7.2/mingw_64/include/QtCore -isystem D:/Qt/6.7.2/mingw_64/include -isystem D:/Qt/6.7.2/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.7.2/mingw_64/include/QtWidgets -isystem D:/Qt/6.7.2/mingw_64/include/QtGui -isystem D:/Qt/6.7.2/mingw_64/include/QtTest -isystem D:/Qt/6.7.2/mingw_64/include/QtMultimedia -isystem D:/Qt/6.7.2/mingw_64/include/QtNetwork
+  OBJECT_DIR = CMakeFiles\NationalWar.dir
+  OBJECT_FILE_DIR = CMakeFiles\NationalWar.dir\src\module
+
+build CMakeFiles/NationalWar.dir/src/module/checkerboard.cpp.obj: CXX_COMPILER__NationalWar_unscanned_Debug E$:/C&C++/Qt/NationalWar/src/module/checkerboard.cpp || cmake_object_order_depends_target_NationalWar
+  DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NEEDS_QMAIN -DQT_NETWORK_LIB -DQT_TESTCASE_BUILDDIR="\"E:/C&C++/Qt/NationalWar/cmake-build-debugqt\"" -DQT_TESTCASE_SOURCEDIR="\"E:/C&C++/Qt/NationalWar\"" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  DEP_FILE = CMakeFiles\NationalWar.dir\src\module\checkerboard.cpp.obj.d
+  FLAGS = -g -std=gnu++17 -fdiagnostics-color=always
+  INCLUDES = -I"E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/include" -isystem D:/Qt/6.7.2/mingw_64/include/QtCore -isystem D:/Qt/6.7.2/mingw_64/include -isystem D:/Qt/6.7.2/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.7.2/mingw_64/include/QtWidgets -isystem D:/Qt/6.7.2/mingw_64/include/QtGui -isystem D:/Qt/6.7.2/mingw_64/include/QtTest -isystem D:/Qt/6.7.2/mingw_64/include/QtMultimedia -isystem D:/Qt/6.7.2/mingw_64/include/QtNetwork
+  OBJECT_DIR = CMakeFiles\NationalWar.dir
+  OBJECT_FILE_DIR = CMakeFiles\NationalWar.dir\src\module
+
+build CMakeFiles/NationalWar.dir/src/module/clamp.cpp.obj: CXX_COMPILER__NationalWar_unscanned_Debug E$:/C&C++/Qt/NationalWar/src/module/clamp.cpp || cmake_object_order_depends_target_NationalWar
+  DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NEEDS_QMAIN -DQT_NETWORK_LIB -DQT_TESTCASE_BUILDDIR="\"E:/C&C++/Qt/NationalWar/cmake-build-debugqt\"" -DQT_TESTCASE_SOURCEDIR="\"E:/C&C++/Qt/NationalWar\"" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  DEP_FILE = CMakeFiles\NationalWar.dir\src\module\clamp.cpp.obj.d
+  FLAGS = -g -std=gnu++17 -fdiagnostics-color=always
+  INCLUDES = -I"E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/include" -isystem D:/Qt/6.7.2/mingw_64/include/QtCore -isystem D:/Qt/6.7.2/mingw_64/include -isystem D:/Qt/6.7.2/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.7.2/mingw_64/include/QtWidgets -isystem D:/Qt/6.7.2/mingw_64/include/QtGui -isystem D:/Qt/6.7.2/mingw_64/include/QtTest -isystem D:/Qt/6.7.2/mingw_64/include/QtMultimedia -isystem D:/Qt/6.7.2/mingw_64/include/QtNetwork
+  OBJECT_DIR = CMakeFiles\NationalWar.dir
+  OBJECT_FILE_DIR = CMakeFiles\NationalWar.dir\src\module
+
+build CMakeFiles/NationalWar.dir/src/module/const.cpp.obj: CXX_COMPILER__NationalWar_unscanned_Debug E$:/C&C++/Qt/NationalWar/src/module/const.cpp || cmake_object_order_depends_target_NationalWar
+  DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NEEDS_QMAIN -DQT_NETWORK_LIB -DQT_TESTCASE_BUILDDIR="\"E:/C&C++/Qt/NationalWar/cmake-build-debugqt\"" -DQT_TESTCASE_SOURCEDIR="\"E:/C&C++/Qt/NationalWar\"" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  DEP_FILE = CMakeFiles\NationalWar.dir\src\module\const.cpp.obj.d
+  FLAGS = -g -std=gnu++17 -fdiagnostics-color=always
+  INCLUDES = -I"E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/include" -isystem D:/Qt/6.7.2/mingw_64/include/QtCore -isystem D:/Qt/6.7.2/mingw_64/include -isystem D:/Qt/6.7.2/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.7.2/mingw_64/include/QtWidgets -isystem D:/Qt/6.7.2/mingw_64/include/QtGui -isystem D:/Qt/6.7.2/mingw_64/include/QtTest -isystem D:/Qt/6.7.2/mingw_64/include/QtMultimedia -isystem D:/Qt/6.7.2/mingw_64/include/QtNetwork
+  OBJECT_DIR = CMakeFiles\NationalWar.dir
+  OBJECT_FILE_DIR = CMakeFiles\NationalWar.dir\src\module
+
+build CMakeFiles/NationalWar.dir/src/module/curve.cpp.obj: CXX_COMPILER__NationalWar_unscanned_Debug E$:/C&C++/Qt/NationalWar/src/module/curve.cpp || cmake_object_order_depends_target_NationalWar
+  DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NEEDS_QMAIN -DQT_NETWORK_LIB -DQT_TESTCASE_BUILDDIR="\"E:/C&C++/Qt/NationalWar/cmake-build-debugqt\"" -DQT_TESTCASE_SOURCEDIR="\"E:/C&C++/Qt/NationalWar\"" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  DEP_FILE = CMakeFiles\NationalWar.dir\src\module\curve.cpp.obj.d
+  FLAGS = -g -std=gnu++17 -fdiagnostics-color=always
+  INCLUDES = -I"E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/include" -isystem D:/Qt/6.7.2/mingw_64/include/QtCore -isystem D:/Qt/6.7.2/mingw_64/include -isystem D:/Qt/6.7.2/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.7.2/mingw_64/include/QtWidgets -isystem D:/Qt/6.7.2/mingw_64/include/QtGui -isystem D:/Qt/6.7.2/mingw_64/include/QtTest -isystem D:/Qt/6.7.2/mingw_64/include/QtMultimedia -isystem D:/Qt/6.7.2/mingw_64/include/QtNetwork
+  OBJECT_DIR = CMakeFiles\NationalWar.dir
+  OBJECT_FILE_DIR = CMakeFiles\NationalWar.dir\src\module
+
+build CMakeFiles/NationalWar.dir/src/module/cylinders.cpp.obj: CXX_COMPILER__NationalWar_unscanned_Debug E$:/C&C++/Qt/NationalWar/src/module/cylinders.cpp || cmake_object_order_depends_target_NationalWar
+  DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NEEDS_QMAIN -DQT_NETWORK_LIB -DQT_TESTCASE_BUILDDIR="\"E:/C&C++/Qt/NationalWar/cmake-build-debugqt\"" -DQT_TESTCASE_SOURCEDIR="\"E:/C&C++/Qt/NationalWar\"" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  DEP_FILE = CMakeFiles\NationalWar.dir\src\module\cylinders.cpp.obj.d
+  FLAGS = -g -std=gnu++17 -fdiagnostics-color=always
+  INCLUDES = -I"E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/include" -isystem D:/Qt/6.7.2/mingw_64/include/QtCore -isystem D:/Qt/6.7.2/mingw_64/include -isystem D:/Qt/6.7.2/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.7.2/mingw_64/include/QtWidgets -isystem D:/Qt/6.7.2/mingw_64/include/QtGui -isystem D:/Qt/6.7.2/mingw_64/include/QtTest -isystem D:/Qt/6.7.2/mingw_64/include/QtMultimedia -isystem D:/Qt/6.7.2/mingw_64/include/QtNetwork
+  OBJECT_DIR = CMakeFiles\NationalWar.dir
+  OBJECT_FILE_DIR = CMakeFiles\NationalWar.dir\src\module
+
+build CMakeFiles/NationalWar.dir/src/module/displace.cpp.obj: CXX_COMPILER__NationalWar_unscanned_Debug E$:/C&C++/Qt/NationalWar/src/module/displace.cpp || cmake_object_order_depends_target_NationalWar
+  DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NEEDS_QMAIN -DQT_NETWORK_LIB -DQT_TESTCASE_BUILDDIR="\"E:/C&C++/Qt/NationalWar/cmake-build-debugqt\"" -DQT_TESTCASE_SOURCEDIR="\"E:/C&C++/Qt/NationalWar\"" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  DEP_FILE = CMakeFiles\NationalWar.dir\src\module\displace.cpp.obj.d
+  FLAGS = -g -std=gnu++17 -fdiagnostics-color=always
+  INCLUDES = -I"E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/include" -isystem D:/Qt/6.7.2/mingw_64/include/QtCore -isystem D:/Qt/6.7.2/mingw_64/include -isystem D:/Qt/6.7.2/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.7.2/mingw_64/include/QtWidgets -isystem D:/Qt/6.7.2/mingw_64/include/QtGui -isystem D:/Qt/6.7.2/mingw_64/include/QtTest -isystem D:/Qt/6.7.2/mingw_64/include/QtMultimedia -isystem D:/Qt/6.7.2/mingw_64/include/QtNetwork
+  OBJECT_DIR = CMakeFiles\NationalWar.dir
+  OBJECT_FILE_DIR = CMakeFiles\NationalWar.dir\src\module
+
+build CMakeFiles/NationalWar.dir/src/module/exponent.cpp.obj: CXX_COMPILER__NationalWar_unscanned_Debug E$:/C&C++/Qt/NationalWar/src/module/exponent.cpp || cmake_object_order_depends_target_NationalWar
+  DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NEEDS_QMAIN -DQT_NETWORK_LIB -DQT_TESTCASE_BUILDDIR="\"E:/C&C++/Qt/NationalWar/cmake-build-debugqt\"" -DQT_TESTCASE_SOURCEDIR="\"E:/C&C++/Qt/NationalWar\"" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  DEP_FILE = CMakeFiles\NationalWar.dir\src\module\exponent.cpp.obj.d
+  FLAGS = -g -std=gnu++17 -fdiagnostics-color=always
+  INCLUDES = -I"E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/include" -isystem D:/Qt/6.7.2/mingw_64/include/QtCore -isystem D:/Qt/6.7.2/mingw_64/include -isystem D:/Qt/6.7.2/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.7.2/mingw_64/include/QtWidgets -isystem D:/Qt/6.7.2/mingw_64/include/QtGui -isystem D:/Qt/6.7.2/mingw_64/include/QtTest -isystem D:/Qt/6.7.2/mingw_64/include/QtMultimedia -isystem D:/Qt/6.7.2/mingw_64/include/QtNetwork
+  OBJECT_DIR = CMakeFiles\NationalWar.dir
+  OBJECT_FILE_DIR = CMakeFiles\NationalWar.dir\src\module
+
+build CMakeFiles/NationalWar.dir/src/module/invert.cpp.obj: CXX_COMPILER__NationalWar_unscanned_Debug E$:/C&C++/Qt/NationalWar/src/module/invert.cpp || cmake_object_order_depends_target_NationalWar
+  DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NEEDS_QMAIN -DQT_NETWORK_LIB -DQT_TESTCASE_BUILDDIR="\"E:/C&C++/Qt/NationalWar/cmake-build-debugqt\"" -DQT_TESTCASE_SOURCEDIR="\"E:/C&C++/Qt/NationalWar\"" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  DEP_FILE = CMakeFiles\NationalWar.dir\src\module\invert.cpp.obj.d
+  FLAGS = -g -std=gnu++17 -fdiagnostics-color=always
+  INCLUDES = -I"E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/include" -isystem D:/Qt/6.7.2/mingw_64/include/QtCore -isystem D:/Qt/6.7.2/mingw_64/include -isystem D:/Qt/6.7.2/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.7.2/mingw_64/include/QtWidgets -isystem D:/Qt/6.7.2/mingw_64/include/QtGui -isystem D:/Qt/6.7.2/mingw_64/include/QtTest -isystem D:/Qt/6.7.2/mingw_64/include/QtMultimedia -isystem D:/Qt/6.7.2/mingw_64/include/QtNetwork
+  OBJECT_DIR = CMakeFiles\NationalWar.dir
+  OBJECT_FILE_DIR = CMakeFiles\NationalWar.dir\src\module
+
+build CMakeFiles/NationalWar.dir/src/module/max.cpp.obj: CXX_COMPILER__NationalWar_unscanned_Debug E$:/C&C++/Qt/NationalWar/src/module/max.cpp || cmake_object_order_depends_target_NationalWar
+  DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NEEDS_QMAIN -DQT_NETWORK_LIB -DQT_TESTCASE_BUILDDIR="\"E:/C&C++/Qt/NationalWar/cmake-build-debugqt\"" -DQT_TESTCASE_SOURCEDIR="\"E:/C&C++/Qt/NationalWar\"" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  DEP_FILE = CMakeFiles\NationalWar.dir\src\module\max.cpp.obj.d
+  FLAGS = -g -std=gnu++17 -fdiagnostics-color=always
+  INCLUDES = -I"E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/include" -isystem D:/Qt/6.7.2/mingw_64/include/QtCore -isystem D:/Qt/6.7.2/mingw_64/include -isystem D:/Qt/6.7.2/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.7.2/mingw_64/include/QtWidgets -isystem D:/Qt/6.7.2/mingw_64/include/QtGui -isystem D:/Qt/6.7.2/mingw_64/include/QtTest -isystem D:/Qt/6.7.2/mingw_64/include/QtMultimedia -isystem D:/Qt/6.7.2/mingw_64/include/QtNetwork
+  OBJECT_DIR = CMakeFiles\NationalWar.dir
+  OBJECT_FILE_DIR = CMakeFiles\NationalWar.dir\src\module
+
+build CMakeFiles/NationalWar.dir/src/module/min.cpp.obj: CXX_COMPILER__NationalWar_unscanned_Debug E$:/C&C++/Qt/NationalWar/src/module/min.cpp || cmake_object_order_depends_target_NationalWar
+  DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NEEDS_QMAIN -DQT_NETWORK_LIB -DQT_TESTCASE_BUILDDIR="\"E:/C&C++/Qt/NationalWar/cmake-build-debugqt\"" -DQT_TESTCASE_SOURCEDIR="\"E:/C&C++/Qt/NationalWar\"" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  DEP_FILE = CMakeFiles\NationalWar.dir\src\module\min.cpp.obj.d
+  FLAGS = -g -std=gnu++17 -fdiagnostics-color=always
+  INCLUDES = -I"E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/include" -isystem D:/Qt/6.7.2/mingw_64/include/QtCore -isystem D:/Qt/6.7.2/mingw_64/include -isystem D:/Qt/6.7.2/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.7.2/mingw_64/include/QtWidgets -isystem D:/Qt/6.7.2/mingw_64/include/QtGui -isystem D:/Qt/6.7.2/mingw_64/include/QtTest -isystem D:/Qt/6.7.2/mingw_64/include/QtMultimedia -isystem D:/Qt/6.7.2/mingw_64/include/QtNetwork
+  OBJECT_DIR = CMakeFiles\NationalWar.dir
+  OBJECT_FILE_DIR = CMakeFiles\NationalWar.dir\src\module
+
+build CMakeFiles/NationalWar.dir/src/module/modulebase.cpp.obj: CXX_COMPILER__NationalWar_unscanned_Debug E$:/C&C++/Qt/NationalWar/src/module/modulebase.cpp || cmake_object_order_depends_target_NationalWar
+  DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NEEDS_QMAIN -DQT_NETWORK_LIB -DQT_TESTCASE_BUILDDIR="\"E:/C&C++/Qt/NationalWar/cmake-build-debugqt\"" -DQT_TESTCASE_SOURCEDIR="\"E:/C&C++/Qt/NationalWar\"" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  DEP_FILE = CMakeFiles\NationalWar.dir\src\module\modulebase.cpp.obj.d
+  FLAGS = -g -std=gnu++17 -fdiagnostics-color=always
+  INCLUDES = -I"E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/include" -isystem D:/Qt/6.7.2/mingw_64/include/QtCore -isystem D:/Qt/6.7.2/mingw_64/include -isystem D:/Qt/6.7.2/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.7.2/mingw_64/include/QtWidgets -isystem D:/Qt/6.7.2/mingw_64/include/QtGui -isystem D:/Qt/6.7.2/mingw_64/include/QtTest -isystem D:/Qt/6.7.2/mingw_64/include/QtMultimedia -isystem D:/Qt/6.7.2/mingw_64/include/QtNetwork
+  OBJECT_DIR = CMakeFiles\NationalWar.dir
+  OBJECT_FILE_DIR = CMakeFiles\NationalWar.dir\src\module
+
+build CMakeFiles/NationalWar.dir/src/module/multiply.cpp.obj: CXX_COMPILER__NationalWar_unscanned_Debug E$:/C&C++/Qt/NationalWar/src/module/multiply.cpp || cmake_object_order_depends_target_NationalWar
+  DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NEEDS_QMAIN -DQT_NETWORK_LIB -DQT_TESTCASE_BUILDDIR="\"E:/C&C++/Qt/NationalWar/cmake-build-debugqt\"" -DQT_TESTCASE_SOURCEDIR="\"E:/C&C++/Qt/NationalWar\"" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  DEP_FILE = CMakeFiles\NationalWar.dir\src\module\multiply.cpp.obj.d
+  FLAGS = -g -std=gnu++17 -fdiagnostics-color=always
+  INCLUDES = -I"E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/include" -isystem D:/Qt/6.7.2/mingw_64/include/QtCore -isystem D:/Qt/6.7.2/mingw_64/include -isystem D:/Qt/6.7.2/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.7.2/mingw_64/include/QtWidgets -isystem D:/Qt/6.7.2/mingw_64/include/QtGui -isystem D:/Qt/6.7.2/mingw_64/include/QtTest -isystem D:/Qt/6.7.2/mingw_64/include/QtMultimedia -isystem D:/Qt/6.7.2/mingw_64/include/QtNetwork
+  OBJECT_DIR = CMakeFiles\NationalWar.dir
+  OBJECT_FILE_DIR = CMakeFiles\NationalWar.dir\src\module
+
+build CMakeFiles/NationalWar.dir/src/module/perlin.cpp.obj: CXX_COMPILER__NationalWar_unscanned_Debug E$:/C&C++/Qt/NationalWar/src/module/perlin.cpp || cmake_object_order_depends_target_NationalWar
+  DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NEEDS_QMAIN -DQT_NETWORK_LIB -DQT_TESTCASE_BUILDDIR="\"E:/C&C++/Qt/NationalWar/cmake-build-debugqt\"" -DQT_TESTCASE_SOURCEDIR="\"E:/C&C++/Qt/NationalWar\"" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  DEP_FILE = CMakeFiles\NationalWar.dir\src\module\perlin.cpp.obj.d
+  FLAGS = -g -std=gnu++17 -fdiagnostics-color=always
+  INCLUDES = -I"E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/include" -isystem D:/Qt/6.7.2/mingw_64/include/QtCore -isystem D:/Qt/6.7.2/mingw_64/include -isystem D:/Qt/6.7.2/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.7.2/mingw_64/include/QtWidgets -isystem D:/Qt/6.7.2/mingw_64/include/QtGui -isystem D:/Qt/6.7.2/mingw_64/include/QtTest -isystem D:/Qt/6.7.2/mingw_64/include/QtMultimedia -isystem D:/Qt/6.7.2/mingw_64/include/QtNetwork
+  OBJECT_DIR = CMakeFiles\NationalWar.dir
+  OBJECT_FILE_DIR = CMakeFiles\NationalWar.dir\src\module
+
+build CMakeFiles/NationalWar.dir/src/module/power.cpp.obj: CXX_COMPILER__NationalWar_unscanned_Debug E$:/C&C++/Qt/NationalWar/src/module/power.cpp || cmake_object_order_depends_target_NationalWar
+  DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NEEDS_QMAIN -DQT_NETWORK_LIB -DQT_TESTCASE_BUILDDIR="\"E:/C&C++/Qt/NationalWar/cmake-build-debugqt\"" -DQT_TESTCASE_SOURCEDIR="\"E:/C&C++/Qt/NationalWar\"" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  DEP_FILE = CMakeFiles\NationalWar.dir\src\module\power.cpp.obj.d
+  FLAGS = -g -std=gnu++17 -fdiagnostics-color=always
+  INCLUDES = -I"E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/include" -isystem D:/Qt/6.7.2/mingw_64/include/QtCore -isystem D:/Qt/6.7.2/mingw_64/include -isystem D:/Qt/6.7.2/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.7.2/mingw_64/include/QtWidgets -isystem D:/Qt/6.7.2/mingw_64/include/QtGui -isystem D:/Qt/6.7.2/mingw_64/include/QtTest -isystem D:/Qt/6.7.2/mingw_64/include/QtMultimedia -isystem D:/Qt/6.7.2/mingw_64/include/QtNetwork
+  OBJECT_DIR = CMakeFiles\NationalWar.dir
+  OBJECT_FILE_DIR = CMakeFiles\NationalWar.dir\src\module
+
+build CMakeFiles/NationalWar.dir/src/module/ridgedmulti.cpp.obj: CXX_COMPILER__NationalWar_unscanned_Debug E$:/C&C++/Qt/NationalWar/src/module/ridgedmulti.cpp || cmake_object_order_depends_target_NationalWar
+  DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NEEDS_QMAIN -DQT_NETWORK_LIB -DQT_TESTCASE_BUILDDIR="\"E:/C&C++/Qt/NationalWar/cmake-build-debugqt\"" -DQT_TESTCASE_SOURCEDIR="\"E:/C&C++/Qt/NationalWar\"" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  DEP_FILE = CMakeFiles\NationalWar.dir\src\module\ridgedmulti.cpp.obj.d
+  FLAGS = -g -std=gnu++17 -fdiagnostics-color=always
+  INCLUDES = -I"E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/include" -isystem D:/Qt/6.7.2/mingw_64/include/QtCore -isystem D:/Qt/6.7.2/mingw_64/include -isystem D:/Qt/6.7.2/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.7.2/mingw_64/include/QtWidgets -isystem D:/Qt/6.7.2/mingw_64/include/QtGui -isystem D:/Qt/6.7.2/mingw_64/include/QtTest -isystem D:/Qt/6.7.2/mingw_64/include/QtMultimedia -isystem D:/Qt/6.7.2/mingw_64/include/QtNetwork
+  OBJECT_DIR = CMakeFiles\NationalWar.dir
+  OBJECT_FILE_DIR = CMakeFiles\NationalWar.dir\src\module
+
+build CMakeFiles/NationalWar.dir/src/module/rotatepoint.cpp.obj: CXX_COMPILER__NationalWar_unscanned_Debug E$:/C&C++/Qt/NationalWar/src/module/rotatepoint.cpp || cmake_object_order_depends_target_NationalWar
+  DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NEEDS_QMAIN -DQT_NETWORK_LIB -DQT_TESTCASE_BUILDDIR="\"E:/C&C++/Qt/NationalWar/cmake-build-debugqt\"" -DQT_TESTCASE_SOURCEDIR="\"E:/C&C++/Qt/NationalWar\"" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  DEP_FILE = CMakeFiles\NationalWar.dir\src\module\rotatepoint.cpp.obj.d
+  FLAGS = -g -std=gnu++17 -fdiagnostics-color=always
+  INCLUDES = -I"E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/include" -isystem D:/Qt/6.7.2/mingw_64/include/QtCore -isystem D:/Qt/6.7.2/mingw_64/include -isystem D:/Qt/6.7.2/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.7.2/mingw_64/include/QtWidgets -isystem D:/Qt/6.7.2/mingw_64/include/QtGui -isystem D:/Qt/6.7.2/mingw_64/include/QtTest -isystem D:/Qt/6.7.2/mingw_64/include/QtMultimedia -isystem D:/Qt/6.7.2/mingw_64/include/QtNetwork
+  OBJECT_DIR = CMakeFiles\NationalWar.dir
+  OBJECT_FILE_DIR = CMakeFiles\NationalWar.dir\src\module
+
+build CMakeFiles/NationalWar.dir/src/module/scalebias.cpp.obj: CXX_COMPILER__NationalWar_unscanned_Debug E$:/C&C++/Qt/NationalWar/src/module/scalebias.cpp || cmake_object_order_depends_target_NationalWar
+  DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NEEDS_QMAIN -DQT_NETWORK_LIB -DQT_TESTCASE_BUILDDIR="\"E:/C&C++/Qt/NationalWar/cmake-build-debugqt\"" -DQT_TESTCASE_SOURCEDIR="\"E:/C&C++/Qt/NationalWar\"" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  DEP_FILE = CMakeFiles\NationalWar.dir\src\module\scalebias.cpp.obj.d
+  FLAGS = -g -std=gnu++17 -fdiagnostics-color=always
+  INCLUDES = -I"E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/include" -isystem D:/Qt/6.7.2/mingw_64/include/QtCore -isystem D:/Qt/6.7.2/mingw_64/include -isystem D:/Qt/6.7.2/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.7.2/mingw_64/include/QtWidgets -isystem D:/Qt/6.7.2/mingw_64/include/QtGui -isystem D:/Qt/6.7.2/mingw_64/include/QtTest -isystem D:/Qt/6.7.2/mingw_64/include/QtMultimedia -isystem D:/Qt/6.7.2/mingw_64/include/QtNetwork
+  OBJECT_DIR = CMakeFiles\NationalWar.dir
+  OBJECT_FILE_DIR = CMakeFiles\NationalWar.dir\src\module
+
+build CMakeFiles/NationalWar.dir/src/module/scalepoint.cpp.obj: CXX_COMPILER__NationalWar_unscanned_Debug E$:/C&C++/Qt/NationalWar/src/module/scalepoint.cpp || cmake_object_order_depends_target_NationalWar
+  DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NEEDS_QMAIN -DQT_NETWORK_LIB -DQT_TESTCASE_BUILDDIR="\"E:/C&C++/Qt/NationalWar/cmake-build-debugqt\"" -DQT_TESTCASE_SOURCEDIR="\"E:/C&C++/Qt/NationalWar\"" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  DEP_FILE = CMakeFiles\NationalWar.dir\src\module\scalepoint.cpp.obj.d
+  FLAGS = -g -std=gnu++17 -fdiagnostics-color=always
+  INCLUDES = -I"E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/include" -isystem D:/Qt/6.7.2/mingw_64/include/QtCore -isystem D:/Qt/6.7.2/mingw_64/include -isystem D:/Qt/6.7.2/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.7.2/mingw_64/include/QtWidgets -isystem D:/Qt/6.7.2/mingw_64/include/QtGui -isystem D:/Qt/6.7.2/mingw_64/include/QtTest -isystem D:/Qt/6.7.2/mingw_64/include/QtMultimedia -isystem D:/Qt/6.7.2/mingw_64/include/QtNetwork
+  OBJECT_DIR = CMakeFiles\NationalWar.dir
+  OBJECT_FILE_DIR = CMakeFiles\NationalWar.dir\src\module
+
+build CMakeFiles/NationalWar.dir/src/module/select.cpp.obj: CXX_COMPILER__NationalWar_unscanned_Debug E$:/C&C++/Qt/NationalWar/src/module/select.cpp || cmake_object_order_depends_target_NationalWar
+  DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NEEDS_QMAIN -DQT_NETWORK_LIB -DQT_TESTCASE_BUILDDIR="\"E:/C&C++/Qt/NationalWar/cmake-build-debugqt\"" -DQT_TESTCASE_SOURCEDIR="\"E:/C&C++/Qt/NationalWar\"" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  DEP_FILE = CMakeFiles\NationalWar.dir\src\module\select.cpp.obj.d
+  FLAGS = -g -std=gnu++17 -fdiagnostics-color=always
+  INCLUDES = -I"E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/include" -isystem D:/Qt/6.7.2/mingw_64/include/QtCore -isystem D:/Qt/6.7.2/mingw_64/include -isystem D:/Qt/6.7.2/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.7.2/mingw_64/include/QtWidgets -isystem D:/Qt/6.7.2/mingw_64/include/QtGui -isystem D:/Qt/6.7.2/mingw_64/include/QtTest -isystem D:/Qt/6.7.2/mingw_64/include/QtMultimedia -isystem D:/Qt/6.7.2/mingw_64/include/QtNetwork
+  OBJECT_DIR = CMakeFiles\NationalWar.dir
+  OBJECT_FILE_DIR = CMakeFiles\NationalWar.dir\src\module
+
+build CMakeFiles/NationalWar.dir/src/module/spheres.cpp.obj: CXX_COMPILER__NationalWar_unscanned_Debug E$:/C&C++/Qt/NationalWar/src/module/spheres.cpp || cmake_object_order_depends_target_NationalWar
+  DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NEEDS_QMAIN -DQT_NETWORK_LIB -DQT_TESTCASE_BUILDDIR="\"E:/C&C++/Qt/NationalWar/cmake-build-debugqt\"" -DQT_TESTCASE_SOURCEDIR="\"E:/C&C++/Qt/NationalWar\"" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  DEP_FILE = CMakeFiles\NationalWar.dir\src\module\spheres.cpp.obj.d
+  FLAGS = -g -std=gnu++17 -fdiagnostics-color=always
+  INCLUDES = -I"E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/include" -isystem D:/Qt/6.7.2/mingw_64/include/QtCore -isystem D:/Qt/6.7.2/mingw_64/include -isystem D:/Qt/6.7.2/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.7.2/mingw_64/include/QtWidgets -isystem D:/Qt/6.7.2/mingw_64/include/QtGui -isystem D:/Qt/6.7.2/mingw_64/include/QtTest -isystem D:/Qt/6.7.2/mingw_64/include/QtMultimedia -isystem D:/Qt/6.7.2/mingw_64/include/QtNetwork
+  OBJECT_DIR = CMakeFiles\NationalWar.dir
+  OBJECT_FILE_DIR = CMakeFiles\NationalWar.dir\src\module
+
+build CMakeFiles/NationalWar.dir/src/module/terrace.cpp.obj: CXX_COMPILER__NationalWar_unscanned_Debug E$:/C&C++/Qt/NationalWar/src/module/terrace.cpp || cmake_object_order_depends_target_NationalWar
+  DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NEEDS_QMAIN -DQT_NETWORK_LIB -DQT_TESTCASE_BUILDDIR="\"E:/C&C++/Qt/NationalWar/cmake-build-debugqt\"" -DQT_TESTCASE_SOURCEDIR="\"E:/C&C++/Qt/NationalWar\"" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  DEP_FILE = CMakeFiles\NationalWar.dir\src\module\terrace.cpp.obj.d
+  FLAGS = -g -std=gnu++17 -fdiagnostics-color=always
+  INCLUDES = -I"E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/include" -isystem D:/Qt/6.7.2/mingw_64/include/QtCore -isystem D:/Qt/6.7.2/mingw_64/include -isystem D:/Qt/6.7.2/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.7.2/mingw_64/include/QtWidgets -isystem D:/Qt/6.7.2/mingw_64/include/QtGui -isystem D:/Qt/6.7.2/mingw_64/include/QtTest -isystem D:/Qt/6.7.2/mingw_64/include/QtMultimedia -isystem D:/Qt/6.7.2/mingw_64/include/QtNetwork
+  OBJECT_DIR = CMakeFiles\NationalWar.dir
+  OBJECT_FILE_DIR = CMakeFiles\NationalWar.dir\src\module
+
+build CMakeFiles/NationalWar.dir/src/module/translatepoint.cpp.obj: CXX_COMPILER__NationalWar_unscanned_Debug E$:/C&C++/Qt/NationalWar/src/module/translatepoint.cpp || cmake_object_order_depends_target_NationalWar
+  DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NEEDS_QMAIN -DQT_NETWORK_LIB -DQT_TESTCASE_BUILDDIR="\"E:/C&C++/Qt/NationalWar/cmake-build-debugqt\"" -DQT_TESTCASE_SOURCEDIR="\"E:/C&C++/Qt/NationalWar\"" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  DEP_FILE = CMakeFiles\NationalWar.dir\src\module\translatepoint.cpp.obj.d
+  FLAGS = -g -std=gnu++17 -fdiagnostics-color=always
+  INCLUDES = -I"E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/include" -isystem D:/Qt/6.7.2/mingw_64/include/QtCore -isystem D:/Qt/6.7.2/mingw_64/include -isystem D:/Qt/6.7.2/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.7.2/mingw_64/include/QtWidgets -isystem D:/Qt/6.7.2/mingw_64/include/QtGui -isystem D:/Qt/6.7.2/mingw_64/include/QtTest -isystem D:/Qt/6.7.2/mingw_64/include/QtMultimedia -isystem D:/Qt/6.7.2/mingw_64/include/QtNetwork
+  OBJECT_DIR = CMakeFiles\NationalWar.dir
+  OBJECT_FILE_DIR = CMakeFiles\NationalWar.dir\src\module
+
+build CMakeFiles/NationalWar.dir/src/module/turbulence.cpp.obj: CXX_COMPILER__NationalWar_unscanned_Debug E$:/C&C++/Qt/NationalWar/src/module/turbulence.cpp || cmake_object_order_depends_target_NationalWar
+  DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NEEDS_QMAIN -DQT_NETWORK_LIB -DQT_TESTCASE_BUILDDIR="\"E:/C&C++/Qt/NationalWar/cmake-build-debugqt\"" -DQT_TESTCASE_SOURCEDIR="\"E:/C&C++/Qt/NationalWar\"" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  DEP_FILE = CMakeFiles\NationalWar.dir\src\module\turbulence.cpp.obj.d
+  FLAGS = -g -std=gnu++17 -fdiagnostics-color=always
+  INCLUDES = -I"E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/include" -isystem D:/Qt/6.7.2/mingw_64/include/QtCore -isystem D:/Qt/6.7.2/mingw_64/include -isystem D:/Qt/6.7.2/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.7.2/mingw_64/include/QtWidgets -isystem D:/Qt/6.7.2/mingw_64/include/QtGui -isystem D:/Qt/6.7.2/mingw_64/include/QtTest -isystem D:/Qt/6.7.2/mingw_64/include/QtMultimedia -isystem D:/Qt/6.7.2/mingw_64/include/QtNetwork
+  OBJECT_DIR = CMakeFiles\NationalWar.dir
+  OBJECT_FILE_DIR = CMakeFiles\NationalWar.dir\src\module
+
+build CMakeFiles/NationalWar.dir/src/module/voronoi.cpp.obj: CXX_COMPILER__NationalWar_unscanned_Debug E$:/C&C++/Qt/NationalWar/src/module/voronoi.cpp || cmake_object_order_depends_target_NationalWar
+  DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NEEDS_QMAIN -DQT_NETWORK_LIB -DQT_TESTCASE_BUILDDIR="\"E:/C&C++/Qt/NationalWar/cmake-build-debugqt\"" -DQT_TESTCASE_SOURCEDIR="\"E:/C&C++/Qt/NationalWar\"" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  DEP_FILE = CMakeFiles\NationalWar.dir\src\module\voronoi.cpp.obj.d
+  FLAGS = -g -std=gnu++17 -fdiagnostics-color=always
+  INCLUDES = -I"E:/C&C++/Qt/NationalWar/cmake-build-debugqt/NationalWar_autogen/include" -isystem D:/Qt/6.7.2/mingw_64/include/QtCore -isystem D:/Qt/6.7.2/mingw_64/include -isystem D:/Qt/6.7.2/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.7.2/mingw_64/include/QtWidgets -isystem D:/Qt/6.7.2/mingw_64/include/QtGui -isystem D:/Qt/6.7.2/mingw_64/include/QtTest -isystem D:/Qt/6.7.2/mingw_64/include/QtMultimedia -isystem D:/Qt/6.7.2/mingw_64/include/QtNetwork
+  OBJECT_DIR = CMakeFiles\NationalWar.dir
+  OBJECT_FILE_DIR = CMakeFiles\NationalWar.dir\src\module
+
 build CMakeFiles/NationalWar.dir/starter.cpp.obj: CXX_COMPILER__NationalWar_unscanned_Debug E$:/C&C++/Qt/NationalWar/starter.cpp || cmake_object_order_depends_target_NationalWar
   DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NEEDS_QMAIN -DQT_NETWORK_LIB -DQT_TESTCASE_BUILDDIR="\"E:/C&C++/Qt/NationalWar/cmake-build-debugqt\"" -DQT_TESTCASE_SOURCEDIR="\"E:/C&C++/Qt/NationalWar\"" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
   DEP_FILE = CMakeFiles\NationalWar.dir\starter.cpp.obj.d
@@ -137,7 +417,7 @@ build CMakeFiles/NationalWar.dir/generalitempushbutton.cpp.obj: CXX_COMPILER__Na
 #############################################
 # Link the executable NationalWar.exe
 
-build NationalWar.exe: CXX_EXECUTABLE_LINKER__NationalWar_Debug CMakeFiles/NationalWar.dir/NationalWar_autogen/mocs_compilation.cpp.obj CMakeFiles/NationalWar.dir/main.cpp.obj CMakeFiles/NationalWar.dir/mainwindow.cpp.obj CMakeFiles/NationalWar.dir/starter.cpp.obj CMakeFiles/NationalWar.dir/uniqueqpushbutton.cpp.obj CMakeFiles/NationalWar.dir/game.cpp.obj CMakeFiles/NationalWar.dir/province.cpp.obj CMakeFiles/NationalWar.dir/troop.cpp.obj CMakeFiles/NationalWar.dir/musicplayer.cpp.obj CMakeFiles/NationalWar.dir/generalitempushbutton.cpp.obj | D$:/Qt/6.7.2/mingw_64/lib/libQt6Widgets.a D$:/Qt/6.7.2/mingw_64/lib/libQt6Test.a D$:/Qt/6.7.2/mingw_64/lib/libQt6Multimedia.a D$:/Qt/6.7.2/mingw_64/lib/libQt6Gui.a D$:/Qt/6.7.2/mingw_64/lib/libQt6Network.a D$:/Qt/6.7.2/mingw_64/lib/libQt6Core.a D$:/Qt/6.7.2/mingw_64/lib/libQt6EntryPoint.a || NationalWar_autogen NationalWar_autogen_timestamp_deps
+build NationalWar.exe: CXX_EXECUTABLE_LINKER__NationalWar_Debug CMakeFiles/NationalWar.dir/NationalWar_autogen/mocs_compilation.cpp.obj CMakeFiles/NationalWar.dir/main.cpp.obj CMakeFiles/NationalWar.dir/mainwindow.cpp.obj CMakeFiles/NationalWar.dir/src/latlon.cpp.obj CMakeFiles/NationalWar.dir/src/noisegen.cpp.obj CMakeFiles/NationalWar.dir/src/model/cylinder.cpp.obj CMakeFiles/NationalWar.dir/src/model/line.cpp.obj CMakeFiles/NationalWar.dir/src/model/plane.cpp.obj CMakeFiles/NationalWar.dir/src/model/sphere.cpp.obj CMakeFiles/NationalWar.dir/src/module/abs.cpp.obj CMakeFiles/NationalWar.dir/src/module/add.cpp.obj CMakeFiles/NationalWar.dir/src/module/billow.cpp.obj CMakeFiles/NationalWar.dir/src/module/blend.cpp.obj CMakeFiles/NationalWar.dir/src/module/cache.cpp.obj CMakeFiles/NationalWar.dir/src/module/checkerboard.cpp.obj CMakeFiles/NationalWar.dir/src/module/clamp.cpp.obj CMakeFiles/NationalWar.dir/src/module/const.cpp.obj CMakeFiles/NationalWar.dir/src/module/curve.cpp.obj CMakeFiles/NationalWar.dir/src/module/cylinders.cpp.obj CMakeFiles/NationalWar.dir/src/module/displace.cpp.obj CMakeFiles/NationalWar.dir/src/module/exponent.cpp.obj CMakeFiles/NationalWar.dir/src/module/invert.cpp.obj CMakeFiles/NationalWar.dir/src/module/max.cpp.obj CMakeFiles/NationalWar.dir/src/module/min.cpp.obj CMakeFiles/NationalWar.dir/src/module/modulebase.cpp.obj CMakeFiles/NationalWar.dir/src/module/multiply.cpp.obj CMakeFiles/NationalWar.dir/src/module/perlin.cpp.obj CMakeFiles/NationalWar.dir/src/module/power.cpp.obj CMakeFiles/NationalWar.dir/src/module/ridgedmulti.cpp.obj CMakeFiles/NationalWar.dir/src/module/rotatepoint.cpp.obj CMakeFiles/NationalWar.dir/src/module/scalebias.cpp.obj CMakeFiles/NationalWar.dir/src/module/scalepoint.cpp.obj CMakeFiles/NationalWar.dir/src/module/select.cpp.obj CMakeFiles/NationalWar.dir/src/module/spheres.cpp.obj CMakeFiles/NationalWar.dir/src/module/terrace.cpp.obj CMakeFiles/NationalWar.dir/src/module/translatepoint.cpp.obj CMakeFiles/NationalWar.dir/src/module/turbulence.cpp.obj CMakeFiles/NationalWar.dir/src/module/voronoi.cpp.obj CMakeFiles/NationalWar.dir/starter.cpp.obj CMakeFiles/NationalWar.dir/uniqueqpushbutton.cpp.obj CMakeFiles/NationalWar.dir/game.cpp.obj CMakeFiles/NationalWar.dir/province.cpp.obj CMakeFiles/NationalWar.dir/troop.cpp.obj CMakeFiles/NationalWar.dir/musicplayer.cpp.obj CMakeFiles/NationalWar.dir/generalitempushbutton.cpp.obj | D$:/Qt/6.7.2/mingw_64/lib/libQt6Widgets.a D$:/Qt/6.7.2/mingw_64/lib/libQt6Test.a D$:/Qt/6.7.2/mingw_64/lib/libQt6Multimedia.a D$:/Qt/6.7.2/mingw_64/lib/libQt6Gui.a D$:/Qt/6.7.2/mingw_64/lib/libQt6Network.a D$:/Qt/6.7.2/mingw_64/lib/libQt6Core.a D$:/Qt/6.7.2/mingw_64/lib/libQt6EntryPoint.a || NationalWar_autogen NationalWar_autogen_timestamp_deps
   FLAGS = -g
   LINK_FLAGS = -mwindows
   LINK_LIBRARIES = D:/Qt/6.7.2/mingw_64/lib/libQt6Widgets.a  D:/Qt/6.7.2/mingw_64/lib/libQt6Test.a  D:/Qt/6.7.2/mingw_64/lib/libQt6Multimedia.a  D:/Qt/6.7.2/mingw_64/lib/libQt6Gui.a  -ld3d11  -ldxgi  -ldxguid  -ld3d12  D:/Qt/6.7.2/mingw_64/lib/libQt6Network.a  D:/Qt/6.7.2/mingw_64/lib/libQt6Core.a  -lmpr  -luserenv  -lmingw32  D:/Qt/6.7.2/mingw_64/lib/libQt6EntryPoint.a  -lshell32  -lws2_32  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
@@ -239,7 +519,7 @@ build NationalWar_autogen/timestamp NationalWar_autogen/mocs_compilation.cpp | $
 #############################################
 # Phony custom command for CMakeFiles\NationalWar_autogen_timestamp_deps
 
-build CMakeFiles/NationalWar_autogen_timestamp_deps | ${cmake_ninja_workdir}CMakeFiles/NationalWar_autogen_timestamp_deps: phony D$:/Qt/6.7.2/mingw_64/./bin/moc.exe D$:/Qt/6.7.2/mingw_64/./bin/uic.exe D$:/Qt/6.7.2/mingw_64/lib/libQt6Core.a D$:/Qt/6.7.2/mingw_64/lib/libQt6Widgets.a D$:/Qt/6.7.2/mingw_64/lib/libQt6Test.a D$:/Qt/6.7.2/mingw_64/lib/libQt6Multimedia.a
+build CMakeFiles/NationalWar_autogen_timestamp_deps | ${cmake_ninja_workdir}CMakeFiles/NationalWar_autogen_timestamp_deps: phony D$:/Qt/6.7.2/mingw_64/./bin/moc.exe D$:/Qt/6.7.2/mingw_64/./bin/uic.exe D$:/Qt/6.7.2/mingw_64/lib/libQt6Widgets.a D$:/Qt/6.7.2/mingw_64/lib/libQt6Test.a D$:/Qt/6.7.2/mingw_64/lib/libQt6Multimedia.a D$:/Qt/6.7.2/mingw_64/lib/libQt6Core.a
 
 
 #############################################

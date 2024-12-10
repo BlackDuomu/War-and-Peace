@@ -279,6 +279,18 @@ CMAKE_TAPI:FILEPATH=CMAKE_TAPI-NOTFOUND
 // Studio IDE projects all commands are done without /nologo.
 CMAKE_VERBOSE_MAKEFILE:BOOL=FALSE
 
+//Build Doxygen documentation
+LIBNOISE_BUILD_DOC:BOOL=FALSE
+
+//Path to a file.
+LIBNOISE_INCLUDE_DIR:PATH=LIBNOISE_INCLUDE_DIR-NOTFOUND
+
+//Define the name of the include directory for libnoise
+LIBNOISE_INCLUDE_DIR_NAME:STRING=noise
+
+//Path to a library.
+LIBNOISE_LIBRARY:FILEPATH=LIBNOISE_LIBRARY-NOTFOUND
+
 //Value Computed by CMake
 NationalWar_BINARY_DIR:STATIC=E:/C&C++/Qt/NationalWar/cmake-build-debugqt
 
@@ -287,6 +299,9 @@ NationalWar_IS_TOP_LEVEL:STATIC=ON
 
 //Value Computed by CMake
 NationalWar_SOURCE_DIR:STATIC=E:/C&C++/Qt/NationalWar
+
+//The directory containing a CMake configuration file for Noise.
+Noise_DIR:PATH=Noise_DIR-NOTFOUND
 
 //Additional directories where find(Qt6 ...) host Qt components
 // are searched
@@ -351,6 +366,15 @@ Vulkan_LIBRARY:FILEPATH=Vulkan_LIBRARY-NOTFOUND
 
 //Path to a program.
 WINDEPLOYQT_EXECUTABLE:FILEPATH=D:/Qt/6.7.2/mingw_64/bin/windeployqt.exe
+
+//Path to a library.
+noise/bin:FILEPATH=noise/bin-NOTFOUND
+
+//Path to a file.
+noise/include:PATH=noise/include-NOTFOUND
+
+//The directory containing a CMake configuration file for noise.
+noise_DIR:PATH=noise_DIR-NOTFOUND
 
 
 ########################
@@ -533,6 +557,8 @@ FIND_PACKAGE_MESSAGE_DETAILS_Threads:INTERNAL=[TRUE][v()]
 FIND_PACKAGE_MESSAGE_DETAILS_WrapAtomic:INTERNAL=[1][v()]
 //Test HAVE_STDATOMIC
 HAVE_STDATOMIC:INTERNAL=1
+//ADVANCED property for variable: LIBNOISE_INCLUDE_DIR_NAME
+LIBNOISE_INCLUDE_DIR_NAME-ADVANCED:INTERNAL=1
 //Qt feature: abstractbutton (from target Qt6::Widgets)
 QT_FEATURE_abstractbutton:INTERNAL=ON
 //Qt feature: abstractslider (from target Qt6::Widgets)

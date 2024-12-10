@@ -16,8 +16,9 @@
 #include "troop.h"
 #include "uniqueqpushbutton.h"
 #include "musicplayer.h"
-#include <QTest>
-#include <QProgressBar>
+#include <QMatrix4x4>
+#include "include/noise.h"
+
 
 
 class Game:public QGraphicsView
@@ -49,6 +50,7 @@ public:
     QMap<Troop *, QVector<Province *>> path;
     QMap<Province *, QVector<short>> recruitTime;
     QMap<Troop *, QVector<short>> moveTime;
+    QVector<QVector<int>> generateNoiseMatrix(int width, int height, int seed, int min, int max) ;
 private:
     musicPlayer * player;
     QString intToString(unsigned int n);

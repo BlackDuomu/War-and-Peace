@@ -21,10 +21,101 @@ set(PROJECT_SOURCES
         mainwindow.h
 )
 
+set( SRC_DIR "src" )
+set( INC_DIR "include" )
+
+set(
+        SOURCES
+        ${INC_DIR}/basictypes.h
+        ${INC_DIR}/exception.h
+        ${INC_DIR}/interp.h
+        ${INC_DIR}/latlon.h
+        ${INC_DIR}/mathconsts.h
+        ${INC_DIR}/misc.h
+        ${INC_DIR}/noise.h
+        ${INC_DIR}/noisegen.h
+        ${INC_DIR}/vectortable.h
+        ${INC_DIR}/model/cylinder.h
+        ${INC_DIR}/model/line.h
+        ${INC_DIR}/model/model.h
+        ${INC_DIR}/model/plane.h
+        ${INC_DIR}/model/sphere.h
+        ${INC_DIR}/module/abs.h
+        ${INC_DIR}/module/add.h
+        ${INC_DIR}/module/billow.h
+        ${INC_DIR}/module/blend.h
+        ${INC_DIR}/module/cache.h
+        ${INC_DIR}/module/checkerboard.h
+        ${INC_DIR}/module/clamp.h
+        ${INC_DIR}/module/const.h
+        ${INC_DIR}/module/curve.h
+        ${INC_DIR}/module/cylinders.h
+        ${INC_DIR}/module/displace.h
+        ${INC_DIR}/module/exponent.h
+        ${INC_DIR}/module/invert.h
+        ${INC_DIR}/module/max.h
+        ${INC_DIR}/module/min.h
+        ${INC_DIR}/module/module.h
+        ${INC_DIR}/module/modulebase.h
+        ${INC_DIR}/module/multiply.h
+        ${INC_DIR}/module/perlin.h
+        ${INC_DIR}/module/power.h
+        ${INC_DIR}/module/ridgedmulti.h
+        ${INC_DIR}/module/rotatepoint.h
+        ${INC_DIR}/module/scalebias.h
+        ${INC_DIR}/module/scalepoint.h
+        ${INC_DIR}/module/select.h
+        ${INC_DIR}/module/spheres.h
+        ${INC_DIR}/module/terrace.h
+        ${INC_DIR}/module/translatepoint.h
+        ${INC_DIR}/module/turbulence.h
+        ${INC_DIR}/module/voronoi.h
+        ${SRC_DIR}/latlon.cpp
+        ${SRC_DIR}/noisegen.cpp
+        ${SRC_DIR}/model/cylinder.cpp
+        ${SRC_DIR}/model/line.cpp
+        ${SRC_DIR}/model/plane.cpp
+        ${SRC_DIR}/model/sphere.cpp
+        ${SRC_DIR}/module/abs.cpp
+        ${SRC_DIR}/module/add.cpp
+        ${SRC_DIR}/module/billow.cpp
+        ${SRC_DIR}/module/blend.cpp
+        ${SRC_DIR}/module/cache.cpp
+        ${SRC_DIR}/module/checkerboard.cpp
+        ${SRC_DIR}/module/clamp.cpp
+        ${SRC_DIR}/module/const.cpp
+        ${SRC_DIR}/module/curve.cpp
+        ${SRC_DIR}/module/cylinders.cpp
+        ${SRC_DIR}/module/displace.cpp
+        ${SRC_DIR}/module/exponent.cpp
+        ${SRC_DIR}/module/invert.cpp
+        ${SRC_DIR}/module/max.cpp
+        ${SRC_DIR}/module/min.cpp
+        ${SRC_DIR}/module/modulebase.cpp
+        ${SRC_DIR}/module/multiply.cpp
+        ${SRC_DIR}/module/perlin.cpp
+        ${SRC_DIR}/module/power.cpp
+        ${SRC_DIR}/module/ridgedmulti.cpp
+        ${SRC_DIR}/module/rotatepoint.cpp
+        ${SRC_DIR}/module/scalebias.cpp
+        ${SRC_DIR}/module/scalepoint.cpp
+        ${SRC_DIR}/module/select.cpp
+        ${SRC_DIR}/module/spheres.cpp
+        ${SRC_DIR}/module/terrace.cpp
+        ${SRC_DIR}/module/translatepoint.cpp
+        ${SRC_DIR}/module/turbulence.cpp
+        ${SRC_DIR}/module/voronoi.cpp
+)
+
+
+
+
+
 if(${QT_VERSION_MAJOR} GREATER_EQUAL 6)
     qt_add_executable(NationalWar
         MANUAL_FINALIZATION
         ${PROJECT_SOURCES}
+            ${SOURCES}
         starter.h starter.cpp
         uniqueqpushbutton.h uniqueqpushbutton.cpp
         game.h game.cpp
@@ -79,6 +170,13 @@ install(TARGETS NationalWar
 if(QT_VERSION_MAJOR EQUAL 6)
     qt_finalize_executable(NationalWar)
 endif()
+
+
+#
+#include_directories("E:\\C&C++\\Qt\\NationalWar\\lib\\include")
+#link_libraries("E:\\C&C++\\Qt\\NationalWar\\lib\\bin")
+#LINK_LIBRARIES("E:\\C&C++\\Qt\\NationalWar\\lib\\bin\\libnoise.lib")
+#target_link_libraries(NationalWar PRIVATE E:\\C&C++\\Qt\\NationalWar\\lib\\bin\\libnoise.lib)
 
 
 

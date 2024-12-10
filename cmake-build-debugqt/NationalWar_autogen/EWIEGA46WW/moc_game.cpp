@@ -7,7 +7,6 @@
 *****************************************************************************/
 
 #include "../../../game.h"
-#include <QtNetwork/QSslError>
 #include <QtCore/qmetatype.h>
 
 #include <QtCore/qtmochelpers.h>

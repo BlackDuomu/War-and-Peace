@@ -1,5 +1,6 @@
 #include "game.h"
 
+
 inline int positionToNumber(int x,int y,int rowNum){
 return y*rowNum+x;
 }
@@ -7,6 +8,8 @@ const int rowNum=20;
 const int columnNum=44;
 const int judgeNum=positionToNumber(rowNum/2,columnNum/2,rowNum);
 Game::Game(int width,int height,musicPlayer * player):width(width),height(height),player(player) {
+    QVector<QVector<int>> test= generateNoiseMatrix(5, 5, QTime::currentTime().msec(),0,20);
+    qDebug()<<test;
     //initialize
 
    generator= QRandomGenerator(QTime::currentTime().msec());
@@ -903,6 +906,27 @@ if(path.contains(t)){
 
 }
 
+QVector<QVector<int>> Game::generateNoiseMatrix(int width, int height, int seed, int min, int max) {
+    noise::module::Perlin perlin;
+    perlin.SetSeed(seed);
+
+    QVector<QVector<int>> noiseMatrix;
+    for (int y = 0; y < height; ++y) {
+        QVector<int> tem;
+        for (int x = 0; x < width; ++x) {
+            double x_coord = x / (double)width;
+            double y_coord = y / (double)height;
+            double noise_value = perlin.GetValue(x_coord, y_coord,1);
+
+            // Scale and bias the Noise value to fit your desired range
+            int value = (int)(noise_value * (max - min) / 2 + (max + min) / 2);
+            tem.append( value);
+        }
+        noiseMatrix.append(tem);
+    }
+
+    return noiseMatrix;
+}
 
 
 
