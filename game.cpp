@@ -8,8 +8,6 @@ const int rowNum=20;
 const int columnNum=44;
 const int judgeNum=positionToNumber(rowNum/2,columnNum/2,rowNum);
 Game::Game(int width,int height,musicPlayer * player):width(width),height(height),player(player) {
-    QVector<QVector<int>> test= generateNoiseMatrix(5, 5, QTime::currentTime().msec(),0,20);
-    qDebug()<<test;
     //initialize
 
    generator= QRandomGenerator(QTime::currentTime().msec());
@@ -47,6 +45,9 @@ Game::Game(int width,int height,musicPlayer * player):width(width),height(height
     for(int i=0;i<columnNum;i++){
         for(int j=0;j<rowNum;j++) {
             // Seed the generator
+            QString gamer;
+            if(j<rowNum/2) gamer="user";
+            else gamer="AI";
             int tem = rand() % 6 + 1;
             QString name = QString::number(tem);
             QString terrain = "E:/C&C++/Qt/NationalWar/res/province/" + name + ".png";
@@ -58,7 +59,7 @@ Game::Game(int width,int height,musicPlayer * player):width(width),height(height
                 terrain = "E:/C&C++/Qt/NationalWar/res/province/" + QString::number(3) + ".png";
             provinces.append(new Province((j - 5) * 120 * 3 / 2 + (i % 2) * 120 * 3 / 4, (i - 11) * 100 / 2, 120,
                                           QPixmap(terrain),
-                                          *scene, tem, width, height, i, j, rowNum));
+                                          *scene, tem, width, height, i, j, rowNum,gamer));
             connect(provinces[positionToNumber(j, i, rowNum)]->button, &generalItemPushButton::clicked, [=]() {
                 touch(provinces[positionToNumber(j, i, rowNum)]);
             });
@@ -142,6 +143,11 @@ Game::Game(int width,int height,musicPlayer * player):width(width),height(height
 //       t-> setStyleSheet("background-color: red;");
 //    t->setText("FUCK YOU");
 //    t->show();
+
+
+    for(Province * province : provinces){
+       province-> changeProvince();
+    }
 }
 
 void Game::mousePressEvent(QMouseEvent *event) {

@@ -1,6 +1,6 @@
 #include "province.h"
 
-Province:: Province(int ax,int ay,int aw, QPixmap image,QGraphicsScene & scene,int t,int sw,int sh,int i,int j,int horizontalQuantity):province_x(ax),province_y(ay),province_width(aw),province_height(aw/6*5),sceneWidth(sw),sceneHeight(sh),i(i),j(j),horizontalQuantity(horizontalQuantity){
+Province:: Province(int ax,int ay,int aw, QPixmap image,QGraphicsScene & scene,int t,int sw,int sh,int i,int j,int horizontalQuantity,QString name):province_x(ax),province_y(ay),province_width(aw),province_height(aw/6*5),sceneWidth(sw),sceneHeight(sh),i(i),j(j),horizontalQuantity(horizontalQuantity),name(name){
     //set basic data
 
     province_rightX = province_x+(horizontalQuantity*3/2*province_width);
@@ -375,6 +375,19 @@ void Province::countDetails() {
     province_tax=province_population/50;
     province_money=province_money+province_tax;
 
+}
+
+void Province::changeProvince() {
+    QString t="(E:/C&C++/Qt/NationalWar/res/newProvince/1.png)";
+//    if(name=="AI")   t = "  E:/C&C++/Qt/NationalWar/res/newProvince/" + QString::number(this->terrain+6) + ".png";
+//    else t = "  E:/C&C++/Qt/NationalWar/res/newProvince/" + QString::number(this->terrain) + ".png";
+    QPixmap image = QPixmap(t);
+
+    image = image.scaled(width(), height(), Qt::KeepAspectRatio);
+
+    picture->setPixmap(image);
+    leftPicture->setPixmap(image);
+    rightPicture->setPixmap(image);
 }
 
 

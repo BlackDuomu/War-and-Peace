@@ -73,6 +73,8 @@ private:
 //    QPushButton * leftButton;
 //    QPushButton * rightButton;
     public:
+            void changeProvince();
+            QString name;
             //void creatBoard(const QBrush& color);
             void setDetail( QRandomGenerator & generator);
             bool findMajorityValue(const QVector<int>& values, int& majorityValue,int majorityCount);
@@ -107,7 +109,7 @@ private:
 //    static QPixmap plains;
 //    static QPixmap sea;
 //    static QPixmap mountains;
-    Province(int ax,int ay,int aw,QPixmap image,QGraphicsScene & scene,int t,int sw,int sh,int i,int j,int horizontalQuantity);
+    Province(int ax,int ay,int aw,QPixmap image,QGraphicsScene & scene,int t,int sw,int sh,int i,int j,int horizontalQuantity, QString name);
     Province();
     void hideProvince();
     void showProvince();
