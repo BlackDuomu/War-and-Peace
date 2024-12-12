@@ -73,6 +73,9 @@ private:
 //    QPushButton * leftButton;
 //    QPushButton * rightButton;
     public:
+            void changeMaster(QString name);
+            void setPopulation(unsigned int population);
+    void setMoney(unsigned int money);
             void changeProvince();
             QString name;
             //void creatBoard(const QBrush& color);

@@ -47,7 +47,8 @@ constexpr auto qt_meta_stringdata_CLASSGameENDCLASS = QtMocHelpers::stringData(
     "fastDate",
     "slowDate",
     "induction",
-    "troopMove"
+    "troopMove",
+    "wheatherAttack"
 );
 #else  // !QT_MOC_HAS_STRINGDATA
 #error "qtmochelpers.h not found or too old."
@@ -60,7 +61,7 @@ Q_CONSTINIT static const uint qt_meta_data_CLASSGameENDCLASS[] = {
       12,       // revision
        0,       // classname
        0,    0, // classinfo
-       8,   14, // methods
+       9,   14, // methods
        0,    0, // properties
        0,    0, // enums/sets
        0,    0, // constructors
@@ -68,14 +69,15 @@ Q_CONSTINIT static const uint qt_meta_data_CLASSGameENDCLASS[] = {
        0,       // signalCount
 
  // slots: name, argc, parameters, tag, flags, initial metatype offsets
-       1,    1,   62,    2, 0x0a,    1 /* Public */,
-       1,    1,   65,    2, 0x0a,    3 /* Public */,
-       7,    0,   68,    2, 0x0a,    5 /* Public */,
-       8,    0,   69,    2, 0x0a,    6 /* Public */,
-       9,    0,   70,    2, 0x0a,    7 /* Public */,
-      10,    0,   71,    2, 0x0a,    8 /* Public */,
-      11,    1,   72,    2, 0x0a,    9 /* Public */,
-      12,    1,   75,    2, 0x0a,   11 /* Public */,
+       1,    1,   68,    2, 0x0a,    1 /* Public */,
+       1,    1,   71,    2, 0x0a,    3 /* Public */,
+       7,    0,   74,    2, 0x0a,    5 /* Public */,
+       8,    0,   75,    2, 0x0a,    6 /* Public */,
+       9,    0,   76,    2, 0x0a,    7 /* Public */,
+      10,    0,   77,    2, 0x0a,    8 /* Public */,
+      11,    1,   78,    2, 0x0a,    9 /* Public */,
+      12,    1,   81,    2, 0x0a,   11 /* Public */,
+      13,    1,   84,    2, 0x0a,   13 /* Public */,
 
  // slots: parameters
     QMetaType::Void, 0x80000000 | 3,    4,
@@ -86,6 +88,7 @@ Q_CONSTINIT static const uint qt_meta_data_CLASSGameENDCLASS[] = {
     QMetaType::Void,
     QMetaType::Void, 0x80000000 | 3,    4,
     QMetaType::Void, 0x80000000 | 3,    4,
+    QMetaType::Void, 0x80000000 | 5,    6,
 
        0        // eod
 };
@@ -118,7 +121,10 @@ Q_CONSTINIT const QMetaObject Game::staticMetaObject = { {
         QtPrivate::TypeAndForceComplete<Province *, std::false_type>,
         // method 'troopMove'
         QtPrivate::TypeAndForceComplete<void, std::false_type>,
-        QtPrivate::TypeAndForceComplete<Province *, std::false_type>
+        QtPrivate::TypeAndForceComplete<Province *, std::false_type>,
+        // method 'wheatherAttack'
+        QtPrivate::TypeAndForceComplete<void, std::false_type>,
+        QtPrivate::TypeAndForceComplete<Troop *, std::false_type>
     >,
     nullptr
 } };
@@ -137,6 +143,7 @@ void Game::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, void *
         case 5: _t->slowDate(); break;
         case 6: _t->induction((*reinterpret_cast< std::add_pointer_t<Province*>>(_a[1]))); break;
         case 7: _t->troopMove((*reinterpret_cast< std::add_pointer_t<Province*>>(_a[1]))); break;
+        case 8: _t->wheatherAttack((*reinterpret_cast< std::add_pointer_t<Troop*>>(_a[1]))); break;
         default: ;
         }
     } else if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
@@ -170,6 +177,13 @@ void Game::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, void *
                 *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType::fromType< Province* >(); break;
             }
             break;
+        case 8:
+            switch (*reinterpret_cast<int*>(_a[1])) {
+            default: *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType(); break;
+            case 0:
+                *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType::fromType< Troop* >(); break;
+            }
+            break;
         }
     }
 }
@@ -193,13 +207,13 @@ int Game::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
     if (_id < 0)
         return _id;
     if (_c == QMetaObject::InvokeMetaMethod) {
-        if (_id < 8)
+        if (_id < 9)
             qt_static_metacall(this, _c, _id, _a);
-        _id -= 8;
+        _id -= 9;
     } else if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
-        if (_id < 8)
+        if (_id < 9)
             qt_static_metacall(this, _c, _id, _a);
-        _id -= 8;
+        _id -= 9;
     }
     return _id;
 }

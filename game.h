@@ -34,6 +34,7 @@ void touch(Province *p);
     void slowDate();
     void induction(Province *p);
     void troopMove(Province * p);
+    void wheatherAttack(Troop *t);
 public:
     Game(int width,int height,  musicPlayer * player) ;
     void mousePressEvent(QMouseEvent *event);
@@ -51,7 +52,9 @@ public:
     QMap<Province *, QVector<short>> recruitTime;
     QMap<Troop *, QVector<short>> moveTime;
     QVector<QVector<int>> generateNoiseMatrix(int width, int height, int seed, int min, int max) ;
+    void checkOccupation();
 private:
+    void clearDetailBar();
     musicPlayer * player;
     QString intToString(unsigned int n);
     QTimer * dateTimer;

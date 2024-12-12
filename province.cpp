@@ -378,9 +378,10 @@ void Province::countDetails() {
 }
 
 void Province::changeProvince() {
-    QString t="(E:/C&C++/Qt/NationalWar/res/newProvince/1.png)";
-//    if(name=="AI")   t = "  E:/C&C++/Qt/NationalWar/res/newProvince/" + QString::number(this->terrain+6) + ".png";
-//    else t = "  E:/C&C++/Qt/NationalWar/res/newProvince/" + QString::number(this->terrain) + ".png";
+    QString t;
+    if(name=="AI")   t = "E:/C&C++/Qt/NationalWar/res/newProvince/" + QString::number(this->terrain+6) + ".png";
+    else t = "E:/C&C++/Qt/NationalWar/res/newProvince/" + QString::number(this->terrain) + ".png";
+
     QPixmap image = QPixmap(t);
 
     image = image.scaled(width(), height(), Qt::KeepAspectRatio);
@@ -390,6 +391,28 @@ void Province::changeProvince() {
     rightPicture->setPixmap(image);
 }
 
+void Province::setPopulation(unsigned int population) {
+province_population=population;
+}
+
+void Province::setMoney(unsigned int money) {
+province_money=money;
+}
+
+void Province::changeMaster(QString newMaster) {
+    QString t;
+    name=newMaster;
+    if(newMaster=="AI")   t = "E:/C&C++/Qt/NationalWar/res/newProvince/" + QString::number(this->terrain+6) + ".png";
+    else t = "E:/C&C++/Qt/NationalWar/res/newProvince/" + QString::number(this->terrain) + ".png";
+
+    QPixmap image = QPixmap(t);
+
+    image = image.scaled(width(), height(), Qt::KeepAspectRatio);
+
+    picture->setPixmap(image);
+    leftPicture->setPixmap(image);
+    rightPicture->setPixmap(image);
+}
 
 
 //void Province::creatBoard(const QBrush& color) {

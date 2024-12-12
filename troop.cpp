@@ -2,13 +2,14 @@
 
 
 
-Troop::Troop(int ax, int ay, int aw, int ah, QGraphicsScene &scene,QPixmap image,int horizontalQuantity):troop_x(ax),troop_y(ay),troop_width(aw),troop_height(ah),horizontalQuantity(horizontalQuantity) {
+Troop::Troop(int ax, int ay, int aw, int ah, QGraphicsScene &scene,QPixmap image,int horizontalQuantity,QString name):troop_x(ax),troop_y(ay),troop_width(aw),troop_height(ah),horizontalQuantity(horizontalQuantity) ,name(name){
     //set basic data
     troop_rightX = troop_x+(horizontalQuantity*3/2*troop_width);
     troop_leftX = troop_x-(horizontalQuantity*3/2*troop_width);
 
     troop_numericalStrength=1000;
     troop_attack=5000;
+     isOccupy = false;
     //set this
 
     scene.addWidget(this);
@@ -92,12 +93,12 @@ QGraphicsPixmapItem * Troop::getPicture() {
     return picture;
 }
 
-unsigned int Troop::numericalStrength() const {
+int Troop::numericalStrength() const {
     return troop_numericalStrength;
 
 }
 
-unsigned int Troop::attack() const {
+int Troop::attack() const {
     return troop_attack;
 }
 
@@ -137,6 +138,39 @@ void Troop::setPosition(int x, int y) {
     leftPicture->show();
     rightPicture->setPos(troop_rightX-(troop_width/2.0), troop_y-((troop_width/6.0*5)/2));
     rightPicture->show();
+}
+
+QVector<Troop *> Troop::attack(Troop *t1, Troop *t2) {
+    if(t2->troop_attack/50<30){
+        t1->troop_numericalStrength=t1->troop_numericalStrength-30;
+    }
+    else {
+        t1->troop_numericalStrength = t1->troop_numericalStrength - t2->troop_attack / 50;
+    }
+    if(t1->troop_attack/50<30){
+        t2->troop_numericalStrength=t2->troop_numericalStrength-30;
+    }
+    else {
+        t2->troop_numericalStrength = t2->troop_numericalStrength - t1->troop_attack / 50;
+    }
+
+
+    QVector<Troop *> deadTroop;
+    if(t1->troop_numericalStrength<0)  deadTroop.append(t1);
+    if(t2->troop_numericalStrength<0)  deadTroop.append(t2);
+    t1->troop_attack=t1->troop_numericalStrength*5;
+    t2->troop_attack=t2->troop_numericalStrength*5;
+    return deadTroop;
+}
+
+Troop::~Troop() {
+
+
+    delete button;
+    delete picture;
+    delete leftPicture ;
+    delete rightPicture ;
+
 }
 
 
