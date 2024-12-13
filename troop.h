@@ -7,6 +7,7 @@
 #include <QPushButton>
 #include <QGraphicsScene>
 #include "generalitempushbutton.h"
+#include <QGraphicsProxyWidget>
 class Troop:public QWidget
 {
 Q_OBJECT
@@ -29,6 +30,8 @@ public:
     int height();
     bool isOccupy;
 private:
+    QGraphicsScene scene;
+    QVector<QGraphicsProxyWidget *> proxyWidget;
     int troop_x;
     int troop_y;
     int troop_leftX;

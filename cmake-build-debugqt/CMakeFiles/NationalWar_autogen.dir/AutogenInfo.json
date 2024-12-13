@@ -360,6 +360,7 @@
 	"DEP_FILE_RULE_NAME" : "NationalWar_autogen/timestamp",
 	"HEADERS" : 
 	[
+		[ "E:/C&C++/Qt/NationalWar/ai.h", "MU", "EWIEGA46WW/moc_ai.cpp", null ],
 		[
 			"E:/C&C++/Qt/NationalWar/game.h",
 			"MU",
@@ -752,6 +753,7 @@
 	"SETTINGS_FILE" : "E:/C&C++/Qt/NationalWar/cmake-build-debugqt/CMakeFiles/NationalWar_autogen.dir/AutogenUsed.txt",
 	"SOURCES" : 
 	[
+		[ "E:/C&C++/Qt/NationalWar/ai.cpp", "MU", null ],
 		[ "E:/C&C++/Qt/NationalWar/game.cpp", "MU", null ],
 		[ "E:/C&C++/Qt/NationalWar/generalitempushbutton.cpp", "MU", null ],
 		[ "E:/C&C++/Qt/NationalWar/main.cpp", "MU", null ],

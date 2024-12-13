@@ -18,7 +18,7 @@
 #include "musicplayer.h"
 #include <QMatrix4x4>
 #include "include/noise.h"
-
+#include "ai.h"
 
 
 class Game:public QGraphicsView
@@ -36,7 +36,11 @@ void touch(Province *p);
     void troopMove(Province * p);
     void wheatherAttack(Troop *t);
 public:
+
     Game(int width,int height,  musicPlayer * player) ;
+    void aiInduce(Province *p);
+    void aiMove(Troop * t,Province * p);
+    void aiAttack(Troop * t1,Troop * t2);
     void mousePressEvent(QMouseEvent *event);
     void mouseMoveEvent(QMouseEvent *event) ;
     void wheelEvent(QWheelEvent *event);
@@ -86,11 +90,11 @@ private:
     QGraphicsPixmapItem *attackIcon;
     QGraphicsPixmapItem *moneyIcon;
     QGraphicsPixmapItem *soldierIcon;
-    unsigned int attackNum;
-    unsigned int moneyNum;
-    unsigned int taxNum;
-    unsigned int populationNum;
-    unsigned int growthNum;
+     int attackNum;
+     int moneyNum;
+     int taxNum;
+     int populationNum;
+     int growthNum;
     QGraphicsTextItem * attackText;
     QGraphicsTextItem * moneyText;
     QGraphicsTextItem * soldierText;

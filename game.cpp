@@ -1,6 +1,7 @@
 #include "game.h"
 
-
+const int costMoney=50000;
+const int costPopulation=10000;
 inline int positionToNumber(int x,int y,int rowNum){
 return y*rowNum+x;
 }
@@ -754,7 +755,7 @@ void Game::dateChange() {
      if(recruitTime[province][0]!=recruitTime[province][1]){
          if(recruitTime[province][0]+4==recruitTime[province][1]){
 
-             troops.append(new Troop(province->x(),province->y(),province->width(),province->height(),* scene,QPixmap("E:/C&C++/Qt/NationalWar/res/troop/tank.png"),rowNum,QString("user")));
+             troops.append(new Troop(province->x(),province->y(),province->width(),province->height(),* scene,QPixmap("E:/C&C++/Qt/NationalWar/res/troop/tank.png"),rowNum,province->name));
              Troop * tem = troops.last();
              connect(tem->button, &generalItemPushButton::clicked, [=]() {touch( tem);});
              connect(tem->button, &generalItemPushButton::rightClicked, [=]() {
@@ -878,10 +879,10 @@ QString Game::intToString(unsigned int n) {
 }
 
 void Game::induction(Province *p) {
-    if( moneyNum>=50000&& populationNum>=10000) {
+    if( moneyNum>=costMoney&& populationNum>=costPopulation) {
         recruitTime[p][0] = 0;
         recruitTime[p][1] = 120;
-        int tem1=50000,tem2=10000;
+        int tem1=costMoney,tem2=costPopulation;
         for(Province * q:provinces){
         QVector<Province *> around;
         around.append(q);
@@ -922,7 +923,47 @@ void Game::induction(Province *p) {
     }
 
 }
+void Game::aiInduce(Province *p){
+    recruitTime[p][0] = 0;
+    recruitTime[p][1] = 120;
+    int tem1=costMoney,tem2=costPopulation;
+    for(Province * q:provinces){
+        QVector<Province *> around;
+        around.append(q);
+        if(q->leftUp()!= nullptr) around.append(q->leftUp());
+        if(q->leftDown()!= nullptr)around.append(q->leftDown());
+        if(q->Down()!= nullptr)around.append(q->Down());
+        if(q->Up()!= nullptr)around.append(q->Up());
+        if(q->rightDown()!= nullptr)around.append(q->rightDown());
+        if(q->rightUp()!= nullptr)around.append(q->rightUp());
+        for(Province * province :around){
+            if(province->name=="AI") {
+                if(tem1>0){
+                    if (province->money ()> tem1) {
+                        province->setMoney(province->money ()- tem1);
+                        tem1 = 0;
+                    }
+                    else {
+                        tem1 = tem1 - province->money();
+                        province->setMoney(0);
+                    }
+                }
+                if(tem2>0){
+                    if (province->population() > tem2) {
+                        province->setPopulation (province->population() - tem2);
+                        tem2 = 0;
+                    }
+                    else {
+                        tem2 = tem2 - province->population();
+                        province->setPopulation(0);
+                    }
+                }
 
+            }
+        }
+        if(tem1==0&&tem2==0) break;
+    }
+}
 
 void Game::troopMove(Province * p) {
 
@@ -945,6 +986,12 @@ void Game::troopMove(Province * p) {
     }
 
 
+}
+void Game::aiMove(Troop * t,Province * p){
+    path[selectedTroop]=findWay(location[selectedTroop], p);
+    moveTime[ selectedTroop][0]=0;
+    moveTime[troops.last()][1]=path[selectedTroop].size();
+    selectedTroop->isOccupy = false;
 }
 
 QVector<Province*> Game::findWay(Province * begin,Province * end) {
@@ -1068,6 +1115,26 @@ if(!selectedItem){
     }
 
 }
+}
+
+void Game::aiAttack(Troop * t1,Troop * t2){
+    QVector<Troop *> damagedTroop=selectedTroop->attack(t1,t2);
+    if(!damagedTroop.isEmpty()) clearDetailBar();
+    for(Troop * troop : damagedTroop){
+        int index = -1;
+        for (int i = 0; i < troops.size(); ++i) {
+            if (troops[i] == troop) {
+                index = i;
+                break;
+            }
+        }
+        if (index != -1) {
+            Troop * widgetToRemove = troops.takeAt(index);
+            delete widgetToRemove;
+
+        }
+
+    }
 }
 
 void Game::clearDetailBar() {

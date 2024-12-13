@@ -2,7 +2,8 @@
 
 
 
-Troop::Troop(int ax, int ay, int aw, int ah, QGraphicsScene &scene,QPixmap image,int horizontalQuantity,QString name):troop_x(ax),troop_y(ay),troop_width(aw),troop_height(ah),horizontalQuantity(horizontalQuantity) ,name(name){
+Troop::Troop(int ax, int ay, int aw, int ah, QGraphicsScene &scene,QPixmap image,int horizontalQuantity,QString name):troop_x(ax),troop_y(ay),troop_width(aw),troop_height(ah),horizontalQuantity(horizontalQuantity) ,name(name),
+                                                                                                                      scene(&scene){
     //set basic data
     troop_rightX = troop_x+(horizontalQuantity*3/2*troop_width);
     troop_leftX = troop_x-(horizontalQuantity*3/2*troop_width);
@@ -12,7 +13,7 @@ Troop::Troop(int ax, int ay, int aw, int ah, QGraphicsScene &scene,QPixmap image
      isOccupy = false;
     //set this
 
-    scene.addWidget(this);
+    proxyWidget.append(scene.addWidget(this));
 
     //set button
 
@@ -22,7 +23,7 @@ Troop::Troop(int ax, int ay, int aw, int ah, QGraphicsScene &scene,QPixmap image
                           "border: none; background-color: transparent; "
                           "color: #FFD700;"
                           "}");
-    scene.addWidget(button);
+    proxyWidget.append(scene.addWidget(button));
     QObject::connect(button, SIGNAL(clicked()),this, SLOT(touch()));
 
 
@@ -35,7 +36,6 @@ Troop::Troop(int ax, int ay, int aw, int ah, QGraphicsScene &scene,QPixmap image
 
 
     //set scene
-
     scene.addItem(picture);
     picture->setPos(ax-(aw/2.0), ay-((aw/6.0*5)/2));
     picture->setZValue(10);
@@ -164,11 +164,15 @@ QVector<Troop *> Troop::attack(Troop *t1, Troop *t2) {
 }
 
 Troop::~Troop() {
-
-
+for(QGraphicsProxyWidget * tem:proxyWidget) {
+    scene.removeItem(tem);
+}
     delete button;
+    scene.removeItem(picture);
     delete picture;
+    scene.removeItem(leftPicture);
     delete leftPicture ;
+    scene.removeItem(rightPicture);
     delete rightPicture ;
 
 }

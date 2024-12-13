@@ -173,12 +173,16 @@ E:/C&C++/Qt/NationalWar/build/Desktop_Qt_6_7_2_MinGW_64_bit-Debug/NationalWar_au
   D:/Qt/6.7.2/mingw_64/include/QtGui/qwindowdefs.h \
   D:/Qt/6.7.2/mingw_64/include/QtGui/qwindowdefs_win.h \
   D:/Qt/6.7.2/mingw_64/include/QtWidgets/QGraphicsPixmapItem \
+  D:/Qt/6.7.2/mingw_64/include/QtWidgets/QGraphicsProxyWidget \
   D:/Qt/6.7.2/mingw_64/include/QtWidgets/QGraphicsScene \
   D:/Qt/6.7.2/mingw_64/include/QtWidgets/QPushButton \
   D:/Qt/6.7.2/mingw_64/include/QtWidgets/QWidget \
   D:/Qt/6.7.2/mingw_64/include/QtWidgets/qabstractbutton.h \
   D:/Qt/6.7.2/mingw_64/include/QtWidgets/qgraphicsitem.h \
+  D:/Qt/6.7.2/mingw_64/include/QtWidgets/qgraphicslayoutitem.h \
+  D:/Qt/6.7.2/mingw_64/include/QtWidgets/qgraphicsproxywidget.h \
   D:/Qt/6.7.2/mingw_64/include/QtWidgets/qgraphicsscene.h \
+  D:/Qt/6.7.2/mingw_64/include/QtWidgets/qgraphicswidget.h \
   D:/Qt/6.7.2/mingw_64/include/QtWidgets/qpushbutton.h \
   D:/Qt/6.7.2/mingw_64/include/QtWidgets/qsizepolicy.h \
   D:/Qt/6.7.2/mingw_64/include/QtWidgets/qtwidgets-config.h \

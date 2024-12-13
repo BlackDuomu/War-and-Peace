@@ -231,6 +231,7 @@ E:/C&C++/Qt/NationalWar/game.h
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/QGraphicsColorizeEffect
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/QGraphicsPixmapItem
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/QGraphicsPolygonItem
+ mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/QGraphicsProxyWidget
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/QGraphicsScene
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/QGraphicsTextItem
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/QGraphicsView
@@ -241,8 +242,11 @@ E:/C&C++/Qt/NationalWar/game.h
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/qframe.h
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/qgraphicseffect.h
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/qgraphicsitem.h
+ mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/qgraphicslayoutitem.h
+ mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/qgraphicsproxywidget.h
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/qgraphicsscene.h
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/qgraphicsview.h
+ mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/qgraphicswidget.h
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/qpushbutton.h
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/qscrollarea.h
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/qsizepolicy.h
@@ -2425,6 +2429,7 @@ E:/C&C++/Qt/NationalWar/mainwindow.h
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/QGraphicsColorizeEffect
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/QGraphicsPixmapItem
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/QGraphicsPolygonItem
+ mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/QGraphicsProxyWidget
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/QGraphicsScene
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/QGraphicsTextItem
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/QGraphicsView
@@ -2444,8 +2449,11 @@ E:/C&C++/Qt/NationalWar/mainwindow.h
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/qframe.h
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/qgraphicseffect.h
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/qgraphicsitem.h
+ mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/qgraphicslayoutitem.h
+ mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/qgraphicsproxywidget.h
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/qgraphicsscene.h
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/qgraphicsview.h
+ mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/qgraphicswidget.h
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/qgridlayout.h
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/qgroupbox.h
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/qlabel.h
@@ -3338,12 +3346,16 @@ E:/C&C++/Qt/NationalWar/troop.h
  mdp:D:/Qt/6.7.2/mingw_64/include/QtGui/qwindowdefs.h
  mdp:D:/Qt/6.7.2/mingw_64/include/QtGui/qwindowdefs_win.h
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/QGraphicsPixmapItem
+ mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/QGraphicsProxyWidget
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/QGraphicsScene
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/QPushButton
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/QWidget
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/qabstractbutton.h
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/qgraphicsitem.h
+ mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/qgraphicslayoutitem.h
+ mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/qgraphicsproxywidget.h
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/qgraphicsscene.h
+ mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/qgraphicswidget.h
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/qpushbutton.h
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/qsizepolicy.h
  mdp:D:/Qt/6.7.2/mingw_64/include/QtWidgets/qtwidgets-config.h

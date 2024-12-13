@@ -234,6 +234,7 @@ E:/C&C++/Qt/NationalWar/build/Desktop_Qt_6_7_2_MinGW_64_bit-Debug/NationalWar_au
   D:/Qt/6.7.2/mingw_64/include/QtWidgets/QGraphicsColorizeEffect \
   D:/Qt/6.7.2/mingw_64/include/QtWidgets/QGraphicsPixmapItem \
   D:/Qt/6.7.2/mingw_64/include/QtWidgets/QGraphicsPolygonItem \
+  D:/Qt/6.7.2/mingw_64/include/QtWidgets/QGraphicsProxyWidget \
   D:/Qt/6.7.2/mingw_64/include/QtWidgets/QGraphicsScene \
   D:/Qt/6.7.2/mingw_64/include/QtWidgets/QGraphicsTextItem \
   D:/Qt/6.7.2/mingw_64/include/QtWidgets/QGraphicsView \
@@ -253,8 +254,11 @@ E:/C&C++/Qt/NationalWar/build/Desktop_Qt_6_7_2_MinGW_64_bit-Debug/NationalWar_au
   D:/Qt/6.7.2/mingw_64/include/QtWidgets/qframe.h \
   D:/Qt/6.7.2/mingw_64/include/QtWidgets/qgraphicseffect.h \
   D:/Qt/6.7.2/mingw_64/include/QtWidgets/qgraphicsitem.h \
+  D:/Qt/6.7.2/mingw_64/include/QtWidgets/qgraphicslayoutitem.h \
+  D:/Qt/6.7.2/mingw_64/include/QtWidgets/qgraphicsproxywidget.h \
   D:/Qt/6.7.2/mingw_64/include/QtWidgets/qgraphicsscene.h \
   D:/Qt/6.7.2/mingw_64/include/QtWidgets/qgraphicsview.h \
+  D:/Qt/6.7.2/mingw_64/include/QtWidgets/qgraphicswidget.h \
   D:/Qt/6.7.2/mingw_64/include/QtWidgets/qgridlayout.h \
   D:/Qt/6.7.2/mingw_64/include/QtWidgets/qgroupbox.h \
   D:/Qt/6.7.2/mingw_64/include/QtWidgets/qlabel.h \
