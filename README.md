@@ -27,8 +27,8 @@ The executable is `build-local/NationalWar.exe`. For a rendered local demo, ensu
 
 ## Outcome and contribution
 
-The prototype includes a playable map, province and troop state, resource management, unit movement, and a computer opponent. Hanyao Zhang independently wrote the data model, game rules, opponent, and Qt interface.
+The prototype includes a playable map, province and troop state, resource management, unit movement, and a computer opponent. I built the game independently, including the terrain generator, game rules, computer opponent, and Qt interface.
 
 ## Portfolio
 
-[Project case study](https://blackduomu.github.io/portfolio/projects/war-and-peace/)
+[Project case study](https://blackduomu.com/projects/war-and-peace/)
